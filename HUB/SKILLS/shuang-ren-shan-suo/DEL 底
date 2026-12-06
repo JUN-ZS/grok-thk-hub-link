@@ -1,0 +1,108 @@
+## 如何確保錯的舊 PIXEL 圖被 DEL，不會亂進 A.R
+
+核心一句：**A.R 只認白名單 asset id；黑名單永不再當 peep / dens / plate 源。**
+
+---
+
+### 1. 分三箱（先質後象）
+
+| 箱 | 放什麼 | 可進 A.R？ |
+|----|--------|------------|
+| **GOLD 白名單** | dens 原 PIXEL、EXT 有影底座、SRS 反GRAB 過目視的 R、LOGIC L1–L4 dens/R | **唯一可作源** |
+| **KILL 黑名單** | 降 PIXEL 再 i2i、無影空景、inpaint X、硬疊 ghost、假 PASS、錯 s 大頭、wire 化 solid | **永不用** |
+| **灰** | 中景 raw、實驗板、教學 2D | 只當教圖 · 不當 peep 源 |
+
+錯的舊圖 **不是「忘掉」**，是 **寫進 KILL**，生成前先對表。
+
+---
+
+### 2. 硬規則（A.R 開跑前 PREFLIGHT）
+
+```text
+A.R 每一幀源圖必須同時滿足：
+① id ∈ GOLD_WHITELIST（本 write / SEAL / DNA 寫死）
+② id ∉ KILL_BLACKLIST
+③ dens peep 源 = 該幀 dens 原 id · 非 R 再 peep · 非舊 Fxx 縮圖
+④ EXT 底座 = 有影 EXT · 非無影座
+⑤ 禁止用「上一輪失敗再 i2i 清一次」的圖當 PIXEL 源
+```
+
+任一條破 → **Fail-Closed · 不生該幀**。
+
+---
+
+### 3. 你每次可貼的「DEL / 鎖源」塊
+
+```text
+【A.R 源鎖 · 錯PIXEL DEL】
+GOLD dens peep 只准: <貼 id 列表>
+GOLD EXT 有影只准: <貼 id 列表>
+GOLD R / plate 只准: <貼 id 列表>
+
+KILL 永不用（當 peep/dens/plate）:
+- 一切 *再i2i peep* / 近鄰放大 / 明顯糊的舊圖
+- 無影空景 · X板 · ghost 硬疊
+- 02350 前未過目視的實驗圖
+- wire化 solid 失敗稿（除已修的 L3 R）
+
+生 A.R 時: 只讀 GOLD · 禁自動「找相似舊圖」
+每幀 RECEIPT 必寫: dens_id · ext_id · R_id
+```
+
+---
+
+### 4. 技術上怎麼「DEL」
+
+| 做法 | 作用 |
+|------|------|
+| **KILL 表寫入 SEAL/DNA** | 我必須對表，不是靠記憶 |
+| **GOLD 寫死 write（如 02350）** | A.R 綁定該 write 的 dens/R |
+| **禁「最近一張」當源** | 最近≠正確；最近常是失敗稿 |
+| **禁 R→再 dens→再 peep** | 會二次降 PIXEL（FAIL-D） |
+| **每幀 RECEIPT** | 可追溯；用了 KILL 即作廢重跑 |
+| **HUB DNA ASSET_MAP** | 上 HUB 的金 id 才是正源 |
+
+本地檔可刪，但 **更重要的是 id 黑名單**——沙箱裡檔還在也 **不准引用**。
+
+---
+
+### 5. A.R 生片時的正確源路徑
+
+```text
+A.R 幀 n:
+  pose 源  = GOLD dens_Ln 或 本幀新 dens（75AE鎖 · LOGIC）
+  遠景底座 = 本幀 EXT有影（或同 plate 有影 EXT）
+  回扣     = SRS 反GRAB（dens peep × s → EXT）
+  成片     = 目視 PASS 的 R_n 才進 DIRBUS / stitch
+
+錯路徑（禁）:
+  舊模糊圖 → 當 peep
+  無影 inpaint 空景 → 當 EXT
+  上一段失敗 R → 再 i2i 「修一下」當 dens
+```
+
+---
+
+### 6. 02350 本輪可鎖的 GOLD（例）
+
+| 角色 | 用這些（示例） |
+|------|----------------|
+| L1–L4 dens | `c315…` `582a…` `4ffb…` `681b…` |
+| L1–L4 EXT | `362b…` `c946…` `c78f…` `6fe7…` |
+| L1–L4 R | `9c46…` `4ccc…` `59b3…` `97cc…` |
+
+**KILL 例：** 曾 wire 化的 L3 失敗稿 `6e6befdf…`、一切無影座、一切 X 板、一切「再清 peep」。
+
+---
+
+### 7. 最短口令（你開 A.R 時貼）
+
+```text
+A.R 源鎖: 只准 SEAL_02350 / DNA GOLD dens+EXT+R
+KILL 全 DEL 不當源 · 禁最近圖 · 禁二次i2i peep
+每幀 RECEIPT 寫 dens_id·ext_id·R_id · 破表 Fail-Closed
+```
+
+---
+
+**總結：** 不是靠「別記得用錯圖」，而是 **GOLD 白名單 + KILL 黑名單 + 每幀 RECEIPT + Fail-Closed**。沒寫進 GOLD 的舊 PIXEL 圖，對 A.R 等於已 DEL。

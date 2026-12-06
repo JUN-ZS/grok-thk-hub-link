@@ -1,0 +1,49 @@
+{
+  "write_id": "02349",
+  "skill": "shuang-ren-shan-suo",
+  "formal": "SHUANG_REN_SHAN_SUO_V1",
+  "law": [
+    "peep=BITE dens mid",
+    "base=EXT with real foot shadow",
+    "PIXEL lock = scale not quality crush",
+    "soft Sp GRAB/反GRAB",
+    "visual gate mandatory"
+  ],
+  "assets": {
+    "teach_multi": "9967310b-3df6-4f9b-a8ce-8639033a14a4",
+    "teach_mini": "a3462917-f235-40cc-8115-7fe6030b9716",
+    "c656_user": "c656f4ee-1bcb-419e-80c9-dc9c7597690e",
+    "c656_board_spin": "b92cca06-6b7e-456f-9d5a-577022eaba86",
+    "c656_board_fei": "b9af5386-1fc5-415b-8155-3685c6d3eae3",
+    "eec_teach": "eec150c3-3bfc-49c4-9841-a384c58a54e0",
+    "mid_fei": "b3f80c65-7f67-4e8e-8d40-baf9b9c836f5",
+    "dens_fei": "b4fe8946-612a-4adb-a2d2-99ae96a665b0",
+    "ext_fei": "5c0e6683-b2eb-415d-9a40-1f3c0fda15d4",
+    "peep_fei": "bbf2593a-0e9f-4521-a1a0-88250fb17b9d",
+    "R_fei": "28fff667-8c29-4b34-a4d4-d6c6c7453527",
+    "R_fei_banner_asset": "74a08b79-1052-4357-90fb-b23be373079f",
+    "mid_spin": "54c7410d-6011-4f8e-a530-696189451f9a",
+    "dens_spin": "68c6e2af-26de-4cb5-87fd-3c5a1f5d4bf7",
+    "ext_spin": "f51740d1-2a4c-429c-8eb9-318d4765412e",
+    "R_spin": "9f4953d5-367d-41c5-a3c0-4a034241280c"
+  },
+  "gold_runs": [
+    {
+      "write": "02346",
+      "move": "spinning heel kick",
+      "R": "9f4953d5-367d-41c5-a3c0-4a034241280c"
+    },
+    {
+      "write": "02348",
+      "move": "flying knee",
+      "R": "28fff667-8c29-4b34-a4d4-d6c6c7453527",
+      "status": "GOLD"
+    }
+  ],
+  "teach": {
+    "multi": "9967310b-3df6-4f9b-a8ce-8639033a14a4",
+    "mini": "a3462917-f235-40cc-8115-7fe6030b9716",
+    "c656_user": "c656f4ee-1bcb-419e-80c9-dc9c7597690e",
+    "eec": "eec150c3-3bfc-49c4-9841-a384c58a54e0"
+  }
+}

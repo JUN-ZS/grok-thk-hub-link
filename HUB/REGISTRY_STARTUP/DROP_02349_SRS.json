@@ -1,0 +1,18 @@
+{
+  "write": "02349",
+  "hub_repo": "JUN-ZS/grok-thk-hub-link",
+  "paths": [
+    "HUB/SKILLS/shuang-ren-shan-suo/SKILL.md",
+    "HUB/SKILLS/shuang-ren-shan-suo/SRS_CALL.md",
+    "HUB/SKILLS/shuang-ren-shan-suo/SRS_CANONICAL.md",
+    "HUB/SKILLS/shuang-ren-shan-suo/REMEMORY.md",
+    "HUB/SKILLS/shuang-ren-shan-suo/REGISTRY.json",
+    "HUB/SKILLS/shuang-ren-shan-suo/TECH_SRS.md",
+    "HUB/SKILLS/shuang-ren-shan-suo/CALL_SRS.json",
+    "HUB/SKILLS/shuang-ren-shan-suo/DNA_SRS.json",
+    "HUB/SKILLS/shuang-ren-shan-suo/README.md",
+    "HUB/SKILL_ATLAS.json"
+  ],
+  "skill": "shuang-ren-shan-suo",
+  "formal": "SHUANG_REN_SHAN_SUO_V1"
+}

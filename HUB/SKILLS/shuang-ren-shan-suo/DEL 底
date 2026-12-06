@@ -106,3 +106,59 @@ KILL 全 DEL 不當源 · 禁最近圖 · 禁二次i2i peep
 ---
 
 **總結：** 不是靠「別記得用錯圖」，而是 **GOLD 白名單 + KILL 黑名單 + 每幀 RECEIPT + Fail-Closed**。沒寫進 GOLD 的舊 PIXEL 圖，對 A.R 等於已 DEL。
+
+
+
+
+****之後***
+
+三橋先 **ISO + 輕 densify**，SAVE 後再貼 CANVAS。
+
+**已按規：ISO + 輕 dens → SAVE → 才貼**
+
+### 流水線（02355）
+
+```text
+raw 远/中/近
+  → 輕 densify（ISO clean 微銳）
+  → SAVE 全圖
+  → 中景 solid ISO peep 抠
+  → PASTE CANVAS
+  → 才 render 貼你
+```
+
+**Fail-Closed：** 未 dens 的 raw **不當** 出片主圖。
+
+---
+
+### 貼出（dens 後）
+
+**遠 ISO+輕 dens**  
+
+
+**中 ISO+輕 dens**  
+
+
+**近 ISO+輕 dens**  
+
+
+**三橋條 + ISO peep**  
+
+
+**CANVAS lite（SAVE 後貼）**  
+
+
+**ISO peep solid（中景 dens 後抠 · 透明底）**  
+
+
+---
+
+### 備註
+
+| 項 | 狀態 |
+|----|------|
+| 近臉 ISO extract | 失敗（換圖再試） |
+| 全量縮圖大 CANVAS | 審核擋 → 改 **lite CANVAS** |
+| 75AE 身份 | 仍 **VOID** · 真圖來再重鎖 |
+
+之後出片固定：**先 ISO+輕 dens → SAVE → 再貼**。

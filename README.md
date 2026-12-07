@@ -14,6 +14,9 @@ Public **WEB mirror** of BRANCH_THK HUB **LINK** + **REGISTRY STARTUP** (01860).
 | **STITCH连** | https://raw.githubusercontent.com/JUN-ZS/grok-thk-hub-link/main/HUB/REGISTRY_STARTUP/THK_STITCH_LIAN_V1.md |
 | **LINK (human)** | https://github.com/JUN-ZS/grok-thk-hub-link/blob/main/LINK.md |
 | **LINK_GRAPH raw JSON** | https://raw.githubusercontent.com/JUN-ZS/grok-thk-hub-link/main/LINK_GRAPH.json |
+| **EFV3 ALL STILLS 1080p (02450)** | https://github.com/JUN-ZS/grok-thk-hub-link/blob/main/HUB/DROPS/EFV3_ALL_STILLS_1080P/README.md |
+| **EFV3 pack private** | https://github.com/JUN-ZS/efv3-all-stills-1080p |
+| **DROP 02450** | https://raw.githubusercontent.com/JUN-ZS/grok-thk-hub-link/main/HUB/REGISTRY_STARTUP/DROP_02450_EFV3_ALL_STILLS_1080P.json |
 | **SKILL_ATLAS** | https://raw.githubusercontent.com/JUN-ZS/grok-thk-hub-link/main/HUB/SKILL_ATLAS.json |
 
 ## Other AI research · boot

@@ -1,0 +1,82 @@
+{
+  "schema": "EFV3_ALL_STILLS_1080P_V1",
+  "write": "02450",
+  "asof": "2026-12-07T18:25+08",
+  "title": "EFV3 ALL STILLS 1920x1080",
+  "zh": "永不退電的一朵花 · 全專案靜圖收成單支 1080p 影片（無色相／轉速輔助）",
+  "image_count": 1096,
+  "pair_range": "P0101-P0121",
+  "resolution": "1920x1080",
+  "duration_s": 219.375,
+  "hold_s": 0.2,
+  "fps": 24,
+  "content_rules": [
+    "stills only",
+    "no HSV optical-flow panel",
+    "no turbo speed-map",
+    "no dual auxiliary"
+  ],
+  "albums_complete": [
+    {
+      "album_id": "EFV3-P0120-RELATION-30",
+      "pair": "Claude Vivier x Lonely Child",
+      "status": "COMPLETE_30_of_30",
+      "merkle_prefix": "28ef39b390675555"
+    },
+    {
+      "album_id": "EFV3-P0121-RELATION-30",
+      "pair": "Horatiu Radulescu x Clepsydra",
+      "status": "COMPLETE_30_of_30",
+      "merkle_prefix": "e66a0d1ebcf4b517"
+    }
+  ],
+  "files": [
+    {
+      "file": "EFV3-ALL-STILLS-1080p-PART00.mp4",
+      "bytes": 90803698,
+      "sha256": "60b7647d01256db3a0849c460e22bf886cb0baceda4835bbbcdb1ecb98c48a21"
+    },
+    {
+      "file": "EFV3-ALL-STILLS-1080p-PART01.mp4",
+      "bytes": 89523175,
+      "sha256": "043062f93cc2a3cb72e2a23e397f5d13c884bdc571d9357233867c735aaee9e8"
+    },
+    {
+      "file": "EFV3-ALL-STILLS-1080p-PART02.mp4",
+      "bytes": 78868813,
+      "sha256": "cbfabc5434476a5505ee5b84bcc30f1a6c7957126895e9ceccfb78ccdd98cefe"
+    },
+    {
+      "file": "EFV3-ALL-STILLS-1080p-PART03.mp4",
+      "bytes": 84968893,
+      "sha256": "b82b1928ab69636dcdb269b654ac7724e68a107fe5f317708e06b1eb39562610"
+    },
+    {
+      "file": "EFV3-ALL-STILLS-1080p-PART04.mp4",
+      "bytes": 81419306,
+      "sha256": "2b40b78cebb74a13a3c225a6802f2794f7dad8cb431acdc2f9bd64956723672f"
+    },
+    {
+      "file": "EFV3-ALL-STILLS-1080p-PART05.mp4",
+      "bytes": 86526473,
+      "sha256": "9650b3a4e24e63b8eb1122af17eee519926cf3b86f235208db9cc4c4c15a2891"
+    },
+    {
+      "file": "EFV3-ALL-STILLS-1080p-WEB.mp4",
+      "bytes": 199676828,
+      "sha256": "05bd925e8b3291d6b0e4121ebec632168dad2dbca772ec6a42d1dde7e24c58f3"
+    },
+    {
+      "file": "EFV3-ALL-STILLS-1080p.mp4",
+      "bytes": 512112512,
+      "sha256": "7844e8c30494e689e84b940d068aedde04770489950e2616c967c41d5df62323"
+    }
+  ],
+  "local_root": "/workspace/artifacts/eternal_flower_engine/outputs/videos/",
+  "github_note": "Binary MP4 >100MB not in git blob; SHA256 registered here. Parts 00-05 each <100MB can be release assets.",
+  "hub": {
+    "owner": "JUN-ZS",
+    "mirror": "grok-thk-hub-link",
+    "private_pack": "efv3-all-stills-1080p"
+  }
+}

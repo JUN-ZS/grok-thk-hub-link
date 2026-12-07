@@ -227,5 +227,15 @@
     "n_clips_25s": 28,
     "n_parts_of_4": 4,
     "master_bytes": 415581559
+  },
+  "private_repo": "JUN-ZS/b-full-farneback-morph-1255",
+  "pack_url": "https://github.com/JUN-ZS/b-full-farneback-morph-1255",
+  "pack_status": "PUSHED_PART00-29",
+  "n_parts": 30,
+  "sum_bytes_parts": 333938332,
+  "gates": {
+    "max_part_mb": 80,
+    "no_master": true,
+    "no_hsv_dual": true
   }
 }

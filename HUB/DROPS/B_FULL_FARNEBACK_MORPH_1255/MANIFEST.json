@@ -1,0 +1,284 @@
+{
+  "schema": "B_FULL_FARNEBACK_MORPH_1255_V1",
+  "write": "02451",
+  "asof": "2026-12-07T19:09+08",
+  "title": "B FULL Farneback Morph 1255 plates",
+  "zh": "全專案 1255 靜圖 → Farneback 雙向 warp morph 長片（無 HSV／無熱圖）· hold≈0.2s morph≈0.37s",
+  "image_count": 1255,
+  "resolution": "1280x720",
+  "duration_s": 731.712,
+  "fps": 24,
+  "hold_frames": 5,
+  "morph_frames": 9,
+  "hold_s": 0.208,
+  "morph_s": 0.375,
+  "method": "OpenCV calcOpticalFlowFarneback bidirectional warp + smoothstep crossfade",
+  "content_rules": [
+    "photo morph only",
+    "no HSV optical-flow panel",
+    "no turbo speed-map",
+    "no dual auxiliary",
+    "I-frame + P/B delta compression delivery"
+  ],
+  "split_plan": {
+    "master": "B_FULL_farneback_morph_all_plates.mp4",
+    "parts_of_4": [
+      "B_FULL_part1of4.mp4",
+      "B_FULL_part2of4.mp4",
+      "B_FULL_part3of4.mp4",
+      "B_FULL_part4of4.mp4"
+    ],
+    "clips_25s": [
+      "B_FULL_c00.mp4",
+      "B_FULL_c01.mp4",
+      "B_FULL_c02.mp4",
+      "B_FULL_c03.mp4",
+      "B_FULL_c04.mp4",
+      "B_FULL_c05.mp4",
+      "B_FULL_c06.mp4",
+      "B_FULL_c07.mp4",
+      "B_FULL_c08.mp4",
+      "B_FULL_c09.mp4",
+      "B_FULL_c10.mp4",
+      "B_FULL_c11.mp4",
+      "B_FULL_c12.mp4",
+      "B_FULL_c13.mp4",
+      "B_FULL_c14.mp4",
+      "B_FULL_c15.mp4",
+      "B_FULL_c16.mp4",
+      "B_FULL_c17.mp4",
+      "B_FULL_c18.mp4",
+      "B_FULL_c19.mp4",
+      "B_FULL_c20.mp4",
+      "B_FULL_c21.mp4",
+      "B_FULL_c22.mp4",
+      "B_FULL_c23.mp4",
+      "B_FULL_c24.mp4",
+      "B_FULL_c25.mp4",
+      "B_FULL_c26.mp4",
+      "B_FULL_c27.mp4"
+    ],
+    "compact_web": "B_FULL_compact.mp4"
+  },
+  "files": [
+    {
+      "file": "B_FULL_farneback_morph_all_plates.mp4",
+      "bytes": 415581559,
+      "sha256": "15d231fcdb73bfe35272216d480781667aa787802385b84823ac98d7f08f0db2",
+      "duration_s": 731.712
+    },
+    {
+      "file": "B_FULL_farneback_morph_1255.mp4",
+      "bytes": 415581559,
+      "sha256": "15d231fcdb73bfe35272216d480781667aa787802385b84823ac98d7f08f0db2",
+      "duration_s": 731.712
+    },
+    {
+      "file": "B_FULL_compact.mp4",
+      "bytes": 167555857,
+      "sha256": "53bfabb227ca14761782fb08b6bd8209547611a862ca91a653fd13b1421806ee",
+      "duration_s": 731.712
+    },
+    {
+      "file": "B_FULL_part1of4.mp4",
+      "bytes": 93576242,
+      "sha256": "f3aae6c75b9c05633e1ddf40cd809fffa497ee09cd9b8be3d05c596ca3dcc8c5",
+      "duration_s": 182.958
+    },
+    {
+      "file": "B_FULL_part2of4.mp4",
+      "bytes": 91348833,
+      "sha256": "9566efa40be805ba2a2af9d5d7320992ccd2d18017ee167712ea8eb502c6deeb",
+      "duration_s": 182.958
+    },
+    {
+      "file": "B_FULL_part3of4.mp4",
+      "bytes": 93068785,
+      "sha256": "cf43fc4e6b18380288ef3e3e64bd964442ff7314fb299a97d595177b67c1f4c6",
+      "duration_s": 182.958
+    },
+    {
+      "file": "B_FULL_part4of4.mp4",
+      "bytes": 93967441,
+      "sha256": "ee935fd1faa3ae2608d8fa87030754a998fa00cbcbf1980a06563a93f9f8a902",
+      "duration_s": 182.928
+    },
+    {
+      "file": "B_FULL_c00.mp4",
+      "bytes": 11783164,
+      "sha256": "c283b0ab2d2686f16fb9d71ce0d256b138da765244832b16b872668d17b0c4b4",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c01.mp4",
+      "bytes": 11662867,
+      "sha256": "849fa210e7e19f0d98af3720852701a23b2b57b6df9cd7e459ae56eb07cb90ae",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c02.mp4",
+      "bytes": 11000758,
+      "sha256": "6b1136568db189d245b5581cf9b90cc15c88d22cff85bd22d6e1f05d2e156900",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c03.mp4",
+      "bytes": 11592184,
+      "sha256": "a8400ca79f729c47c2d52c65ae1435d582d4e2f37e518605af17fb94d11cadc2",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c04.mp4",
+      "bytes": 11125910,
+      "sha256": "14a49925381d61d1cb78a8e2d0207eb817208f9941961d52e140fb5d313c5690",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c05.mp4",
+      "bytes": 11911583,
+      "sha256": "0bc76cf65c014ef609a79c21d828deb8b8b83e94356b0085333e97e28db7ec62",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c06.mp4",
+      "bytes": 11611555,
+      "sha256": "f0e27420fd78192f2fda4437ad73a7b44e56e5b19c395a3ab6835e82a4ec9f81",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c07.mp4",
+      "bytes": 11562420,
+      "sha256": "0cf092f99087249717e047b7abee45212ab4f9d62b76251e536d9f1f66049ed7",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c08.mp4",
+      "bytes": 11336443,
+      "sha256": "126bdac60417a1b08184654ee2b3ed60d32d1d8b9536d417df5d3c5c58cbfd22",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c09.mp4",
+      "bytes": 11562764,
+      "sha256": "b0ee91d6cc3dce8761c8610a858da64ef89f65278a5ffdc99ddf8c5ba13fdd41",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c10.mp4",
+      "bytes": 10869172,
+      "sha256": "77667ecc63566a98fd011e6583e7bbb91a58497ed9a916c9d861847434a01bc1",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c11.mp4",
+      "bytes": 10527674,
+      "sha256": "c99d812f1d0cbbad7a850f08bc2659ac5634cca02473061d94096585882c75d6",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c12.mp4",
+      "bytes": 11061103,
+      "sha256": "2cb7a36c248c64f829b7bf5c8cfe786cadffa3ff71de93a664e1c4d96259fa56",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c13.mp4",
+      "bytes": 11585499,
+      "sha256": "5dad33e6db06c09779c4ee0e0f00f456d1616ed9510197e052b8734c6c9731f8",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c14.mp4",
+      "bytes": 11412002,
+      "sha256": "e54bbb8a40c1c00b53b97fed87dd6edfe600922f77cc3bc3636dc14a894079e2",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c15.mp4",
+      "bytes": 11044997,
+      "sha256": "dbe40c6f9aa56f956aa35f4594aea7eeb7bd1770be550ae6d9ff03138ff33824",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c16.mp4",
+      "bytes": 10895840,
+      "sha256": "b80e0079cc0d43acecadf49d43bbd6f22c79c5a822378326a0d20c8dcdb8d06c",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c17.mp4",
+      "bytes": 11654483,
+      "sha256": "0cfea0136dd6e59a523ae28a52a36397dbf2d89b64f8c4145c933afe8cfc9387",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c18.mp4",
+      "bytes": 11191332,
+      "sha256": "52d332a48867c24ef025c622a18bd61611cfeba70df85f575a3e8b5faf75fbbf",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c19.mp4",
+      "bytes": 11576321,
+      "sha256": "47f9ed4fa60667531a7d567af5c8edc6d5e8d428a532fa57d6976c179eac89ca",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c20.mp4",
+      "bytes": 11523511,
+      "sha256": "b5d6e45e15f9a7542ed267869f5b24a1103e3d2d6577d59b1b0b9f174ab42645",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c21.mp4",
+      "bytes": 11630632,
+      "sha256": "1d1b057312d009ed97f506f3f8d31e9aa396de24100bbda8caf29d348eaa2947",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c22.mp4",
+      "bytes": 12402684,
+      "sha256": "ce0dbfd78b13472c39bdb8e7ff47753eeb24615d14558932e9415f4c0ac9f54c",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c23.mp4",
+      "bytes": 11367917,
+      "sha256": "3c167816be75fa8ecd3fa7e80433db83b3a1c48670f6f7e8293e136b5ceda88f",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c24.mp4",
+      "bytes": 11434831,
+      "sha256": "28f79a646e54e0c64ee5160a917632fc559795b096b9163bd2e85b3284a1fa32",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c25.mp4",
+      "bytes": 11504327,
+      "sha256": "3e3707922eedcf8ec252fb26612cdbd95d601663200c357566002a9063c13862",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c26.mp4",
+      "bytes": 12198482,
+      "sha256": "3232555288fc90d1a909eb658e34ebd224f926306ce057256a34730f7c9495bd",
+      "duration_s": 25.0
+    },
+    {
+      "file": "B_FULL_c27.mp4",
+      "bytes": 10858189,
+      "sha256": "7299cf9b61a94ba70339e6964d77bb5cc30ffe888fbf12d6d4de8cadccf0b306",
+      "duration_s": 25.0
+    }
+  ],
+  "local_root": "/workspace/artifacts/",
+  "github_note": "Binary MP4 >100MB not in git blob; SHA256 registered. c00-c27 each ~11MB <100MB for release assets / private pack.",
+  "hub": {
+    "owner": "JUN-ZS",
+    "mirror": "grok-thk-hub-link",
+    "drop_path": "HUB/DROPS/B_FULL_FARNEBACK_MORPH_1255/",
+    "private_pack_suggest": "b-full-farneback-morph-1255"
+  },
+  "moderation_note": "Imagine card registration blocked on morph mid-frames; files valid for download / private pack."
+}

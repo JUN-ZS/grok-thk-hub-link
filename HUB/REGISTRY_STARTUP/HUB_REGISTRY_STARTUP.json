@@ -117,8 +117,8 @@
       "write": "02451",
       "formal": "B_FULL_FARNEBACK_MORPH_1255_V1",
       "path": "HUB/REGISTRY_STARTUP/DROP_02451_B_FULL_FARNEBACK_MORPH_1255.json",
-      "pack": "local:/workspace/artifacts/  + suggest JUN-ZS/b-full-farneback-morph-1255",
-      "zh": "全專案 1255 Farneback morph 長片 · 可拆 4 分卷 + 28×25s",
+      "pack": "https://github.com/JUN-ZS/b-full-farneback-morph-1255",
+      "zh": "全專案 1255 Farneback morph · 私倉 PART00-29 已 push",
       "asof": "2026-12-07T19:09+08"
     }
   ],

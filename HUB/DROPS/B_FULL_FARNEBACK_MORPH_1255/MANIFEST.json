@@ -278,7 +278,10 @@
     "owner": "JUN-ZS",
     "mirror": "grok-thk-hub-link",
     "drop_path": "HUB/DROPS/B_FULL_FARNEBACK_MORPH_1255/",
-    "private_pack_suggest": "b-full-farneback-morph-1255"
+    "private_pack_suggest": "b-full-farneback-morph-1255",
+    "private_pack": "https://github.com/JUN-ZS/b-full-farneback-morph-1255",
+    "private_pack_status": "PUSHED_PART00-29_on_main",
+    "private_pack_commit": "fa9e48a"
   },
   "moderation_note": "Imagine card registration blocked on morph mid-frames; files valid for download / private pack."
 }

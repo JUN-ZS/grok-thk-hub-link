@@ -1,7 +1,7 @@
 {
   "card": "HUB_REGISTRY_STARTUP",
   "zh": "HUB REGISTRY 启动入口 · 给本机 Grok / 他 AI 研究",
-  "asof": "2026-12-07T18:30+08",
+  "asof": "2026-12-07T19:09+08",
   "write": "01860",
   "scope": "server-skills local constitution hub (NOT public URL by default)",
   "root": "/root/.grok/server-skills",
@@ -112,7 +112,15 @@
       "pack": "https://github.com/JUN-ZS/efv3-all-stills-1080p",
       "zh": "EFV3 全專案 1096 靜圖 1920x1080 · P0120/P0121 COMPLETE",
       "asof": "2026-12-07T18:25+08"
+    },
+    {
+      "write": "02451",
+      "formal": "B_FULL_FARNEBACK_MORPH_1255_V1",
+      "path": "HUB/REGISTRY_STARTUP/DROP_02451_B_FULL_FARNEBACK_MORPH_1255.json",
+      "pack": "local:/workspace/artifacts/  + suggest JUN-ZS/b-full-farneback-morph-1255",
+      "zh": "全專案 1255 Farneback morph 長片 · 可拆 4 分卷 + 28×25s",
+      "asof": "2026-12-07T19:09+08"
     }
   ],
-  "last_drop": "02450"
+  "last_drop": "02451"
 }

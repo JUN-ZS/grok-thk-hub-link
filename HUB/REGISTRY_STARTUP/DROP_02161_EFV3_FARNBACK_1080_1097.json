@@ -1,0 +1,41 @@
+{
+  "write": "02161",
+  "asof": "2026-12-07T20:28+08",
+  "hub_repo": "JUN-ZS/grok-thk-hub-link",
+  "private_repo": "JUN-ZS/efv3-farnback-1080-1097",
+  "pack_url": "https://github.com/JUN-ZS/efv3-farnback-1080-1097",
+  "skill": "efv3-farnback",
+  "formal": "EFV3_FARNBACK_PART_EXPORT_V1",
+  "zh": "EFV3 1097 靜圖 → 1920x1080 Farneback morph PART-only · 無 MASTER · 無 HSV dual",
+  "paths": [
+    "HUB/REGISTRY_STARTUP/DROP_02161_EFV3_FARNBACK_1080_1097.json",
+    "HUB/DROPS/EFV3_FARNBACK_1080_1097/MANIFEST.json",
+    "HUB/DROPS/EFV3_FARNBACK_1080_1097/README.md"
+  ],
+  "receipt": {
+    "write_id": "02161",
+    "status": "SEAL_OK",
+    "n_parts": 128,
+    "sum_bytes": 585809385,
+    "max_part_mb": 5.656243324279785,
+    "gates_ok": true,
+    "master_included": false,
+    "elapsed_s": 1134.0,
+    "resolution": "1920x1080",
+    "mode": "flow_only",
+    "source_count": 1097
+  },
+  "gates": {
+    "max_part_mb": 80,
+    "no_master": true,
+    "no_hsv_dual": true,
+    "resolution": "1920x1080",
+    "n_parts": 128,
+    "source_count": 1097
+  },
+  "related": {
+    "02450": "efv3-all-stills-1080p slideshow source",
+    "02451": "b-full-farneback-morph-1255 720p prior",
+    "02160": "efv3-farnback skill constitution"
+  }
+}

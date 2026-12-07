@@ -1,0 +1,1186 @@
+{
+  "formal": "EFV3_FARNBACK_PART_EXPORT_V1",
+  "write_id": "02161",
+  "mode": "flow_only",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "hold_frames": 5,
+  "morph_frames": 9,
+  "source_root": "/tmp/efv3_frames",
+  "source_count": 1097,
+  "source_hash": "ae10deb55c1318747e6d7b377711966ca069a89e217cf1f0ef2d7975bc13b8f9",
+  "method": "OpenCV Farneback half-res flow + full-res bidirectional warp + smoothstep; stream PART; no HSV; no MASTER",
+  "gates": {
+    "max_part_mb": 80,
+    "max_part_frames_soft": 120,
+    "no_master": true,
+    "no_hsv_dual": true,
+    "tmp_then_cp": true,
+    "resolution": "1920x1080"
+  },
+  "created_at": "2026-12-07T12:26:01+08:00",
+  "parts": [
+    {
+      "name": "PART00.mp4",
+      "sha256": "0660b1412b5b57abf15bacdb0a02904a30793b1f2c1bd7b9f29e2a78ec4c2448",
+      "bytes": 4646121,
+      "frame_start": 0,
+      "frame_end": 119,
+      "n_frames": 120,
+      "order": 0
+    },
+    {
+      "name": "PART01.mp4",
+      "sha256": "871e4ab6b899c7cdd426e5fdb09194bc76d457c8e31f54394be75cdc1431a4f4",
+      "bytes": 5084428,
+      "frame_start": 120,
+      "frame_end": 239,
+      "n_frames": 120,
+      "order": 1
+    },
+    {
+      "name": "PART02.mp4",
+      "sha256": "016a223d1c70fa6d6d98bd2ed90fd71458211cddcd4efaf68bdbfbe3f34542d4",
+      "bytes": 5389061,
+      "frame_start": 240,
+      "frame_end": 359,
+      "n_frames": 120,
+      "order": 2
+    },
+    {
+      "name": "PART03.mp4",
+      "sha256": "fd6cbdb760cfa6600c0b1bca7d11614981873fded44aea5aae8ab148aead2860",
+      "bytes": 5021505,
+      "frame_start": 360,
+      "frame_end": 479,
+      "n_frames": 120,
+      "order": 3
+    },
+    {
+      "name": "PART04.mp4",
+      "sha256": "ae2826ea149ac367bf3610ff85b008b9e51ee5db16f674f51e66ca6e6eff5866",
+      "bytes": 5280735,
+      "frame_start": 480,
+      "frame_end": 599,
+      "n_frames": 120,
+      "order": 4
+    },
+    {
+      "name": "PART05.mp4",
+      "sha256": "d6e87b818fcf4b59c780383d52b673d067b28245a0d0cae2b94d6df7d7e58259",
+      "bytes": 5199635,
+      "frame_start": 600,
+      "frame_end": 719,
+      "n_frames": 120,
+      "order": 5
+    },
+    {
+      "name": "PART06.mp4",
+      "sha256": "78b8fc30dc9e934ad079ff4a9e3bbb1149ba6c0e0485d52a061707d9344f7050",
+      "bytes": 5167364,
+      "frame_start": 720,
+      "frame_end": 839,
+      "n_frames": 120,
+      "order": 6
+    },
+    {
+      "name": "PART07.mp4",
+      "sha256": "0e9f2e935f9890e95d6c3cd838b7d2d838374c0d345c3f93250d3c6378284168",
+      "bytes": 5666095,
+      "frame_start": 840,
+      "frame_end": 959,
+      "n_frames": 120,
+      "order": 7
+    },
+    {
+      "name": "PART08.mp4",
+      "sha256": "ed84d0ea20b5809e1e3f139a3bf5be3fc9dd04609d412bf1a07325972723631c",
+      "bytes": 5021693,
+      "frame_start": 960,
+      "frame_end": 1079,
+      "n_frames": 120,
+      "order": 8
+    },
+    {
+      "name": "PART09.mp4",
+      "sha256": "10cd76cde268261da0dcd79a411d6db64a9fc4d5808a39d314cee76c42c356ab",
+      "bytes": 5561841,
+      "frame_start": 1080,
+      "frame_end": 1199,
+      "n_frames": 120,
+      "order": 9
+    },
+    {
+      "name": "PART10.mp4",
+      "sha256": "27b8cedefe7e1e8aea23a7ac1607c899ce21a8a450cba1445fa57f95b49733cf",
+      "bytes": 5187699,
+      "frame_start": 1200,
+      "frame_end": 1319,
+      "n_frames": 120,
+      "order": 10
+    },
+    {
+      "name": "PART11.mp4",
+      "sha256": "2d9e646f1cdd833b7021a6564e8cba6025d079dc531f601a87b8434835fcc6ea",
+      "bytes": 5113382,
+      "frame_start": 1320,
+      "frame_end": 1439,
+      "n_frames": 120,
+      "order": 11
+    },
+    {
+      "name": "PART12.mp4",
+      "sha256": "285feb7e686f3bca15bb1e67de886f052f4d31877bae11d90d68ad6bf6755927",
+      "bytes": 4512787,
+      "frame_start": 1440,
+      "frame_end": 1559,
+      "n_frames": 120,
+      "order": 12
+    },
+    {
+      "name": "PART13.mp4",
+      "sha256": "9bc71c0dac898f37b9948b0a064095e81ba7a0b50908a86022677dee5585973b",
+      "bytes": 5196102,
+      "frame_start": 1560,
+      "frame_end": 1679,
+      "n_frames": 120,
+      "order": 13
+    },
+    {
+      "name": "PART14.mp4",
+      "sha256": "1ca78787f40d0dbb13040a6e7c2e9cc2383a3540247b24f68e14d626ba36913a",
+      "bytes": 4704379,
+      "frame_start": 1680,
+      "frame_end": 1799,
+      "n_frames": 120,
+      "order": 14
+    },
+    {
+      "name": "PART15.mp4",
+      "sha256": "a7e352895a6f0fd0930d5cc5366735558a627d16e6ee1e146ca944e216b3cdee",
+      "bytes": 5148481,
+      "frame_start": 1800,
+      "frame_end": 1919,
+      "n_frames": 120,
+      "order": 15
+    },
+    {
+      "name": "PART16.mp4",
+      "sha256": "5fbc6ad462a261dd8ce5029f6547b686be0022a7f31dfecfcef414b015b1ab9d",
+      "bytes": 4756693,
+      "frame_start": 1920,
+      "frame_end": 2039,
+      "n_frames": 120,
+      "order": 16
+    },
+    {
+      "name": "PART17.mp4",
+      "sha256": "e1b4b59fb051480d50ad763f97b68bdcb7fcc128e6070366d774b8a8383c0511",
+      "bytes": 4893484,
+      "frame_start": 2040,
+      "frame_end": 2159,
+      "n_frames": 120,
+      "order": 17
+    },
+    {
+      "name": "PART18.mp4",
+      "sha256": "c483dea1098923f844bbe90c079d3be906df9caf1be0409a36e01c76cd499099",
+      "bytes": 5009908,
+      "frame_start": 2160,
+      "frame_end": 2279,
+      "n_frames": 120,
+      "order": 18
+    },
+    {
+      "name": "PART19.mp4",
+      "sha256": "a1bb0d9faf78b2a341187e5c6c8fc4d3d883a9df10565758153afca7a1f466ab",
+      "bytes": 5435429,
+      "frame_start": 2280,
+      "frame_end": 2399,
+      "n_frames": 120,
+      "order": 19
+    },
+    {
+      "name": "PART20.mp4",
+      "sha256": "5dce290e320dc0f5274f6e741947581d8ff38183308ec436b981872b31dec240",
+      "bytes": 5549576,
+      "frame_start": 2400,
+      "frame_end": 2519,
+      "n_frames": 120,
+      "order": 20
+    },
+    {
+      "name": "PART21.mp4",
+      "sha256": "881cfff637899f5ebc2860d8392cf08b7c9fad4aa35f52e01f24d12bfe54db91",
+      "bytes": 5141334,
+      "frame_start": 2520,
+      "frame_end": 2639,
+      "n_frames": 120,
+      "order": 21
+    },
+    {
+      "name": "PART22.mp4",
+      "sha256": "2c8824565a7453e71ceeda5da9eba4e70200fc389d73da00912ed6c440ac70ad",
+      "bytes": 5338525,
+      "frame_start": 2640,
+      "frame_end": 2759,
+      "n_frames": 120,
+      "order": 22
+    },
+    {
+      "name": "PART23.mp4",
+      "sha256": "255da5a2588436b428d61ba24205bfa15877cd2328aa37a9685f79e8749a4ffa",
+      "bytes": 5782067,
+      "frame_start": 2760,
+      "frame_end": 2879,
+      "n_frames": 120,
+      "order": 23
+    },
+    {
+      "name": "PART24.mp4",
+      "sha256": "a79a33df205c2d09b86536d238e5dc5831c84e846a97b80255cc675f67847a53",
+      "bytes": 5397002,
+      "frame_start": 2880,
+      "frame_end": 2999,
+      "n_frames": 120,
+      "order": 24
+    },
+    {
+      "name": "PART25.mp4",
+      "sha256": "eece29f2e345f820543fb818695afe9f04d4ddb54fd47c7cb25b599e5b71756e",
+      "bytes": 5234374,
+      "frame_start": 3000,
+      "frame_end": 3119,
+      "n_frames": 120,
+      "order": 25
+    },
+    {
+      "name": "PART26.mp4",
+      "sha256": "e906f56fae8619a78362dadfe7b964e5a72dea0b9fafabd47a05b39214a73991",
+      "bytes": 5287695,
+      "frame_start": 3120,
+      "frame_end": 3239,
+      "n_frames": 120,
+      "order": 26
+    },
+    {
+      "name": "PART27.mp4",
+      "sha256": "851b7abbb4b6f6e10287ce1c4b0dfd8370d6e8278c68ac455b092e247213239b",
+      "bytes": 5776578,
+      "frame_start": 3240,
+      "frame_end": 3359,
+      "n_frames": 120,
+      "order": 27
+    },
+    {
+      "name": "PART28.mp4",
+      "sha256": "93a48b5eb4763c79cc678dd819c7ef17d19456ef3da5330111fe80e8c313fb27",
+      "bytes": 5380260,
+      "frame_start": 3360,
+      "frame_end": 3479,
+      "n_frames": 120,
+      "order": 28
+    },
+    {
+      "name": "PART29.mp4",
+      "sha256": "8e7b6194b0c62c4d8eb1793410aaa36012c7b0b9646e94fb81973c8999e8b45c",
+      "bytes": 5172903,
+      "frame_start": 3480,
+      "frame_end": 3599,
+      "n_frames": 120,
+      "order": 29
+    },
+    {
+      "name": "PART30.mp4",
+      "sha256": "232dc99391e223ce7b84b2e10fd26262aaec91bc01e69c23aa8c49fe8333c38b",
+      "bytes": 5116150,
+      "frame_start": 3600,
+      "frame_end": 3719,
+      "n_frames": 120,
+      "order": 30
+    },
+    {
+      "name": "PART31.mp4",
+      "sha256": "f2ca93afc849a97e6aaf5112dc5455379350e8d4c8a1debec95a80c21a39159d",
+      "bytes": 4669584,
+      "frame_start": 3720,
+      "frame_end": 3839,
+      "n_frames": 120,
+      "order": 31
+    },
+    {
+      "name": "PART32.mp4",
+      "sha256": "614c054e38630569481f34a92db21023a87e469ccb7ae64e24719d585e986524",
+      "bytes": 4507676,
+      "frame_start": 3840,
+      "frame_end": 3959,
+      "n_frames": 120,
+      "order": 32
+    },
+    {
+      "name": "PART33.mp4",
+      "sha256": "0b982416cbac3517aa18d552a11751619724aaaacdaa2de78d72d02417dd611e",
+      "bytes": 4543165,
+      "frame_start": 3960,
+      "frame_end": 4079,
+      "n_frames": 120,
+      "order": 33
+    },
+    {
+      "name": "PART34.mp4",
+      "sha256": "a0d6c7ebbdc096fbe5959ca630c882d876b55977e2733c80d8c61aac90fd5803",
+      "bytes": 4489708,
+      "frame_start": 4080,
+      "frame_end": 4199,
+      "n_frames": 120,
+      "order": 34
+    },
+    {
+      "name": "PART35.mp4",
+      "sha256": "21026456775451c5654e9d3dd2893d64c0e5420263e5f3ba9a10f2406b2e6185",
+      "bytes": 4497145,
+      "frame_start": 4200,
+      "frame_end": 4319,
+      "n_frames": 120,
+      "order": 35
+    },
+    {
+      "name": "PART36.mp4",
+      "sha256": "e49ccff1bdbc6a1c2569a713e387dfb5b6cb3c1a809dc8c00722bce79b2a663c",
+      "bytes": 5075143,
+      "frame_start": 4320,
+      "frame_end": 4439,
+      "n_frames": 120,
+      "order": 36
+    },
+    {
+      "name": "PART37.mp4",
+      "sha256": "3fa3675a23306e70415fdaecdbbf0fdd2362e56277076e383a2580033925105e",
+      "bytes": 4210517,
+      "frame_start": 4440,
+      "frame_end": 4559,
+      "n_frames": 120,
+      "order": 37
+    },
+    {
+      "name": "PART38.mp4",
+      "sha256": "9b77e73d86398ae7cc0c9c96886cf0287f8a79af40b00077b961442d41ad0354",
+      "bytes": 4583027,
+      "frame_start": 4560,
+      "frame_end": 4679,
+      "n_frames": 120,
+      "order": 38
+    },
+    {
+      "name": "PART39.mp4",
+      "sha256": "16f4cbd80a6229ac9956a2dcdbd938b16f28ebcf60ac3f61bbc68c005dbc0e87",
+      "bytes": 5251963,
+      "frame_start": 4680,
+      "frame_end": 4799,
+      "n_frames": 120,
+      "order": 39
+    },
+    {
+      "name": "PART40.mp4",
+      "sha256": "ac93a78ae871982b9b1b6357bf4cc46a317a68bde11b0cbc799cea515e754260",
+      "bytes": 4249334,
+      "frame_start": 4800,
+      "frame_end": 4919,
+      "n_frames": 120,
+      "order": 40
+    },
+    {
+      "name": "PART41.mp4",
+      "sha256": "dac10409f1c476490fe0ea6564c0540dcf39beb1770ab7b12a9d46c9f30c1be3",
+      "bytes": 4853623,
+      "frame_start": 4920,
+      "frame_end": 5039,
+      "n_frames": 120,
+      "order": 41
+    },
+    {
+      "name": "PART42.mp4",
+      "sha256": "954e6c9558801ec9f2c339c72f30c266d3f688d4d6f728ca24f506889b1e1459",
+      "bytes": 4380856,
+      "frame_start": 5040,
+      "frame_end": 5159,
+      "n_frames": 120,
+      "order": 42
+    },
+    {
+      "name": "PART43.mp4",
+      "sha256": "b9c9dbf73431db66f953e8af07f832f4c52e88bfba56b4f2786e94620e012d45",
+      "bytes": 3961606,
+      "frame_start": 5160,
+      "frame_end": 5279,
+      "n_frames": 120,
+      "order": 43
+    },
+    {
+      "name": "PART44.mp4",
+      "sha256": "6f2fa5f4b2eb72b11a3fbc585ef5f8049d65fe6663e75df3569f1ecce250bc66",
+      "bytes": 4018768,
+      "frame_start": 5280,
+      "frame_end": 5399,
+      "n_frames": 120,
+      "order": 44
+    },
+    {
+      "name": "PART45.mp4",
+      "sha256": "9f5159f52a9e751980a401ce48583ff04a7fe841b85697578858a0de4928c4ea",
+      "bytes": 3967084,
+      "frame_start": 5400,
+      "frame_end": 5519,
+      "n_frames": 120,
+      "order": 45
+    },
+    {
+      "name": "PART46.mp4",
+      "sha256": "1a3e348d434ba64054bd52bc0899ca40613647533eb8622ad9366b51ff28563d",
+      "bytes": 3877938,
+      "frame_start": 5520,
+      "frame_end": 5639,
+      "n_frames": 120,
+      "order": 46
+    },
+    {
+      "name": "PART47.mp4",
+      "sha256": "e15534360f9130f0d42789d8e825fee7ec89479ea2e97e2e2ae307049eaf674c",
+      "bytes": 3981026,
+      "frame_start": 5640,
+      "frame_end": 5759,
+      "n_frames": 120,
+      "order": 47
+    },
+    {
+      "name": "PART48.mp4",
+      "sha256": "9228c9375024aea784ae1acc16baa51fdffc2dec4062cfe3ab5227f86b997a93",
+      "bytes": 3723847,
+      "frame_start": 5760,
+      "frame_end": 5879,
+      "n_frames": 120,
+      "order": 48
+    },
+    {
+      "name": "PART49.mp4",
+      "sha256": "20a701e364bc8ae0d58d5434738a4551d8b98d125ac247e1cd36fe9574ff3a62",
+      "bytes": 3844321,
+      "frame_start": 5880,
+      "frame_end": 5999,
+      "n_frames": 120,
+      "order": 49
+    },
+    {
+      "name": "PART50.mp4",
+      "sha256": "d0c0f6f99601ded299e36e6f7e8af342e6ce292e3ad476d3bb1eec53de4050e9",
+      "bytes": 4263319,
+      "frame_start": 6000,
+      "frame_end": 6119,
+      "n_frames": 120,
+      "order": 50
+    },
+    {
+      "name": "PART51.mp4",
+      "sha256": "0f0dd89664af582d9ee1a8f5c6c73606fc67006aaa4b85b129d7aead1b70591f",
+      "bytes": 4540877,
+      "frame_start": 6120,
+      "frame_end": 6239,
+      "n_frames": 120,
+      "order": 51
+    },
+    {
+      "name": "PART52.mp4",
+      "sha256": "ef52fda7da606dc958b13e0bc4ad0887e623d5c86b193330d13caf8fd5079a40",
+      "bytes": 3954916,
+      "frame_start": 6240,
+      "frame_end": 6359,
+      "n_frames": 120,
+      "order": 52
+    },
+    {
+      "name": "PART53.mp4",
+      "sha256": "f045af9dabcb5d29ad6d9d940ba2f75cd42fc01c537744bfe812140a0ec07cc5",
+      "bytes": 3716612,
+      "frame_start": 6360,
+      "frame_end": 6479,
+      "n_frames": 120,
+      "order": 53
+    },
+    {
+      "name": "PART54.mp4",
+      "sha256": "196091431a2137ec6100caa6f2a9d2e29ece664e94635bec2dbc8cc69641f617",
+      "bytes": 4616259,
+      "frame_start": 6480,
+      "frame_end": 6599,
+      "n_frames": 120,
+      "order": 54
+    },
+    {
+      "name": "PART55.mp4",
+      "sha256": "413bd10fc9b6d3435d78f1fa289d2fb512565adf711e7e217cfca0f87bc355a2",
+      "bytes": 4565893,
+      "frame_start": 6600,
+      "frame_end": 6719,
+      "n_frames": 120,
+      "order": 55
+    },
+    {
+      "name": "PART56.mp4",
+      "sha256": "cbf74d31192b5b2ead0cdfa350cd607d2dcc5e53c3081e1d1f52b55e2d2f5140",
+      "bytes": 4620397,
+      "frame_start": 6720,
+      "frame_end": 6839,
+      "n_frames": 120,
+      "order": 56
+    },
+    {
+      "name": "PART57.mp4",
+      "sha256": "2b1ac048319e851c582bf3d7cd0cf5b8e1a7561389f61a170b2a0b2fd18c63d4",
+      "bytes": 4925133,
+      "frame_start": 6840,
+      "frame_end": 6959,
+      "n_frames": 120,
+      "order": 57
+    },
+    {
+      "name": "PART58.mp4",
+      "sha256": "0d9bd2763c1e3eafee87e2774fc6966366969861ba111ea9c2fe2a31a82f4b31",
+      "bytes": 4708675,
+      "frame_start": 6960,
+      "frame_end": 7079,
+      "n_frames": 120,
+      "order": 58
+    },
+    {
+      "name": "PART59.mp4",
+      "sha256": "f8637681b4c62dece48b3dc09c1a503bfb83b4ce216606a368c4717085fec710",
+      "bytes": 4827731,
+      "frame_start": 7080,
+      "frame_end": 7199,
+      "n_frames": 120,
+      "order": 59
+    },
+    {
+      "name": "PART60.mp4",
+      "sha256": "fba4bad69e4a324f676839a35c0c8a31e84398fa4546dfcf2eddc3f011caf525",
+      "bytes": 4420202,
+      "frame_start": 7200,
+      "frame_end": 7319,
+      "n_frames": 120,
+      "order": 60
+    },
+    {
+      "name": "PART61.mp4",
+      "sha256": "41d4b7cfc42e1841021c702317f1bb86bed1f4857fe3cc736518dd3eb7124128",
+      "bytes": 4304605,
+      "frame_start": 7320,
+      "frame_end": 7439,
+      "n_frames": 120,
+      "order": 61
+    },
+    {
+      "name": "PART62.mp4",
+      "sha256": "37e928611da4581cb779f85b8e2f5b4754cc9616f8d6ab6728e768a5a0abe44a",
+      "bytes": 4477053,
+      "frame_start": 7440,
+      "frame_end": 7559,
+      "n_frames": 120,
+      "order": 62
+    },
+    {
+      "name": "PART63.mp4",
+      "sha256": "6cacccc63058d301004aa0f3f1d992bf915409755c1a1bcb720cc081794a6bde",
+      "bytes": 4474064,
+      "frame_start": 7560,
+      "frame_end": 7679,
+      "n_frames": 120,
+      "order": 63
+    },
+    {
+      "name": "PART64.mp4",
+      "sha256": "0f2519d7f8e1fc1e5f2bd84cffe4154192f9495c9e04142556716892f47148c7",
+      "bytes": 3826608,
+      "frame_start": 7680,
+      "frame_end": 7799,
+      "n_frames": 120,
+      "order": 64
+    },
+    {
+      "name": "PART65.mp4",
+      "sha256": "650ae77f0afaa004bf4d74d9ed60e7ade8e1fd4d2b7878641cdf36db85cb1ef0",
+      "bytes": 3552811,
+      "frame_start": 7800,
+      "frame_end": 7919,
+      "n_frames": 120,
+      "order": 65
+    },
+    {
+      "name": "PART66.mp4",
+      "sha256": "0b8083c8d16637b0b5dd9217394cd3f443621a4313e7f86688043bdedab0c51a",
+      "bytes": 4092494,
+      "frame_start": 7920,
+      "frame_end": 8039,
+      "n_frames": 120,
+      "order": 66
+    },
+    {
+      "name": "PART67.mp4",
+      "sha256": "7ae821867d667af8c12504745732e6db36482726b4a3c7fce0473b0c8ed653ba",
+      "bytes": 3953683,
+      "frame_start": 8040,
+      "frame_end": 8159,
+      "n_frames": 120,
+      "order": 67
+    },
+    {
+      "name": "PART68.mp4",
+      "sha256": "7534d2df8da8715a731ffe25867a70bc1992dc416121b0a03a6e3a8d6c2a66e4",
+      "bytes": 3176514,
+      "frame_start": 8160,
+      "frame_end": 8279,
+      "n_frames": 120,
+      "order": 68
+    },
+    {
+      "name": "PART69.mp4",
+      "sha256": "fad438072dfb722ccbefdc17e3b38aaa567e17a54dd860faa94e995a012b39b7",
+      "bytes": 4115800,
+      "frame_start": 8280,
+      "frame_end": 8399,
+      "n_frames": 120,
+      "order": 69
+    },
+    {
+      "name": "PART70.mp4",
+      "sha256": "d26f348bfaf2003756adc14ec578e2c3bd3224de63f4b4bae3e532ffb6b16800",
+      "bytes": 3827318,
+      "frame_start": 8400,
+      "frame_end": 8519,
+      "n_frames": 120,
+      "order": 70
+    },
+    {
+      "name": "PART71.mp4",
+      "sha256": "987e040a9b35c60693ce3c343aeb1c5f21f7e670bca843baea65644fff03a92e",
+      "bytes": 3508752,
+      "frame_start": 8520,
+      "frame_end": 8639,
+      "n_frames": 120,
+      "order": 71
+    },
+    {
+      "name": "PART72.mp4",
+      "sha256": "08b41f65b10c71cd9aa14d183385bc3f62d0d896855ef281efd25a72014197b1",
+      "bytes": 3641124,
+      "frame_start": 8640,
+      "frame_end": 8759,
+      "n_frames": 120,
+      "order": 72
+    },
+    {
+      "name": "PART73.mp4",
+      "sha256": "9902c3aee1e083e300981983d87c9ac28e5b6edfb04c39fd50b63f3fcbfa9099",
+      "bytes": 4354899,
+      "frame_start": 8760,
+      "frame_end": 8879,
+      "n_frames": 120,
+      "order": 73
+    },
+    {
+      "name": "PART74.mp4",
+      "sha256": "d4ac9b448d5d6b79df515f277d706aa94604eacc47c2e4379315f01d6a9ff2b3",
+      "bytes": 3933682,
+      "frame_start": 8880,
+      "frame_end": 8999,
+      "n_frames": 120,
+      "order": 74
+    },
+    {
+      "name": "PART75.mp4",
+      "sha256": "591101d11de6da0cec876956895ab9de9976f14381c1c8ac9f3995550062056e",
+      "bytes": 3731525,
+      "frame_start": 9000,
+      "frame_end": 9119,
+      "n_frames": 120,
+      "order": 75
+    },
+    {
+      "name": "PART76.mp4",
+      "sha256": "a6ae2477af177ee6fea41b5d301fd197796ae0f2bfe43ec1bad82079367c4322",
+      "bytes": 3998438,
+      "frame_start": 9120,
+      "frame_end": 9239,
+      "n_frames": 120,
+      "order": 76
+    },
+    {
+      "name": "PART77.mp4",
+      "sha256": "49b891bebfa94607f8c0e9a71a0df6f618ccb6dcbae0f2621c40290a5f0fa9bc",
+      "bytes": 3906297,
+      "frame_start": 9240,
+      "frame_end": 9359,
+      "n_frames": 120,
+      "order": 77
+    },
+    {
+      "name": "PART78.mp4",
+      "sha256": "fdcc7df211ad86576dba2c7e4044da90ddb58c86455a5c666af67ae9b87e6bb2",
+      "bytes": 3627832,
+      "frame_start": 9360,
+      "frame_end": 9479,
+      "n_frames": 120,
+      "order": 78
+    },
+    {
+      "name": "PART79.mp4",
+      "sha256": "324dc7f5f9d6dc4610cbb55bc11043b33924ac8220057d310ddeccff107a84cb",
+      "bytes": 3984849,
+      "frame_start": 9480,
+      "frame_end": 9599,
+      "n_frames": 120,
+      "order": 79
+    },
+    {
+      "name": "PART80.mp4",
+      "sha256": "d6ded0a7fca9a1d4dc6a243d10573cf1932c50b0a6f4d3186dc8fb2755fcfcfb",
+      "bytes": 4470324,
+      "frame_start": 9600,
+      "frame_end": 9719,
+      "n_frames": 120,
+      "order": 80
+    },
+    {
+      "name": "PART81.mp4",
+      "sha256": "1ed72f586538316d661450c8f6ba132d4801d5efb387a2af9f3b8d1f0708c03a",
+      "bytes": 4163295,
+      "frame_start": 9720,
+      "frame_end": 9839,
+      "n_frames": 120,
+      "order": 81
+    },
+    {
+      "name": "PART82.mp4",
+      "sha256": "eb9e2c28fc3def98487c1a27422342344010e450c90470ac49eb31b7f3149025",
+      "bytes": 3634295,
+      "frame_start": 9840,
+      "frame_end": 9959,
+      "n_frames": 120,
+      "order": 82
+    },
+    {
+      "name": "PART83.mp4",
+      "sha256": "0cccd67a1165feb001db22ec8f9f59460e8d080a939f76dbda5849c78759d27a",
+      "bytes": 4414599,
+      "frame_start": 9960,
+      "frame_end": 10079,
+      "n_frames": 120,
+      "order": 83
+    },
+    {
+      "name": "PART84.mp4",
+      "sha256": "3db7579fad08c16647de4e0281b2cec785bac6a50e3f100631ed89064094fd0a",
+      "bytes": 4652232,
+      "frame_start": 10080,
+      "frame_end": 10199,
+      "n_frames": 120,
+      "order": 84
+    },
+    {
+      "name": "PART85.mp4",
+      "sha256": "69822cf62d700b3efa0e8defd8623ccdffeef356eafa8733590d5ed53e993c28",
+      "bytes": 4420662,
+      "frame_start": 10200,
+      "frame_end": 10319,
+      "n_frames": 120,
+      "order": 85
+    },
+    {
+      "name": "PART86.mp4",
+      "sha256": "c62afc0a46c4fd4a24b10ed7875530b767163faf5839c1be25dfcb614894e155",
+      "bytes": 4770575,
+      "frame_start": 10320,
+      "frame_end": 10439,
+      "n_frames": 120,
+      "order": 86
+    },
+    {
+      "name": "PART87.mp4",
+      "sha256": "1f9393d57f96ec5d626fa872add3f0a245b3ba0dafe59733b6531f26f83974c0",
+      "bytes": 4379160,
+      "frame_start": 10440,
+      "frame_end": 10559,
+      "n_frames": 120,
+      "order": 87
+    },
+    {
+      "name": "PART88.mp4",
+      "sha256": "08493a26dec7da6b006c47008988d775cd87649057dcecdfc7414af354f3a301",
+      "bytes": 4596559,
+      "frame_start": 10560,
+      "frame_end": 10679,
+      "n_frames": 120,
+      "order": 88
+    },
+    {
+      "name": "PART89.mp4",
+      "sha256": "d065496cd0801caba08db16aa249ab89e19fbc419baab9833e803a5f52c2788f",
+      "bytes": 4634447,
+      "frame_start": 10680,
+      "frame_end": 10799,
+      "n_frames": 120,
+      "order": 89
+    },
+    {
+      "name": "PART90.mp4",
+      "sha256": "5176c11b870824c35dec7ced64594f00e35cfa30278d64e450b44e465bed4aa0",
+      "bytes": 4801830,
+      "frame_start": 10800,
+      "frame_end": 10919,
+      "n_frames": 120,
+      "order": 90
+    },
+    {
+      "name": "PART91.mp4",
+      "sha256": "aad98e447d087a10e63c8ada8573426e1d19d577f73352ae3d42598ac183e0fc",
+      "bytes": 4498053,
+      "frame_start": 10920,
+      "frame_end": 11039,
+      "n_frames": 120,
+      "order": 91
+    },
+    {
+      "name": "PART92.mp4",
+      "sha256": "6516cff7be4a933252ee1662ecb7bc44058c425a917ff93f751cb40d84e6ec7c",
+      "bytes": 4930181,
+      "frame_start": 11040,
+      "frame_end": 11159,
+      "n_frames": 120,
+      "order": 92
+    },
+    {
+      "name": "PART93.mp4",
+      "sha256": "3613fa09e9a780701143f93fb537296b4c70dea149ab5f83ac837924380b12ef",
+      "bytes": 4525687,
+      "frame_start": 11160,
+      "frame_end": 11279,
+      "n_frames": 120,
+      "order": 93
+    },
+    {
+      "name": "PART94.mp4",
+      "sha256": "f65f7fcf61f25bed01d20afab5d643b75eee8511932da3995341f832ddf82c9f",
+      "bytes": 5298075,
+      "frame_start": 11280,
+      "frame_end": 11399,
+      "n_frames": 120,
+      "order": 94
+    },
+    {
+      "name": "PART95.mp4",
+      "sha256": "45fbccbdb7d385cef54c7e78537e1b84e240aec3e346fee66081db6bda439c14",
+      "bytes": 4924371,
+      "frame_start": 11400,
+      "frame_end": 11519,
+      "n_frames": 120,
+      "order": 95
+    },
+    {
+      "name": "PART96.mp4",
+      "sha256": "2392a86671099a7a86a3a92becfbd42dcd67ef7e25213d6dfced14a964812c8e",
+      "bytes": 4294378,
+      "frame_start": 11520,
+      "frame_end": 11639,
+      "n_frames": 120,
+      "order": 96
+    },
+    {
+      "name": "PART97.mp4",
+      "sha256": "c4f4ec4779a908049ed5ea7771b695653aa0be1a6bcda25f2d282c4bb49c3793",
+      "bytes": 4579930,
+      "frame_start": 11640,
+      "frame_end": 11759,
+      "n_frames": 120,
+      "order": 97
+    },
+    {
+      "name": "PART98.mp4",
+      "sha256": "afd11e0612e34ec080afd5592d2980cab4c0cd16ab7f3efd839ca19c192581e4",
+      "bytes": 3616664,
+      "frame_start": 11760,
+      "frame_end": 11879,
+      "n_frames": 120,
+      "order": 98
+    },
+    {
+      "name": "PART99.mp4",
+      "sha256": "035690c087566a098660d1894d8d101a15d3ab239ff0911d857bf0d7d1c63dc4",
+      "bytes": 3668582,
+      "frame_start": 11880,
+      "frame_end": 11999,
+      "n_frames": 120,
+      "order": 99
+    },
+    {
+      "name": "PART100.mp4",
+      "sha256": "6ca971e0f15559186f61843a9eaac35b86162bfa34f37f6e1c503dc9aba4d5a5",
+      "bytes": 3598067,
+      "frame_start": 12000,
+      "frame_end": 12119,
+      "n_frames": 120,
+      "order": 100
+    },
+    {
+      "name": "PART101.mp4",
+      "sha256": "a676dab3774849b33acee41c426527f1136691649ff876abb22611c232813d08",
+      "bytes": 3502848,
+      "frame_start": 12120,
+      "frame_end": 12239,
+      "n_frames": 120,
+      "order": 101
+    },
+    {
+      "name": "PART102.mp4",
+      "sha256": "678e09a383bfc16ad2bf68ddeefc006145919362b5709db905baf01d54a3cdbe",
+      "bytes": 4116899,
+      "frame_start": 12240,
+      "frame_end": 12359,
+      "n_frames": 120,
+      "order": 102
+    },
+    {
+      "name": "PART103.mp4",
+      "sha256": "06547b4bcfb729682f4d76be4c929e2db7ab91ec03b597a324ba749dee57483f",
+      "bytes": 3936780,
+      "frame_start": 12360,
+      "frame_end": 12479,
+      "n_frames": 120,
+      "order": 103
+    },
+    {
+      "name": "PART104.mp4",
+      "sha256": "2370beaf5666d94d4b88c6258aa04d2c4131e82d08aebea47f426864be474060",
+      "bytes": 4210286,
+      "frame_start": 12480,
+      "frame_end": 12599,
+      "n_frames": 120,
+      "order": 104
+    },
+    {
+      "name": "PART105.mp4",
+      "sha256": "eca54ef3082b8721e4e117261c416956d2af9b94c894b63b7a9ea234cf9115ae",
+      "bytes": 4661662,
+      "frame_start": 12600,
+      "frame_end": 12719,
+      "n_frames": 120,
+      "order": 105
+    },
+    {
+      "name": "PART106.mp4",
+      "sha256": "1df5fef82f16edc50108e7a2df2b262d563bf8f4cb5686ca26ad794c9de276e2",
+      "bytes": 4458621,
+      "frame_start": 12720,
+      "frame_end": 12839,
+      "n_frames": 120,
+      "order": 106
+    },
+    {
+      "name": "PART107.mp4",
+      "sha256": "5f83c33ea5afcf22e55e9a5423bbae994e46b6319787836cec4a2ae0a2ae0347",
+      "bytes": 5859549,
+      "frame_start": 12840,
+      "frame_end": 12959,
+      "n_frames": 120,
+      "order": 107
+    },
+    {
+      "name": "PART108.mp4",
+      "sha256": "a08868f62c76c419c494292a3e06479d1463d1688f987e675718a3a105e59a05",
+      "bytes": 5931001,
+      "frame_start": 12960,
+      "frame_end": 13079,
+      "n_frames": 120,
+      "order": 108
+    },
+    {
+      "name": "PART109.mp4",
+      "sha256": "90eed32feb27802bbbb925d5d8dfc487bd473b7bfb5b9a85fc53f0b911f83976",
+      "bytes": 5827228,
+      "frame_start": 13080,
+      "frame_end": 13199,
+      "n_frames": 120,
+      "order": 109
+    },
+    {
+      "name": "PART110.mp4",
+      "sha256": "f7808b39c787e2995fd90b8b0b1bd9b266db391523190f44e6715a3c08d09ad3",
+      "bytes": 4972708,
+      "frame_start": 13200,
+      "frame_end": 13319,
+      "n_frames": 120,
+      "order": 110
+    },
+    {
+      "name": "PART111.mp4",
+      "sha256": "96e0a913bb0706ead0cd4c251a9032c49b09ff08be97ebb9ea5b1a2a01fea134",
+      "bytes": 5146059,
+      "frame_start": 13320,
+      "frame_end": 13439,
+      "n_frames": 120,
+      "order": 111
+    },
+    {
+      "name": "PART112.mp4",
+      "sha256": "f0468ab5ea2c6d414ee27f33fb54840635958373a07bf195489f996d2c2b19a7",
+      "bytes": 4724716,
+      "frame_start": 13440,
+      "frame_end": 13559,
+      "n_frames": 120,
+      "order": 112
+    },
+    {
+      "name": "PART113.mp4",
+      "sha256": "d0d0832329a74c0a1549af22366c780c0c88b74c68780d456a15fd9044935489",
+      "bytes": 5458479,
+      "frame_start": 13560,
+      "frame_end": 13679,
+      "n_frames": 120,
+      "order": 113
+    },
+    {
+      "name": "PART114.mp4",
+      "sha256": "b972d06c6d2479807cdf32c8129a8e6d73d0115ca7947b8c8d760957cf36d9f2",
+      "bytes": 4362516,
+      "frame_start": 13680,
+      "frame_end": 13799,
+      "n_frames": 120,
+      "order": 114
+    },
+    {
+      "name": "PART115.mp4",
+      "sha256": "0304a626bc4c55a88ed5094232699c4db3b3a0dada7607b008a6f0322707f3de",
+      "bytes": 4308813,
+      "frame_start": 13800,
+      "frame_end": 13919,
+      "n_frames": 120,
+      "order": 115
+    },
+    {
+      "name": "PART116.mp4",
+      "sha256": "3e51a8a1958c1eb5745dc2e184773c0baf3a8a598fa805b1b6b57075a20e59ba",
+      "bytes": 4670470,
+      "frame_start": 13920,
+      "frame_end": 14039,
+      "n_frames": 120,
+      "order": 116
+    },
+    {
+      "name": "PART117.mp4",
+      "sha256": "3f9c9f601906ed449b360326e4e95fa56ebac3bace451f49a2796acc3914cbfe",
+      "bytes": 4632460,
+      "frame_start": 14040,
+      "frame_end": 14159,
+      "n_frames": 120,
+      "order": 117
+    },
+    {
+      "name": "PART118.mp4",
+      "sha256": "46aaf420467e2eb3c3b6a4ffccc5a7089f3091370cca307281250e1d86c7fcb3",
+      "bytes": 5314282,
+      "frame_start": 14160,
+      "frame_end": 14279,
+      "n_frames": 120,
+      "order": 118
+    },
+    {
+      "name": "PART119.mp4",
+      "sha256": "43b61174382b1309bbbf659df9fd4f2eff60db5477d9bda17e39c14e3717e087",
+      "bytes": 4617415,
+      "frame_start": 14280,
+      "frame_end": 14399,
+      "n_frames": 120,
+      "order": 119
+    },
+    {
+      "name": "PART120.mp4",
+      "sha256": "d47c709af5192b775e8609102154ad6967577c8ed98d918b886910de2040b86e",
+      "bytes": 4366841,
+      "frame_start": 14400,
+      "frame_end": 14519,
+      "n_frames": 120,
+      "order": 120
+    },
+    {
+      "name": "PART121.mp4",
+      "sha256": "feda5c7a8d3c86b28931c3612727b9edba1aac620f046e856f8f2d7e29fcd7e5",
+      "bytes": 3548572,
+      "frame_start": 14520,
+      "frame_end": 14639,
+      "n_frames": 120,
+      "order": 121
+    },
+    {
+      "name": "PART122.mp4",
+      "sha256": "29c54e9317033da94fa58f6a4e3d71bc3e59c7c2c2a29b8e97060194a157d666",
+      "bytes": 3683605,
+      "frame_start": 14640,
+      "frame_end": 14759,
+      "n_frames": 120,
+      "order": 122
+    },
+    {
+      "name": "PART123.mp4",
+      "sha256": "a0da6889756b506c4a62b11732978b85ee23799c16b254b696f3356e0a05cec0",
+      "bytes": 3951634,
+      "frame_start": 14760,
+      "frame_end": 14879,
+      "n_frames": 120,
+      "order": 123
+    },
+    {
+      "name": "PART124.mp4",
+      "sha256": "d9302a9e62314fb324f8e446d536e4227b84c444eaf94526655e278422040337",
+      "bytes": 4311280,
+      "frame_start": 14880,
+      "frame_end": 14999,
+      "n_frames": 120,
+      "order": 124
+    },
+    {
+      "name": "PART125.mp4",
+      "sha256": "621d94b009a813e5977adcb0d2fa18297e524a9fef9cc864fca503f699da22d9",
+      "bytes": 5286592,
+      "frame_start": 15000,
+      "frame_end": 15119,
+      "n_frames": 120,
+      "order": 125
+    },
+    {
+      "name": "PART126.mp4",
+      "sha256": "26e5edabeec1c1441c48348cb608e02fc1a8164d9913c1788b9aa867a68d2336",
+      "bytes": 4695560,
+      "frame_start": 15120,
+      "frame_end": 15239,
+      "n_frames": 120,
+      "order": 126
+    },
+    {
+      "name": "PART127.mp4",
+      "sha256": "08ed86459be7c99065217366ee6f2af5b543f3aadba53c50943a4d586e454ea4",
+      "bytes": 4872564,
+      "frame_start": 15240,
+      "frame_end": 15348,
+      "n_frames": 109,
+      "order": 127
+    }
+  ],
+  "total_frames": 15349,
+  "total_duration_s": 639.542,
+  "parent_call": "user option 2 · true 1920x1080 Farneback",
+  "stills_from": "efv3-all-stills-1080p PART slideshow extract fps=5 · 1097 plates",
+  "hub_repo": "JUN-ZS/grok-thk-hub-link",
+  "private_repo": "JUN-ZS/efv3-farnback-1080-1097",
+  "pack_url": "https://github.com/JUN-ZS/efv3-farnback-1080-1097",
+  "write": "02161",
+  "zh": "EFV3 1097 靜圖 Farneback morph 1920x1080 PART-only（無 HSV／無 MASTER）"
+}

@@ -1,0 +1,114 @@
+{
+  "write": "02365",
+  "thumbs": [
+    {
+      "label": "F00_SPIKY_dens",
+      "file": "THUMBS/F00_SPIKY_dens.jpg",
+      "sha16": "4780738022faa602",
+      "src": "BOARD_F00_SPIKY_02362.jpg"
+    },
+    {
+      "label": "F01_GEGE_board",
+      "file": "THUMBS/F01_GEGE_board.jpg",
+      "sha16": "0f05c708ba40adf4",
+      "src": "BOARD_F01_GEGE_02363.jpg"
+    },
+    {
+      "label": "F01_peep_gege",
+      "file": "THUMBS/F01_peep_gege.jpg",
+      "sha16": "a201e36414c8d032",
+      "src": "PEEP_F01_GEGE_02363.jpg"
+    },
+    {
+      "label": "HAIR_lock_compare",
+      "file": "THUMBS/HAIR_lock_compare.jpg",
+      "sha16": "1008f304134c456f",
+      "src": "HAIR_LOCK_02362_COMPARE.jpg"
+    },
+    {
+      "label": "R_F00_F02_board",
+      "file": "THUMBS/R_F00_F02_board.jpg",
+      "sha16": "17782cc08dc97550",
+      "src": "BOARD_R_F00_F02_02361.jpg"
+    },
+    {
+      "label": "DENS_F00_F02",
+      "file": "THUMBS/DENS_F00_F02.jpg",
+      "sha16": "9da86c4407d5953c",
+      "src": "BOARD_DENS_F00_F02_02361.jpg"
+    },
+    {
+      "label": "CANVAS_SRS_F00",
+      "file": "THUMBS/CANVAS_SRS_F00.jpg",
+      "sha16": "1dfbfcf89ddf0cf9",
+      "src": "CANVAS_SRS_F00_02356.jpg"
+    },
+    {
+      "label": "BRIDGE_ISO",
+      "file": "THUMBS/BRIDGE_ISO.jpg",
+      "sha16": "a86a32a10f0b3e4c",
+      "src": "BRIDGE_ONLY_ISO_DENS_02355.jpg"
+    },
+    {
+      "label": "C656_board",
+      "file": "THUMBS/C656_board.jpg",
+      "sha16": "028c1143ae3d2df9",
+      "src": "C656_BOARD_02348.jpg"
+    },
+    {
+      "label": "TEACH_multi",
+      "file": "THUMBS/TEACH_multi.jpg",
+      "sha16": "d7524a53475f180d",
+      "src": "TEACH_MULTI.jpg"
+    },
+    {
+      "label": "TEACH_mini",
+      "file": "THUMBS/TEACH_mini.jpg",
+      "sha16": "3cf905184ae60024",
+      "src": "TEACH_MINI.jpg"
+    },
+    {
+      "label": "GOLD_R_spin",
+      "file": "THUMBS/GOLD_R_spin.jpg",
+      "sha16": "72c1cfad3093c2e6",
+      "src": "GOLD_R_SPIN.jpg"
+    },
+    {
+      "label": "UNDERSTAND",
+      "file": "THUMBS/UNDERSTAND.jpg",
+      "sha16": "555cab4b27250d0c",
+      "src": "UNDERSTAND_02348.jpg"
+    },
+    {
+      "label": "F00_R_SPIKY",
+      "file": "THUMBS/F00_R_SPIKY.jpg",
+      "sha16": "4c8af374d54eac8d",
+      "src": "d551b748-8306-40b7-bd33-1460252196ec.jpg"
+    },
+    {
+      "label": "F01_GEGE3",
+      "file": "THUMBS/F01_GEGE3.jpg",
+      "sha16": "e9f43489e7978bd5",
+      "src": "F01_GEGE3_02363.jpg"
+    },
+    {
+      "label": "F00_mid_SPIKY",
+      "file": "THUMBS/F00_mid_SPIKY.jpg",
+      "sha16": "470e849e0e1e177a",
+      "src": "91c32cd3-ad0c-450d-ae45-69c1badafada.jpg"
+    },
+    {
+      "label": "F00_dens_SPIKY",
+      "file": "THUMBS/F00_dens_SPIKY.jpg",
+      "sha16": "c7685fad963a0839",
+      "src": "81b5d399-8c19-4074-a874-120299bd093f.jpg"
+    },
+    {
+      "label": "face_SRC_75AE",
+      "file": "THUMBS/face_SRC_75AE.jpg",
+      "sha16": "6a10a976647e3abe",
+      "src": "fd720d20-9edc-4ac8-a73f-4326b91f4de9.jpg"
+    }
+  ],
+  "asof": "2026-12-08T03:17:10.268747+00:00"
+}

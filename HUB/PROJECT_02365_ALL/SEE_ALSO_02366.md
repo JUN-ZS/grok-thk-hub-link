@@ -1,0 +1,5 @@
+# See also 202366
+
+[HUB/PROJECT_02366_FULL_SCAN](../PROJECT_02366_FULL_SCAN)
+
+*tull project CANVASSCAN thumbs +191 + segment LOG S01-S59*

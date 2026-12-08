@@ -1,0 +1,14 @@
+{
+  "skill": "efv3-farnback",
+  "formal": "EFV3_FARNBACK_PART_EXPORT_V1",
+  "write_id": "02160",
+  "version": "1.0.0",
+  "status": "LOCKED",
+  "asof": "2026-12-07T11:29:06+00:00",
+  "entry": "SKILL.md",
+  "canonical": "EFV3_FARNBACK_PART_CONSTITUTION.md",
+  "call": "EFV3_FARNBACK_CALL.md",
+  "lock": "CONSTITUTION_LOCK_02160.json",
+  "schema": "MANIFEST_SCHEMA.json",
+  "one_liner": "Farneback 光流片：全專案 ALL 圖 · 1920×1080 · 分 PART 編碼 · 每 PART ≤80MB 或 ≤180 張 · 唔做單檔 MASTER 先 · 寫 /tmp 再 cp · 只交 PART00..N + MANIFEST(sha256) · 禁一次 pipe >100MB · 禁雙欄／色相輔助（除非我另叫）"
+}

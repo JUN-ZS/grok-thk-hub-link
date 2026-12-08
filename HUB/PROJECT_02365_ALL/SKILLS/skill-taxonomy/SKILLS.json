@@ -1,0 +1,156 @@
+[
+  {
+    "id": "SK_FULL_TILE",
+    "zh": "全TILE",
+    "en": "FULL_TILE",
+    "one": "全幅 peep 窗網（可含景）抽格 dens 再拼回",
+    "write_gold": [
+      "02149",
+      "02150"
+    ],
+    "PATH": "FULL_TILE",
+    "set": "SET_DIE_TILE"
+  },
+  {
+    "id": "SK_DIE_TILE",
+    "zh": "疊TILE",
+    "en": "STACK_TILE / DIE_TILE",
+    "one": "重疊 peep 網 + PoU 羽化疊拼（非斬邊）",
+    "write_gold": [
+      "02150"
+    ],
+    "set": "SET_DIE_TILE"
+  },
+  {
+    "id": "SK_STEEP_RESID",
+    "zh": "急降殘差",
+    "en": "STEEP_DIFF_FEATHER",
+    "one": "elev=GOLD+w·(dens-GOLD)；緣 w→0 心 w→1",
+    "write_gold": [
+      "02137",
+      "02139",
+      "02150"
+    ],
+    "set": "SET_DIE_TILE"
+  },
+  {
+    "id": "SK_DENS_X2_CRUSH",
+    "zh": "×2壓回 dens",
+    "en": "DENS_X2_CRUSH_TO_PEEP",
+    "one": "peep×2 dens 後 INTER_AREA 壓回 peep 再拼（細損）",
+    "write_gold": [
+      "02148",
+      "02150"
+    ],
+    "set": "SET_TRUE_DENS",
+    "note": "legacy 中途壓細"
+  },
+  {
+    "id": "SK_DENS_X4_NO_CRUSH",
+    "zh": "×4不壓細",
+    "en": "DENS_X4_NO_CRUSH",
+    "one": "peep×4 dens 保持 4× · 全幅×4 PoU · 禁中途壓 peep",
+    "write_gold": [
+      "02151"
+    ],
+    "set": "SET_TRUE_DENS"
+  },
+  {
+    "id": "SK_FOOT_LOCK_ROLE",
+    "zh": "角色腳鎖",
+    "en": "FOOT_LOCK_FROM_ROLE",
+    "one": "FLOOR 角色 vertical 權鎖腳 · 禁 canvas y 死貼",
+    "write_gold": [
+      "02141",
+      "02146",
+      "02148"
+    ],
+    "set": "SET_XIAN_LING"
+  },
+  {
+    "id": "SK_SHENG_SI",
+    "zh": "生死數",
+    "en": "SHENG_SI_SHU",
+    "one": "框人/角色/S 為生 · 寫死 y/pad/peep px 為死",
+    "write_gold": [
+      "02002",
+      "02146"
+    ],
+    "set": "SET_XIAN_LING"
+  },
+  {
+    "id": "SK_XIAN_LING",
+    "zh": "憲令解",
+    "en": "XIAN_LING_JIE",
+    "one": "頭鏈 K0b–K9 防錯閘 · Fail-Closed · 通用改BUG",
+    "write_gold": [
+      "02140",
+      "02142",
+      "02146"
+    ],
+    "set": "SET_XIAN_LING"
+  },
+  {
+    "id": "SK_BYTE_HUI",
+    "zh": "BYTE回",
+    "en": "BYTE_HUI / ROUNDTRIP",
+    "one": "§3 B_V108·H_k·CapByte·0x00 回流 Step0",
+    "write_gold": [
+      "02147"
+    ],
+    "set": "SET_BYTE_WAKE"
+  },
+  {
+    "id": "SK_BYTE_HUI_V2",
+    "zh": "BYTE回V2真升清",
+    "en": "BYTE_HUI_V2_TRUE_DENS",
+    "one": "鏈上真 dens + 角色腳 + 禁 bitexact 假 SEAL",
+    "write_gold": [
+      "02148"
+    ],
+    "set": "SET_BYTE_WAKE"
+  },
+  {
+    "id": "SK_WAKE_IP",
+    "zh": "總場WAKE IP楔核",
+    "en": "WAKE_IP_WEDGE_CORE",
+    "one": "總場出發收據 H0 · 全鏈拖下水 · 自驗跟命令",
+    "write_gold": [
+      "02083",
+      "02147",
+      "02149"
+    ],
+    "set": "SET_BYTE_WAKE"
+  },
+  {
+    "id": "SK_WAI_LI_GREEN",
+    "zh": "外力綠幕",
+    "en": "WAI_LI_GROK_GREEN",
+    "one": "Imagine 認人綠幕 · 非 GrabCut 冒 S",
+    "write_gold": [
+      "02134"
+    ],
+    "set": "SET_SHQ_RETURN"
+  },
+  {
+    "id": "SK_DONG_YUAN",
+    "zh": "洞緣歸真",
+    "en": "DONG_YUAN_GUI_ZHEN",
+    "one": "形從洞 · 質從升清 · 洞回 N0",
+    "write_gold": [
+      "01707",
+      "02133"
+    ],
+    "set": "SET_SHQ_RETURN"
+  },
+  {
+    "id": "SK_SHQ_RETURN",
+    "zh": "升清回位",
+    "en": "SHENGQING_HUIWEI",
+    "one": "高清 peep 硬貼回風景 · MULTI_RETURN",
+    "write_gold": [
+      "skill shengqing-huiwei"
+    ],
+    "set": "SET_SHQ_RETURN"
+  }
+]

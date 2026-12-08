@@ -1,0 +1,462 @@
+{
+  "write": "02152",
+  "id": "DNA_SKILL_TAXONOMY_WAKE_02152",
+  "zh": "技能定名·技能集·BYTE V2 總場自驗",
+  "version": "1.0.0",
+  "SKILLS": [
+    {
+      "id": "SK_FULL_TILE",
+      "zh": "全TILE",
+      "en": "FULL_TILE",
+      "one": "全幅 peep 窗網（可含景）抽格 dens 再拼回",
+      "write_gold": [
+        "02149",
+        "02150"
+      ],
+      "PATH": "FULL_TILE",
+      "set": "SET_DIE_TILE"
+    },
+    {
+      "id": "SK_DIE_TILE",
+      "zh": "疊TILE",
+      "en": "STACK_TILE / DIE_TILE",
+      "one": "重疊 peep 網 + PoU 羽化疊拼（非斬邊）",
+      "write_gold": [
+        "02150"
+      ],
+      "set": "SET_DIE_TILE"
+    },
+    {
+      "id": "SK_STEEP_RESID",
+      "zh": "急降殘差",
+      "en": "STEEP_DIFF_FEATHER",
+      "one": "elev=GOLD+w·(dens-GOLD)；緣 w→0 心 w→1",
+      "write_gold": [
+        "02137",
+        "02139",
+        "02150"
+      ],
+      "set": "SET_DIE_TILE"
+    },
+    {
+      "id": "SK_DENS_X2_CRUSH",
+      "zh": "×2壓回 dens",
+      "en": "DENS_X2_CRUSH_TO_PEEP",
+      "one": "peep×2 dens 後 INTER_AREA 壓回 peep 再拼（細損）",
+      "write_gold": [
+        "02148",
+        "02150"
+      ],
+      "set": "SET_TRUE_DENS",
+      "note": "legacy 中途壓細"
+    },
+    {
+      "id": "SK_DENS_X4_NO_CRUSH",
+      "zh": "×4不壓細",
+      "en": "DENS_X4_NO_CRUSH",
+      "one": "peep×4 dens 保持 4× · 全幅×4 PoU · 禁中途壓 peep",
+      "write_gold": [
+        "02151"
+      ],
+      "set": "SET_TRUE_DENS"
+    },
+    {
+      "id": "SK_FOOT_LOCK_ROLE",
+      "zh": "角色腳鎖",
+      "en": "FOOT_LOCK_FROM_ROLE",
+      "one": "FLOOR 角色 vertical 權鎖腳 · 禁 canvas y 死貼",
+      "write_gold": [
+        "02141",
+        "02146",
+        "02148"
+      ],
+      "set": "SET_XIAN_LING"
+    },
+    {
+      "id": "SK_SHENG_SI",
+      "zh": "生死數",
+      "en": "SHENG_SI_SHU",
+      "one": "框人/角色/S 為生 · 寫死 y/pad/peep px 為死",
+      "write_gold": [
+        "02002",
+        "02146"
+      ],
+      "set": "SET_XIAN_LING"
+    },
+    {
+      "id": "SK_XIAN_LING",
+      "zh": "憲令解",
+      "en": "XIAN_LING_JIE",
+      "one": "頭鏈 K0b–K9 防錯閘 · Fail-Closed · 通用改BUG",
+      "write_gold": [
+        "02140",
+        "02142",
+        "02146"
+      ],
+      "set": "SET_XIAN_LING"
+    },
+    {
+      "id": "SK_BYTE_HUI",
+      "zh": "BYTE回",
+      "en": "BYTE_HUI / ROUNDTRIP",
+      "one": "§3 B_V108·H_k·CapByte·0x00 回流 Step0",
+      "write_gold": [
+        "02147"
+      ],
+      "set": "SET_BYTE_WAKE"
+    },
+    {
+      "id": "SK_BYTE_HUI_V2",
+      "zh": "BYTE回V2真升清",
+      "en": "BYTE_HUI_V2_TRUE_DENS",
+      "one": "鏈上真 dens + 角色腳 + 禁 bitexact 假 SEAL",
+      "write_gold": [
+        "02148"
+      ],
+      "set": "SET_BYTE_WAKE"
+    },
+    {
+      "id": "SK_WAKE_IP",
+      "zh": "總場WAKE IP楔核",
+      "en": "WAKE_IP_WEDGE_CORE",
+      "one": "總場出發收據 H0 · 全鏈拖下水 · 自驗跟命令",
+      "write_gold": [
+        "02083",
+        "02147",
+        "02149"
+      ],
+      "set": "SET_BYTE_WAKE"
+    },
+    {
+      "id": "SK_WAI_LI_GREEN",
+      "zh": "外力綠幕",
+      "en": "WAI_LI_GROK_GREEN",
+      "one": "Imagine 認人綠幕 · 非 GrabCut 冒 S",
+      "write_gold": [
+        "02134"
+      ],
+      "set": "SET_SHQ_RETURN"
+    },
+    {
+      "id": "SK_DONG_YUAN",
+      "zh": "洞緣歸真",
+      "en": "DONG_YUAN_GUI_ZHEN",
+      "one": "形從洞 · 質從升清 · 洞回 N0",
+      "write_gold": [
+        "01707",
+        "02133"
+      ],
+      "set": "SET_SHQ_RETURN"
+    },
+    {
+      "id": "SK_SHQ_RETURN",
+      "zh": "升清回位",
+      "en": "SHENGQING_HUIWEI",
+      "one": "高清 peep 硬貼回風景 · MULTI_RETURN",
+      "write_gold": [
+        "skill shengqing-huiwei"
+      ],
+      "set": "SET_SHQ_RETURN"
+    }
+  ],
+  "SETS": [
+    {
+      "id": "SET_BYTE_WAKE",
+      "zh": "BYTE回·總場WAKE 技能集",
+      "en": "BYTE_WAKE_FAMILY",
+      "one": "第一鏈出發→全打通→再回流 · 能力憑證 · 自驗跟命令",
+      "skills": [
+        "SK_BYTE_HUI",
+        "SK_BYTE_HUI_V2",
+        "SK_WAKE_IP"
+      ],
+      "theory": "00_MASTER_ARCHITECTURE_AND_ROUNDTRIP_FORMULA.md §3",
+      "hub": "HUB_PUSH_02083 · commit 4863eff"
+    },
+    {
+      "id": "SET_DIE_TILE",
+      "zh": "疊TILE全幅升清 技能集",
+      "en": "DIE_TILE_FULL_FAMILY",
+      "one": "全TILE / 疊TILE / 急降殘差 · PATH=FULL_TILE 景可清",
+      "skills": [
+        "SK_FULL_TILE",
+        "SK_DIE_TILE",
+        "SK_STEEP_RESID"
+      ],
+      "PATH": "FULL_TILE"
+    },
+    {
+      "id": "SET_TRUE_DENS",
+      "zh": "真升清倍率 技能集",
+      "en": "TRUE_DENS_SCALE_FAMILY",
+      "one": "×2壓回 legacy vs ×4不壓細 native",
+      "skills": [
+        "SK_DENS_X2_CRUSH",
+        "SK_DENS_X4_NO_CRUSH"
+      ]
+    },
+    {
+      "id": "SET_XIAN_LING",
+      "zh": "憲令解·生死數 技能集",
+      "en": "XIAN_LING_SHENG_SI_FAMILY",
+      "one": "頭鏈防錯 · 生死框 · 角色腳 · 通用改BUG · 禁虛偽補",
+      "skills": [
+        "SK_XIAN_LING",
+        "SK_SHENG_SI",
+        "SK_FOOT_LOCK_ROLE"
+      ]
+    },
+    {
+      "id": "SET_SHQ_RETURN",
+      "zh": "升清回位·洞綠 技能集",
+      "en": "SHQ_RETURN_FAMILY",
+      "one": "洞緣 · 外力綠 · peep 回位（主體洞 PATH 可選）",
+      "skills": [
+        "SK_SHQ_RETURN",
+        "SK_DONG_YUAN",
+        "SK_WAI_LI_GREEN"
+      ],
+      "PATH_alt": "PEEP_SUBJECT"
+    }
+  ],
+  "MASTER": {
+    "name": "總場 WAKE IP 楔核 × BYTE回 V2 × 技能集",
+    "formula_zh": "WAKE出發 → 憲令解LOAD → 生死定框 → 疊TILE真dens → 角色腳 → SEAL/回流",
+    "chain": [
+      {
+        "P": "Step0",
+        "skill": "SK_WAKE_IP",
+        "set": "SET_BYTE_WAKE",
+        "do": "H0·B_V108·PATH聲明"
+      },
+      {
+        "P": "P1",
+        "skill": "SK_XIAN_LING",
+        "set": "SET_XIAN_LING",
+        "do": "K0b 載閘"
+      },
+      {
+        "P": "P2-P3",
+        "skill": "SK_SHENG_SI",
+        "set": "SET_XIAN_LING",
+        "do": "生框·禁死 px"
+      },
+      {
+        "P": "P3",
+        "skill": "SK_DIE_TILE",
+        "set": "SET_DIE_TILE",
+        "do": "疊 peep 網"
+      },
+      {
+        "P": "P5",
+        "skill": "SK_DENS_X4_NO_CRUSH|SK_BYTE_HUI_V2",
+        "set": "SET_TRUE_DENS",
+        "do": "真 dens 優先×4不壓"
+      },
+      {
+        "P": "P5-P7",
+        "skill": "SK_STEEP_RESID",
+        "set": "SET_DIE_TILE",
+        "do": "急降+PoU"
+      },
+      {
+        "P": "P5-P7",
+        "skill": "SK_FOOT_LOCK_ROLE",
+        "set": "SET_XIAN_LING",
+        "do": "角色腳"
+      },
+      {
+        "P": "P8",
+        "skill": "SK_BYTE_HUI",
+        "set": "SET_BYTE_WAKE",
+        "do": "Cap·SEAL·Fail-Closed"
+      }
+    ]
+  },
+  "bugs_new": [
+    {
+      "id": "BUG_PATH_UNDECLARED_MIX",
+      "zh": "FULL_TILE 與 PEEP_SUBJECT 未聲明就混用預期",
+      "where": "用戶問圈中景升清 · 未先 PATH 契約",
+      "si": "死：默認假設景不动",
+      "sheng": "收據 PATH=FULL_TILE|PEEP_SUBJECT 必填",
+      "K": "K0b/K3",
+      "gate": "G_PATH_DECLARE",
+      "set": "SET_DIE_TILE"
+    },
+    {
+      "id": "BUG_X2_CRUSH_AS_TRUE_DENS",
+      "zh": "×2 中途 AREA 壓 peep 冒充真升清細",
+      "where": "02148/02150 對 不壓細 命令",
+      "si": "死：壓細圖當 dens 完成",
+      "sheng": "SK_DENS_X4_NO_CRUSH 或明確標 CRUSH",
+      "K": "K6",
+      "gate": "G_NO_CRUSH_OR_LABEL",
+      "set": "SET_TRUE_DENS"
+    },
+    {
+      "id": "BUG_SCALE_GAIN_MISREPORT",
+      "zh": "tile Laplacian@4× 百倍 gain 未標尺度 · 易假 SEAL 敘事",
+      "where": "02151 tile dens_gain 60–100",
+      "si": "死：尺度混報",
+      "sheng": "報 gain 必須標 @native4× vs @L0size",
+      "K": "K9",
+      "gate": "G_GAIN_SCALE_LABEL",
+      "set": "SET_TRUE_DENS"
+    },
+    {
+      "id": "BUG_SKILL_UNNAMED",
+      "zh": "技能未定名 → 自驗無法對技能 BYTE",
+      "where": "本 write 前",
+      "si": "死：無名能力",
+      "sheng": "本 TAXONOMY 定名 + CapByte 對 skill id",
+      "K": "K0b",
+      "gate": "G_SKILL_NAMED_LOAD",
+      "set": "SET_BYTE_WAKE"
+    },
+    {
+      "id": "BUG_DEAD_Y_ALREADY_CATALOGED",
+      "zh": "02145 y 死貼（已入 02146）",
+      "where": "02145",
+      "si": "死 y 假腳",
+      "sheng": "G_FOOT_LOCK_FROM_ROLE",
+      "K": "K3/K6",
+      "gate": "G_SHENG_SI_NO_DEAD_PX",
+      "set": "SET_XIAN_LING"
+    }
+  ],
+  "gates_new": [
+    {
+      "id": "G_PATH_DECLARE",
+      "K": "K0b",
+      "rule": "收據必 PATH=FULL_TILE|PEEP_SUBJECT",
+      "fail": "PATH_UNDECLARED"
+    },
+    {
+      "id": "G_NO_CRUSH_OR_LABEL",
+      "K": "K6",
+      "rule": "中途壓 peep 必須標 SK_DENS_X2_CRUSH；默認真升清走 X4_NO_CRUSH",
+      "fail": "CRUSH_UNLABELED"
+    },
+    {
+      "id": "G_GAIN_SCALE_LABEL",
+      "K": "K9",
+      "rule": "gain 必標分辨率尺度 @4×|@L0",
+      "fail": "GAIN_SCALE_AMBIGUOUS"
+    },
+    {
+      "id": "G_SKILL_NAMED_LOAD",
+      "K": "K0b",
+      "rule": "P1 載入 TAXONOMY skill ids 入 Cap 表",
+      "fail": "SKILL_UNNAMED"
+    },
+    {
+      "id": "G_SET_FAMILY_BOUND",
+      "K": "K1",
+      "rule": "技能必屬且只報所屬技能集",
+      "fail": "ORPHAN_SKILL"
+    }
+  ],
+  "commands_audit": [
+    {
+      "id": "C1",
+      "zh": "技能定名",
+      "need": "SKILLS named",
+      "ok": true
+    },
+    {
+      "id": "C2",
+      "zh": "技能集大名",
+      "need": "SETS named",
+      "ok": true
+    },
+    {
+      "id": "C3",
+      "zh": "× BYTE V2 總場 WAKE",
+      "need": "MASTER chain",
+      "ok": true
+    },
+    {
+      "id": "C4",
+      "zh": "驗自己有什麼沒跟命令",
+      "need": "AUDIT FAIL list",
+      "ok": true
+    },
+    {
+      "id": "C5",
+      "zh": "故意調生死數",
+      "need": "bugs si/sheng",
+      "ok": true
+    },
+    {
+      "id": "C6",
+      "zh": "新BUG落頭鏈",
+      "need": "gates_new on K*",
+      "ok": true
+    },
+    {
+      "id": "C7",
+      "zh": "改BUG通用法非狹隘補",
+      "need": "generic steps",
+      "ok": true
+    },
+    {
+      "id": "C8",
+      "zh": "×4不壓細已定名入集",
+      "need": "SK_DENS_X4_NO_CRUSH",
+      "ok": true
+    },
+    {
+      "id": "C9",
+      "zh": "歷史×2壓回已標 legacy 非默認",
+      "need": "SK_DENS_X2_CRUSH note",
+      "ok": true
+    }
+  ],
+  "historical_fail": [
+    {
+      "write": "02148",
+      "miss": [
+        "G_NO_CRUSH_OR_LABEL",
+        "G_PATH_DECLARE"
+      ],
+      "note": "BYTE V2 真 dens 但×2壓回未標；PATH 口頭 FULL_TILE"
+    },
+    {
+      "write": "02150",
+      "miss": [
+        "G_NO_CRUSH_OR_LABEL"
+      ],
+      "note": "疊TILE SEAL 但×2壓 peep"
+    },
+    {
+      "write": "02151",
+      "miss": [
+        "G_GAIN_SCALE_LABEL"
+      ],
+      "note": "×4不壓 OK · tile gain 未標尺度（已在 METRICS 有 dual gain 可補）"
+    },
+    {
+      "write": "02145",
+      "miss": [
+        "G_SHENG_SI_NO_DEAD_PX",
+        "G_FOOT_LOCK_FROM_ROLE"
+      ],
+      "note": "死 y bitexact 假腳"
+    }
+  ],
+  "generic_fix": {
+    "name": "改BUG通用法（技能集×生死數×BYTE）",
+    "steps": [
+      "1 症狀 → 落帶 HEAD|TORSO|FOOT|BG|FRAME|SCALE|PATH",
+      "2 對技能集 SET_* 與 skill id",
+      "3 對頭鏈最近 K（PATH/名→K0b · 框→K3 · dens→K6 · SEAL→K9）",
+      "4 升 G_* · 定名入 TAXONOMY · CapByte 對 skill",
+      "5 Cap=0x00 → FAIL_CLOSED 回流 Step0 · 禁末端像素補丁",
+      "6 DEAD 入冊 · WAKE_NEG"
+    ]
+  },
+  "SEAL_TAXONOMY": true,
+  "asof": "2026-12-02T15:51:59.716775+00:00",
+  "H0": "a7651e838cf3228c0da7b16ba3a93110ce53faf2dc88fed2e0dab627001b39bd"
+}

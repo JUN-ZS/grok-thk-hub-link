@@ -1,7 +1,8 @@
 # 三鏡換景連動 SET × 0.1s I-frame 時間線載體憲（全 SET 洞內升清 → 自出 A.R 片 · write 02369）
 
 > **SEAL**：`0xFF`（已實測通過 `SET_1 紅岩峽谷 → SET_2 暴雨古石橋` 兩組 6 鏡 + `0.125s` 強制 I-frame 壓縮回抽）  
-> **給下一 AI 的一句話**：本規格打通 **「三鏡換景連動（中景全相→迎景→遠景）× 雙人閃縮跨幀接龍 × 0.1s I-frame 時間線低 MB 載體 × 02224 分洞 i2i 升清 × 自出 A.R / DIRBUS 7 成片」**，可直接整包接棒跑完升清與成片。
+> **給下一 AI 的一句話**：本規格打通 **「三鏡換景連動（中景全相→迎景→遠景）× 雙人閃縮跨幀接龍 × 0.1s I-frame 時間線低 MB 載體 × 02224 分洞 i2i 升清 × 自出 A.R / DIRBUS 7 成片」**，可直接整包接棒跑完升清與成片。  
+> **二進位包**：因 GitHub／單次上傳 ≤10 MB，完整包在 Google Drive（見 [`DRIVE_PACK_02369.md`](./DRIVE_PACK_02369.md)）。
 
 ---
 
@@ -39,9 +40,12 @@
 【NEXT-AI HANDOFF · 全 SET 分洞升清 + 自出 A.R 片 · write 02369】
 LOAD:
   - 本檔：HUB/INPAINT_KIT_SRS_F01_F02_02368/TIMELINE_SET_AR_SPEC.md
+  - 二進位地圖：HUB/INPAINT_KIT_SRS_F01_F02_02368/DRIVE_PACK_02369.md
+  - Drive 總入口：https://drive.google.com/drive/folders/1VolhsNnyFSkscH5xvVr6jrAX5DU0y2Lm
+    （下載 4 子 zip + PART00.mp4 + BOARD；解壓歸位 SRS_SET1_SET2_PACK_02369/）
   - 總召回：HUB/TEACH/TEACH_NEXT_AI_SHUANG_REN_SHAN.md
   - 成片憲：HUB/PROJECT_02365_ALL/MEM/POST_AR_TO_DIRBUS7_EDIT.md
-  - 載體包：SRS_SET1_SET2_TIMELINE_INPAINT_AR_PACK_02369.zip（含 TIMELINE_INDEX.json + INPAINT_MANIFEST.json + PART00.mp4）
+  - 載體索引：包內 TIMELINE_INDEX.json + INPAINT_MANIFEST.json + SET1_SET2_TIMELINE_CARRIER_PART00.mp4
 
 STEP A · 時間線抽針與全 SET 洞內 i2i 升清（Mode 1 → Mode 2）:
   1. 依 TIMELINE_INDEX.json 抽取各 SET 的 0.125s 強制 I-frame，或直接讀取包內各目標 4 件套。

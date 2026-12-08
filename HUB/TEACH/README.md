@@ -1,0 +1,6 @@
+# TEACH
+
+下一 AI 雙人閃流程教材。
+
+- TEACH_NEXT_AI_SHUANG_REN_SHAN.md
+- CALL_TEACH_NEXT.md

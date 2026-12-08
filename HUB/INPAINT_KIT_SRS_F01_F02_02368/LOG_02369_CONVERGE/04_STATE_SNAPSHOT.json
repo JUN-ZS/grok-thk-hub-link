@@ -1,0 +1,23 @@
+{
+  "write": "02369",
+  "asof": "2026-12-08T16:02:00+08:00",
+  "hub_commit_bin": "f4eb8f7",
+  "step1": "0xFF",
+  "step2": "REVIEW_VISUAL (4 holes holepath + dual WIDE)",
+  "step3": "REVIEW_VISUAL (FLF PART00 raw)",
+  "step4": "NOT_STARTED",
+  "artifacts": {
+    "pack_dir": "/workspace/artifacts/SRS_SET1_SET2_PACK_02369",
+    "SET1_DUAL": "SET1_CANYON_MODE2_WIDE_DUAL_T1T2.jpg",
+    "SET2_DUAL": "SET2_STORM_BRIDGE_MODE2_WIDE_DUAL_T1T2.jpg",
+    "FLF_PART00": "FLF_SET1_SET2_CHAIN_PART00.mp4",
+    "FLF_sha256": "439e27a26047dbecf6567c9ba18d5b3396f99850a40674d83918d54df6fb1de4",
+    "receipts": [
+      "RECEIPT_02369_STEP1_PREFLIGHT.json",
+      "RECEIPT_02369_STEP2_SET1_T1_HOLEPATH.json",
+      "RECEIPT_02369_STEP2_BATCH3.json",
+      "RECEIPT_02369_STEP3_FLF.json"
+    ]
+  },
+  "next_ai_priority": "STEP4 A.R tempo → DIRBUS 7 on FLF_SET1_SET2_CHAIN_PART00.mp4 OR human REWORK peep"
+}

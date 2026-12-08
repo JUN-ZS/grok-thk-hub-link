@@ -1,0 +1,125 @@
+{
+  "write": "02368_INPAINT_KIT_02224_STYLE",
+  "based_on": "HUB_PUSH_02224_V141_0_02218_MIX_INPAINT_KIT (b0956697)",
+  "scene": "SHUANG_REN_SHAN_SUO_F01_F02_DOMINO",
+  "master_size": [
+    2720,
+    1530
+  ],
+  "face_ref": "00_FACE_REF_75AE_SPIKY.jpg",
+  "mask_convention": "255 = exact target hole (independent solid / cyan wire silhouette), 0 = locked canyon background, cast ground shadows & boot dust",
+  "usage_for_other_inpaint_ai": {
+    "mode_1_exact_hole_inpaint": "Feed *_01_EXT_ROI.jpg (or *_04_SRS_MIX_INIT.jpg) + *_03_EXACT_HOLE_MASK_0_255.png + *_02_GEGE_DENS_REF.png (and 00_FACE_REF_75AE_SPIKY.jpg for T1_SOLID) into Flux Fill / PowerPaint (fitting_degree=1.0) / BrushNet / ComfyUI Inpaint Crop & Stitch with denoise 0.45-0.65.",
+    "mode_2_hard_alpha1_composite": "After inpainting, paste ONLY pixels where mask==255 back onto {FID}_00_MASTER_EXT_SHADOW_2720x1530.jpg at bbox with alpha===1 (0px feather or 1px anti-alias) so 100% of EXT cast ground shadows and canyon cliffs remain untouched."
+  },
+  "targets": [
+    {
+      "id": "F01_T1_SOLID_75AE",
+      "frame": "F01",
+      "role": "T1_SOLID_75AE",
+      "move": "ready_guard_low (low crouched defensive stance, both gloved fists raised tight near chest/chin)",
+      "bbox": [
+        770,
+        434,
+        1413,
+        1230
+      ],
+      "tile_size": [
+        643,
+        796
+      ],
+      "measured_s": 0.455,
+      "match_corr": 0.9908,
+      "hole_area_px": 92771,
+      "mask_convention": "255=EXACT_INPAINT_HOLE, 0=LOCKED_EXT_BG_AND_CAST_SHADOWS",
+      "files": {
+        "ext_roi": "F01_T1_SOLID_75AE_01_EXT_ROI.jpg",
+        "gege_dens_ref": "F01_T1_SOLID_75AE_02_GEGE_DENS_REF.png",
+        "exact_hole_mask_0_255": "F01_T1_SOLID_75AE_03_EXACT_HOLE_MASK_0_255.png",
+        "srs_mix_init": "F01_T1_SOLID_75AE_04_SRS_MIX_INIT.jpg"
+      },
+      "recommended_inpaint_prompt": "photorealistic crisp high-detail East Asian female martial artist matching 00_FACE_REF_75AE_SPIKY (short upright spiky golden Super Saiyan hair, NO long hair, teal eyes), wearing open white short-sleeved gi over black tank top, black sash, grey cargo pants, black fingerless gloves, black combat boots, executing ready_guard_low (low crouched defensive stance, both gloved fists raised tight near chest/chin), warm golden-hour desert canyon sunlight, exact silhouette match inside mask"
+    },
+    {
+      "id": "F01_T2_CYAN_WIRE",
+      "frame": "F01",
+      "role": "T2_CYAN_WIRE",
+      "move": "step_in_jab (stepping forward dynamically, lead arm snapped straight out horizontally)",
+      "bbox": [
+        1216,
+        444,
+        1967,
+        1229
+      ],
+      "tile_size": [
+        751,
+        785
+      ],
+      "measured_s": 0.455,
+      "match_corr": 0.9851,
+      "hole_area_px": 84875,
+      "mask_convention": "255=EXACT_INPAINT_HOLE, 0=LOCKED_EXT_BG_AND_CAST_SHADOWS",
+      "files": {
+        "ext_roi": "F01_T2_CYAN_WIRE_01_EXT_ROI.jpg",
+        "gege_dens_ref": "F01_T2_CYAN_WIRE_02_GEGE_DENS_REF.png",
+        "exact_hole_mask_0_255": "F01_T2_CYAN_WIRE_03_EXACT_HOLE_MASK_0_255.png",
+        "srs_mix_init": "F01_T2_CYAN_WIRE_04_SRS_MIX_INIT.jpg"
+      },
+      "recommended_inpaint_prompt": "100% pure glowing translucent cyan-blue 3D polygon wireframe hologram twin of the female martial artist with short spiky hair, zero solid skin or cloth, executing step_in_jab (stepping forward dynamically, lead arm snapped straight out horizontally), crisp glowing grid lines, exact silhouette match inside mask"
+    },
+    {
+      "id": "F02_T1_SOLID_75AE",
+      "frame": "F02",
+      "role": "T1_SOLID_75AE",
+      "move": "step_in_jab (stepping forward dynamically, lead arm snapped straight out horizontally, rear fist guarding chin)",
+      "bbox": [
+        770,
+        436,
+        1497,
+        1231
+      ],
+      "tile_size": [
+        727,
+        795
+      ],
+      "measured_s": 0.455,
+      "match_corr": 0.9563,
+      "hole_area_px": 96111,
+      "mask_convention": "255=EXACT_INPAINT_HOLE, 0=LOCKED_EXT_BG_AND_CAST_SHADOWS",
+      "files": {
+        "ext_roi": "F02_T1_SOLID_75AE_01_EXT_ROI.jpg",
+        "gege_dens_ref": "F02_T1_SOLID_75AE_02_GEGE_DENS_REF.png",
+        "exact_hole_mask_0_255": "F02_T1_SOLID_75AE_03_EXACT_HOLE_MASK_0_255.png",
+        "srs_mix_init": "F02_T1_SOLID_75AE_04_SRS_MIX_INIT.jpg"
+      },
+      "recommended_inpaint_prompt": "photorealistic crisp high-detail East Asian female martial artist matching 00_FACE_REF_75AE_SPIKY (short upright spiky golden Super Saiyan hair, NO long hair, teal eyes), wearing open white short-sleeved gi over black tank top, black sash, grey cargo pants, black fingerless gloves, black combat boots, executing step_in_jab (stepping forward dynamically, lead arm snapped straight out horizontally, rear fist guarding chin), warm golden-hour desert canyon sunlight, exact silhouette match inside mask"
+    },
+    {
+      "id": "F02_T2_CYAN_WIRE",
+      "frame": "F02",
+      "role": "T2_CYAN_WIRE",
+      "move": "rising_uppercut (explosive rising uppercut punch, right fist driving vertically upward above head, front knee lifting)",
+      "bbox": [
+        1294,
+        382,
+        1842,
+        1194
+      ],
+      "tile_size": [
+        548,
+        812
+      ],
+      "measured_s": 0.4925,
+      "match_corr": 0.9829,
+      "hole_area_px": 85706,
+      "mask_convention": "255=EXACT_INPAINT_HOLE, 0=LOCKED_EXT_BG_AND_CAST_SHADOWS",
+      "files": {
+        "ext_roi": "F02_T2_CYAN_WIRE_01_EXT_ROI.jpg",
+        "gege_dens_ref": "F02_T2_CYAN_WIRE_02_GEGE_DENS_REF.png",
+        "exact_hole_mask_0_255": "F02_T2_CYAN_WIRE_03_EXACT_HOLE_MASK_0_255.png",
+        "srs_mix_init": "F02_T2_CYAN_WIRE_04_SRS_MIX_INIT.jpg"
+      },
+      "recommended_inpaint_prompt": "100% pure glowing translucent cyan-blue 3D polygon wireframe hologram twin of the female martial artist with short spiky hair, zero solid skin or cloth, executing rising_uppercut (explosive rising uppercut punch, right fist driving vertically upward above head, front knee lifting), crisp glowing grid lines, exact silhouette match inside mask"
+    }
+  ]
+}

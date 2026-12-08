@@ -1,0 +1,10 @@
+# HUB_PUSH_02366 · FULL SCAN THUMBS + 逐段 LOG
+
+- **THUMBS/** · 191 張各自縮圖（全專案 CANVAS/BOARD SCAN）
+- **BOARDS/THUMB_SHEET_00…05** · 總覽板
+- **LOG/CONVERSATION_LOG_SEGMENTS_02366.md** · 你每一段指令的主旨/運作/改的意思（S01–S59）
+- **THUMBS/INDEX.json** · src 對照 + phase 標籤
+
+入口（推上後）：`HUB/PROJECT_02366_FULL_SCAN/`
+
+asof 2026-12-08T03:46:04.753034+00:00

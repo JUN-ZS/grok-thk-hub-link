@@ -1,0 +1,69 @@
+{
+  "write": "02369",
+  "targets": [
+    {
+      "id": "SET1_CANYON_T1_SOLID_75AE",
+      "set_id": "SET1_CANYON",
+      "scene": "Golden-Hour Red Rock Canyon Plateau",
+      "role": "T1_SOLID_75AE",
+      "move": "ready_guard_low",
+      "bbox": [
+        770,
+        434,
+        1432,
+        1230
+      ],
+      "measured_s": 0.455,
+      "match_corr": 0.9913,
+      "hole_area_px": 93155
+    },
+    {
+      "id": "SET1_CANYON_T2_CYAN_WIRE",
+      "set_id": "SET1_CANYON",
+      "scene": "Golden-Hour Red Rock Canyon Plateau",
+      "role": "T2_CYAN_WIRE",
+      "move": "step_in_jab",
+      "bbox": [
+        1212,
+        442,
+        1968,
+        1208
+      ],
+      "measured_s": 0.4575,
+      "match_corr": 0.9845,
+      "hole_area_px": 85437
+    },
+    {
+      "id": "SET2_STORM_BRIDGE_T1_SOLID_75AE",
+      "set_id": "SET2_STORM_BRIDGE",
+      "scene": "Stormy Twilight Ancient Ruined Stone Bridge",
+      "role": "T1_SOLID_75AE",
+      "move": "step_in_jab",
+      "bbox": [
+        688,
+        462,
+        1529,
+        1352
+      ],
+      "measured_s": 0.5225,
+      "match_corr": 0.9803,
+      "hole_area_px": 128483
+    },
+    {
+      "id": "SET2_STORM_BRIDGE_T2_CYAN_WIRE",
+      "set_id": "SET2_STORM_BRIDGE",
+      "scene": "Stormy Twilight Ancient Ruined Stone Bridge",
+      "role": "T2_CYAN_WIRE",
+      "move": "rising_uppercut",
+      "bbox": [
+        1284,
+        450,
+        1870,
+        1304
+      ],
+      "measured_s": 0.525,
+      "match_corr": 0.9747,
+      "hole_area_px": 97079
+    }
+  ]
+}

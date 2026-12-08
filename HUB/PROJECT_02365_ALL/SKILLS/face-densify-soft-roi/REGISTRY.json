@@ -1,0 +1,304 @@
+{
+  "skill": "face-densify-soft-roi",
+  "code": "FACE_DENSIFY_SOFT_ROI",
+  "zh": "格格2／格格3／格格NO.2+3／格格NO.EXT+3／臉線鎖白殺",
+  "version": "1.4.0",
+  "write_id": "01764",
+  "asof": "2026-11-15T18:25+08",
+  "canonical_file": "GEGE_CANONICAL.md",
+  "name_file": "GEGE_NAME.md",
+  "preflight_required": true,
+  "no_a8b": true,
+  "qa_chain": "PIPI_SRC_PASS_REVIEW",
+  "peep_cols": [
+    "SRC",
+    "格格2",
+    "格格3",
+    "格格NO.2+3",
+    "格格NO.EXT+3"
+  ],
+  "methods": {
+    "GEGE2_SOFT_FULL_V1": {
+      "憲名": "格格2",
+      "code": "GEGE2",
+      "alias": [
+        "COL2_SOFT_FULL",
+        "COL2",
+        "soft全幅",
+        "SOFT_FULL"
+      ],
+      "kind": "densify_fullframe_i2i",
+      "hub": "hub_face_only_soft",
+      "prompt": "PROMPT_COL2_SOFT_FULL.txt",
+      "body_scene": "may_micro_change",
+      "eye_lock": "hard",
+      "a8b": false,
+      "strength": "VERY_LOW",
+      "status_success": "COMPLETE_RANGE_FACE_ONLY_SOFT"
+    },
+    "GEGE3_SOFT_ROI_PASTE_V1": {
+      "憲名": "格格3",
+      "code": "GEGE3",
+      "alias": [
+        "COL3_SOFT_ROI_PASTE",
+        "COL3",
+        "soft→ROI→paste",
+        "SOFT_ROI_PASTE"
+      ],
+      "kind": "densify_roi_feather_paste",
+      "depends_on": "GEGE2_SOFT_FULL_V1",
+      "hub": "hub_soft_roi_paste",
+      "prompt_crop": "PROMPT_COL3_CROP_DENSIFY.txt",
+      "body_scene": "100_percent_SRC_pixels",
+      "yunet": "score_max",
+      "blend": {
+        "dens_over_soft": 0.3,
+        "src_face": 0.6,
+        "softpath_over_src_face": 0.4
+      },
+      "paste": "elliptical_gaussian_feather",
+      "status_success": "COMPLETE_RANGE_SOFT_ROI_PASTE"
+    },
+    "GEGE_NO_2PLUS3_HYBRID_V1": {
+      "憲名": "格格NO.2+3",
+      "code": "GEGE_NO_2PLUS3",
+      "alias": [
+        "格格2+3",
+        "hybrid各取",
+        "GEGE23",
+        "NO.2+3",
+        "GEGE_HYBRID_23"
+      ],
+      "kind": "hybrid_body_clear_plus_face_roi",
+      "formal": "GEGE_NO_2PLUS3_HYBRID_V1",
+      "write": "01762",
+      "takes": {
+        "格格2": "全畫面清 · 不動臉（身/大衣/鍵/景 densify + SRC臉硬還原）",
+        "格格3": "臉 ROI 極輕 densify → blend → 橢圓羽化貼回"
+      },
+      "depends_on": [
+        "GEGE2_SOFT_FULL_V1",
+        "GEGE3_SOFT_ROI_PASTE_V1"
+      ],
+      "prompt_body": "PROMPT_GEGE2_BODY_ONLY.txt",
+      "prompt_face_crop": "PROMPT_COL3_CROP_DENSIFY.txt",
+      "hub_body": "hub_gege2_body_only",
+      "hub": "hub_gege_hybrid_23",
+      "body_scene": "cleared_i2i_kept_on_canvas",
+      "face": "gege3_roi_on_body_canvas",
+      "yunet": "score_max",
+      "blend": {
+        "dens_over_soft": 0.3,
+        "src_face": 0.6,
+        "softpath_over_src_face": 0.4
+      },
+      "paste": "elliptical_gaussian_feather",
+      "a8b": false,
+      "strength": "VERY_LOW",
+      "status_success": "COMPLETE_RANGE_GEGE_NO_2PLUS3"
+    },
+    "EXT_Y_UNSHARP_V1": {
+      "憲名": "EXT身清",
+      "code": "EXT",
+      "alias": [
+        "Y-unsharp",
+        "外力身清",
+        "GEGE2_EXT"
+      ],
+      "kind": "densify_fullframe_y_unsharp_no_i2i",
+      "hub": "hub_gege2_ext_dens",
+      "amount": 0.55,
+      "radius": 1.2,
+      "y_only": true,
+      "i2i": false,
+      "face_restore": "SRC_ellipse_hard",
+      "a8b": false,
+      "status_success": "COMPLETE_RANGE_EXT_DENS"
+    },
+    "GEGE_NO_EXTPLUS3_HYBRID_V1": {
+      "憲名": "格格NO.EXT+3",
+      "code": "GEGE_NO_EXTPLUS3",
+      "alias": [
+        "格格NO.EXT+3",
+        "EXT+格格3",
+        "hybrid EXT3",
+        "GEGE_EXT3",
+        "試A"
+      ],
+      "kind": "hybrid_ext_body_clear_plus_face_roi",
+      "formal": "GEGE_NO_EXTPLUS3_HYBRID_V1",
+      "write": "01763",
+      "takes": {
+        "EXT": "全幅 Y-unsharp 身清 · 色鎖 SRC · 不動臉",
+        "格格3": "臉 ROI dens → blend → 橢圓羽化貼回"
+      },
+      "depends_on": [
+        "EXT_Y_UNSHARP_V1",
+        "GEGE3_SOFT_ROI_PASTE_V1"
+      ],
+      "prompt_face_crop": "PROMPT_COL3_CROP_DENSIFY.txt",
+      "hub_body": "hub_gege2_ext_dens",
+      "hub": "hub_gege_hybrid_ext3",
+      "body_scene": "cleared_EXT_chroma_locked",
+      "face": "gege3_roi_on_EXT_canvas",
+      "yunet": "score_max",
+      "blend": {
+        "dens_over_soft": 0.3,
+        "src_face": 0.6,
+        "softpath_over_src_face": 0.4
+      },
+      "paste": "elliptical_gaussian_feather",
+      "a8b": false,
+      "default_for_color_lock": true,
+      "status_success": "COMPLETE_RANGE_GEGE_NO_EXTPLUS3"
+    },
+    "FACE_WNOISE_KILL_REBUILD_V1": {
+      "憲名": "白噪殺重建",
+      "code": "FACE_WNOISE_KILL",
+      "alias": [
+        "白噪殺",
+        "白殺重建",
+        "σ白殺",
+        "algo σ7"
+      ],
+      "kind": "algo_face_deplastic_rebuild",
+      "role": "plate_safe_face_post",
+      "hub": "trial_face_wnoise_kill/rebuild 或 hub face post",
+      "i2i": false,
+      "pipi_plate": "PASS",
+      "params_frozen": {
+        "NOISE_SIGMA_default": 7.0,
+        "NOISE_SIGMA_range": [
+          4.0,
+          11.0
+        ],
+        "residual_keep": 0.15,
+        "DENS_AMT": 0.45,
+        "FACE_SRC": 0.55,
+        "SOFT_DENS": 0.35,
+        "ellipse_feather": 40,
+        "yunet": "score_max"
+      },
+      "pipeline": [
+        "1 base = densHYB+格 / 格格NO.EXT+3 / plate face",
+        "2 YuNet SRC score-max → ellipse face mask",
+        "3 白噪殺: blur+residual*0.15 + white noise σ (default 7) on face only",
+        "4 重建: bilateral → Y dens 0.45 → SRC bone lock 0.55 → soft dens 0.35",
+        "5 ellipse feather paste → plate"
+      ],
+      "gold": "A_0050/60/70 σ4/7/11 all PIPI PASS; NCC≥plate",
+      "status_success": "COMPLETE_FACE_WNOISE_KILL_REBUILD"
+    },
+    "FACE_LINE_LOCK_WNOISE_REVERSE_V1": {
+      "憲名": "線條鎖白殺反扣",
+      "code": "FACE_LINE_WNOISE_REV",
+      "alias": [
+        "線條鎖",
+        "線+白",
+        "白殺反扣",
+        "去底模反扣I2I",
+        "I2I反殺"
+      ],
+      "kind": "i2i_face_peep_reverse_to_src",
+      "role": "peep_backlock_or_attempt_plate_rescue",
+      "hub": "trial_face_line_lock/",
+      "i2i_input": true,
+      "pipi_plate": "LIKELY_FAIL_freeframe_bone",
+      "params_frozen": {
+        "warp": "YuNet 5pt affine eyes+nose I2I→SRC peep",
+        "line_str_default": 0.65,
+        "line_str_range": [
+          0.45,
+          0.85
+        ],
+        "edge_map": "Sobel0.45+Canny0.35+LoG0.20",
+        "wnoise_dial_default": 0.5,
+        "wnoise_dial_range": [
+          0.35,
+          0.7
+        ],
+        "base_model_residual_keep": 0.25,
+        "pixel_src_default": 0.28,
+        "pixel_src_range": [
+          0.15,
+          0.4
+        ],
+        "yunet": "score_max"
+      },
+      "pipeline": [
+        "1 I2I face peep (e.g. 白噪殺去模 peep d836e7c8 class)",
+        "2 YuNet 5pt warp I2I→SRC peep geometry",
+        "3 線條鎖: SRC multi-scale edge inject into warped I2I (line_str)",
+        "4 白殺去底模: residual keep 0.25 + reverse excess vs SRC (wnoise_dial)",
+        "5 LAB ab/L soft lock SRC + pixel_src bone mix",
+        "6 ellipse paste onto densHYB+格 / EXT+3 plate (optional)"
+      ],
+      "recipes": {
+        "line_only": {
+          "line": 0.7,
+          "wnoise": 0.0,
+          "pixel": 0.15
+        },
+        "wnoise_only": {
+          "line": 0.0,
+          "wnoise": 0.55,
+          "pixel": 0.28
+        },
+        "line+wnoise": {
+          "line": 0.65,
+          "wnoise": 0.5,
+          "pixel": 0.28
+        },
+        "line+wnoise_soft": {
+          "line": 0.45,
+          "wnoise": 0.35,
+          "pixel": 0.2
+        },
+        "line+wnoise_hard": {
+          "line": 0.85,
+          "wnoise": 0.7,
+          "pixel": 0.4
+        }
+      },
+      "gold": "A_0050/60/70 invent↓ NCC↑ vs pure I2I; plate still FAIL bone vs algo σ7 PASS",
+      "status_success": "COMPLETE_FACE_LINE_LOCK_WNOISE_REVERSE_PEEP"
+    }
+  },
+  "hard_rails": [
+    "NO_A8B",
+    "VERY_LOW_STRENGTH",
+    "HARD_LOCK_EYE_GEOMETRY",
+    "GEGE3_BODY_SCENE_100_SRC",
+    "YUNET_SCORE_MAX_NOT_AREA",
+    "BLEND_FROZEN_UNTIL_VERSION_BUMP",
+    "PEEP_NO_STRETCH",
+    "QA_OPTIONAL_PIPI_SRC_PASS_REVIEW",
+    "GEGE_NO_2PLUS3_FACE_SRC_RESTORE_AFTER_BODY",
+    "GEGE_NO_2PLUS3_CANVAS_IS_BODY_NOT_PURE_SRC",
+    "GEGE_NO_2PLUS3_BLEND_SAME_AS_GEGE3",
+    "GEGE_NO_EXTPLUS3_BODY_NO_I2I",
+    "GEGE_NO_EXTPLUS3_EXT_AMOUNT_0_55_FROZEN",
+    "GEGE_NO_EXTPLUS3_CANVAS_IS_EXT_NOT_PURE_SRC",
+    "GEGE_NO_EXTPLUS3_BLEND_SAME_AS_GEGE3",
+    "COLOR_LOCK_DEFAULT_ROUTE_EXTPLUS3",
+    "FACE_WNOISE_PLATE_NO_I2I",
+    "FACE_LINE_REVERSE_IS_PEEP_OR_RESCUE_NOT_DEFAULT_PLATE",
+    "YUNET_SCORE_MAX",
+    "ELLIPSE_FACE_ONLY_NO_BODY_SCENE",
+    "SIGMA_DEFAULT_7_RANGE_4_11",
+    "LINE_WNOISE_DEFAULTS_FROZEN_UNTIL_VERSION_BUMP",
+    "QA_PIPI_SRC_PASS_REVIEW_REQUIRED_BEFORE_HUB",
+    "FREEFRAME_I2I_PASTE_NOT_DECLARE_PASS"
+  ],
+  "gold_range": "A_0019-A_0033; full A_0000-A_0140 for NO.EXT+3",
+  "peep_ratio": [
+    "COVER",
+    "RATIO16"
+  ],
+  "peep_forbid": [
+    "stretch_16x9_to_640x1080"
+  ],
+  "write_gege_no_2plus3": "01762",
+  "write_gege_no_extplus3": "01763",
+  "write_face_line_wnoise": "01764"
+}

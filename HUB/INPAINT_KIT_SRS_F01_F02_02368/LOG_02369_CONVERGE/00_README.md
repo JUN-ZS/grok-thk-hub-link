@@ -14,6 +14,7 @@
 | 03_NEXT_AI_RUNBOOK.md | 可執行 STEP1–4 |
 | 04_STATE_SNAPSHOT.json | 當前進度 |
 | 05_PROMPT_SNIPPETS.md | Mode1/FLF 片段 |
+| **06_TEACH_DUAL_FLASH_SKILL_AND_ORDER.md** | **教下一 AI：技能怎麼造 + 出片序** |
 
 ## GitHub
 `https://github.com/JUN-ZS/grok-thk-hub-link/tree/main/HUB/INPAINT_KIT_SRS_F01_F02_02368/LOG_02369_CONVERGE`

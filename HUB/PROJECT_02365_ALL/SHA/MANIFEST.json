@@ -1,0 +1,2087 @@
+{
+  "write": "02365",
+  "n": 416,
+  "files": [
+    {
+      "path": "BOARDS/THUMB_SHEET_A.jpg",
+      "bytes": 165681,
+      "sha256": "54da774edcf01146d3ba1026114dfed93d441025b75e58622416cf1a17c54046"
+    },
+    {
+      "path": "BOARDS/THUMB_SHEET_B.jpg",
+      "bytes": 123670,
+      "sha256": "6c9bd01e14b11665a5e524451f2eac1f6805ec04032fb3c9242e605d0281990a"
+    },
+    {
+      "path": "CALL/CALL_AR_DIRBUS7_EDIT.md",
+      "bytes": 414,
+      "sha256": "d1ed40447a1246ec851fa3fec0e8a12aa678fa069cdfa254fea65270ba49f31c"
+    },
+    {
+      "path": "DNA/GOLD_AR_02362.json",
+      "bytes": 485,
+      "sha256": "6c2a20c5a62f1d597bbfba80a10e98b7fd0efcfbdb83ab73e677bff92b9ef034"
+    },
+    {
+      "path": "DNA/KILL_AR_02362_LONG_HAIR.json",
+      "bytes": 843,
+      "sha256": "e5543728ce0aee2da09d5611db2f82796ca8ccb2b4225c31b7064412a5c41c44"
+    },
+    {
+      "path": "DNA/POSE_CHAIN_AR_F00_F40_02360.tsv",
+      "bytes": 2188,
+      "sha256": "b62d700f0867a6800d3ac044daf82bacc401d5efb51a82d7061252d7b2e1285c"
+    },
+    {
+      "path": "DNA/SEAL_02363_F01_DONE.json",
+      "bytes": 555,
+      "sha256": "287e58378bed4610ab2dbbccea5485368adc5c25f8a9b32ba6e9b3a2088418d3"
+    },
+    {
+      "path": "DNA/SKILL_INDEX.json",
+      "bytes": 15131,
+      "sha256": "f01f4a168605113701993d57cd524d56e9b05a155585a0c2c0813dd1f7e4dab1"
+    },
+    {
+      "path": "LOG/CONVERSATION_LOG_02365.md",
+      "bytes": 5959,
+      "sha256": "45105a92d166c6aef98307676f52da3717f6b685bf082ea6e3da45d9759502a6"
+    },
+    {
+      "path": "MEM/POST_AR_TO_DIRBUS7_EDIT.md",
+      "bytes": 6183,
+      "sha256": "70cf1e74b51f1c801c0319adeafbdf8678b9a75e91701b43f7d97a9698183bfd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 947,
+      "sha256": "b1067ed9bc798985bf15d755e7cfb58fa0c704d85354c2c0711459451a550c7b"
+    },
+    {
+      "path": "SKILLS/byte-hui/BYTE_HUI_CANONICAL.md",
+      "bytes": 1299,
+      "sha256": "1c2f7069d9cfae36e719438eec0cea9849ab3295ffa4b2555c6052f39067e18b"
+    },
+    {
+      "path": "SKILLS/byte-hui/CALL_BYTE_HUI.json",
+      "bytes": 421,
+      "sha256": "404096b75daa57c6c7a2098f9fbfcc85da30ec317278224f05c8af1cd9dc12db"
+    },
+    {
+      "path": "SKILLS/byte-hui/CAPBYTE_CATALOG.json",
+      "bytes": 337,
+      "sha256": "c98b6e5612db74f7405c7baf06ba97def90504c63402cb04cfcf3abb90bca91a"
+    },
+    {
+      "path": "SKILLS/byte-hui/DNA_BYTE_HUI.json",
+      "bytes": 2684,
+      "sha256": "35943960acc31a5af4618b47c92369d832f2059e9c319ac1fd25fa1d515722e7"
+    },
+    {
+      "path": "SKILLS/byte-hui/LAST_V2_TRUE_DENS_METRICS.json",
+      "bytes": 2333,
+      "sha256": "842540aa6e5aa1b12b3941090fcf499b6a3a4cdf0d2d09a2404ae289076d2fbe"
+    },
+    {
+      "path": "SKILLS/byte-hui/SEGMENTS.json",
+      "bytes": 1460,
+      "sha256": "7a9bd2e9af642884926018a49a4d34f97b5a52c2845e20790cc39bc7d95d1518"
+    },
+    {
+      "path": "SKILLS/byte-hui/SKILL.md",
+      "bytes": 2450,
+      "sha256": "53373f7fad9579ab500a2c2b5ef1ceb2c024e43bba3899786d07030a0fbc88db"
+    },
+    {
+      "path": "SKILLS/byte-hui/SKILL_TAXONOMY_POINTER.json",
+      "bytes": 130,
+      "sha256": "c04e6036bcd50bcf2c0af380a544c95022d1aa60c3b7778ffdfb85af28728340"
+    },
+    {
+      "path": "SKILLS/byte-hui/byte_hui_roundtrip.py",
+      "bytes": 7267,
+      "sha256": "326f2355fce647fa42eb440dcc52e11cd62b03cc6f9f79bb20e96aa628ac1691"
+    },
+    {
+      "path": "SKILLS/byte-hui/byte_hui_v2_true_dens.py",
+      "bytes": 700,
+      "sha256": "dfc38a64206fdb61e38f1755b9682ec9388b426edb4022fb283031bb2407c277"
+    },
+    {
+      "path": "SKILLS/efv3-farnback/CONSTITUTION_LOCK_02160.json",
+      "bytes": 905,
+      "sha256": "c9292f3ea2df59c8f94de42b068183fa74647e954b5a03e142a8a90eb38d3655"
+    },
+    {
+      "path": "SKILLS/efv3-farnback/EFV3_FARNBACK_CALL.md",
+      "bytes": 1567,
+      "sha256": "269e41e5e308084f4728588b836c28b9e9e2aa71929e4f7dd508ccff744f6260"
+    },
+    {
+      "path": "SKILLS/efv3-farnback/EFV3_FARNBACK_PART_CONSTITUTION.md",
+      "bytes": 3906,
+      "sha256": "5e5aeff7f4b8c2c605814ee706f55c6ad0d47d16f1ae8a99da426ce2cca5a5fb"
+    },
+    {
+      "path": "SKILLS/efv3-farnback/MANIFEST_SCHEMA.json",
+      "bytes": 1540,
+      "sha256": "0aaaa1597aa32cd83cb7055a56d50c7fb33e00bbc24628752c175d1ebb6f4452"
+    },
+    {
+      "path": "SKILLS/efv3-farnback/REGISTRY.json",
+      "bytes": 655,
+      "sha256": "26768a57566583731168fc9fb17e0d50202225a45c2c1915953dbf6ea4b7852d"
+    },
+    {
+      "path": "SKILLS/efv3-farnback/SKILL.md",
+      "bytes": 1997,
+      "sha256": "0dc2a14bb325d2e8ea8c3ab32faa78ac5221cf57174cf01d33dfa64ce7f40274"
+    },
+    {
+      "path": "SKILLS/efv3-farnback/TAXONOMY_POINTER_02160.md",
+      "bytes": 482,
+      "sha256": "d38269b0bea3e88305ed29ebb9ba2cf567126b7636b1d0a7c039917d993613f2"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/BLEND.json",
+      "bytes": 1322,
+      "sha256": "d5e60e2fc1a18196f2f781f6bdc42ad0cb2322eb9d32c9a0e52c259af04d1f15"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/CONSTITUTION_LOCK_01760.json",
+      "bytes": 549,
+      "sha256": "dafb47b87488ab1f25e28de5dba762f0f0c2a00f3dff7210e8fd1fe8684c3c9e"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/CONSTITUTION_LOCK_01761.json",
+      "bytes": 805,
+      "sha256": "0d5a06bd35ff21ce182db55ca60c010f0ab4ec90a39d7c29cc4c78e9bf5c947c"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/CONSTITUTION_LOCK_01762.json",
+      "bytes": 1284,
+      "sha256": "e52d71f265a4fd54fc5612cdaf83b6de085acef358c6065eb378dec75e58028b"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/CONSTITUTION_LOCK_01763.json",
+      "bytes": 2016,
+      "sha256": "7485cfc7e3335dd53c5b0be7b5f7a40869df1d51919e8e5a39c2a404d99001c2"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/CONSTITUTION_LOCK_01764.json",
+      "bytes": 5250,
+      "sha256": "05466d7b8d59923e0ec938308435944cd3e65dcf3b162eecb3f5dc9446f2968c"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/GEGE_CALL.md",
+      "bytes": 2535,
+      "sha256": "8a4d0d73ec26945f5df5b4981dd8fd2951afdfae51c498260dc6961c1d031e61"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/GEGE_CANONICAL.md",
+      "bytes": 7213,
+      "sha256": "c9ee3370c7eab01676e1c3e3be98e42629adbf5dc9459d3f52a84fb9825b5866"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/GEGE_NAME.md",
+      "bytes": 2291,
+      "sha256": "8c29b4016449f09d40c678e7bc347fc73ff40d6568c76310e6e4610679bea1eb"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/METHOD_EXT_Y_UNSHARP.md",
+      "bytes": 682,
+      "sha256": "cb56c516f8b826d2e13b230d119762218375ee5c0f6e0f56411e5756f691ca15"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/METHOD_FACE_LINE_LOCK_WNOISE.md",
+      "bytes": 2298,
+      "sha256": "2b093fc4916f7e507e47bff00a1f861bd010f1ccd414275772a40cd5669b9fc5"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/PEEP_RATIO.md",
+      "bytes": 306,
+      "sha256": "a1c775dda260bb85aaef7fb54dfe91719837a8f0d41977fe61182e815edae3bb"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/PROMPT_COL2_SOFT_FULL.txt",
+      "bytes": 555,
+      "sha256": "6a29f1f7986908607417eecf24138e771ea6179335701fb400dacf0e4f8d4955"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/PROMPT_COL3_CROP_DENSIFY.txt",
+      "bytes": 340,
+      "sha256": "4a88fe9c986b67685f5b345f03cdf79d9bb58636db53c434a0152f7c73d7aace"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/PROMPT_GEGE2_BODY_ONLY.txt",
+      "bytes": 633,
+      "sha256": "0c976b8d61486b554a972e11374a6dedb21af03abbc58b20b8548a3fc029eef2"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/PROMPT_GEGE2_BODY_WEAK.txt",
+      "bytes": 749,
+      "sha256": "cbf1d91d19dbc8b5455682e24c4539c6bc8ce4d77e6f6ffc9d1a3955e159aef4"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/RECEIPT_FACE_LINE_WNOISE_01764.txt",
+      "bytes": 719,
+      "sha256": "d77150b8382835426e0e6b847e833c4e92c4d72fad6eb48a5ca9fd168a474e7e"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/RECEIPT_GEGE_NO_EXTPLUS3_01763.txt",
+      "bytes": 879,
+      "sha256": "3968b4a45b257bb76d2c72c59821126a0d0706b1d799ad338ed6843ffdf62be6"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/REGISTRY.json",
+      "bytes": 9190,
+      "sha256": "2c10f077a7fa09c7d7f55890ad35dcfe4dce8619d06f015a0b41e67400bc3913"
+    },
+    {
+      "path": "SKILLS/face-densify-soft-roi/SKILL.md",
+      "bytes": 4240,
+      "sha256": "7f4fccb8124288bbb8c58aebc83f1684e4922e886dc664b6af641e0f4de5c99b"
+    },
+    {
+      "path": "SKILLS/field-tray/SKILL.md",
+      "bytes": 4009,
+      "sha256": "ec4c7dd2bf237455286105d2c1a41ac68cc0c9ccdddd7d9a882d95f54152dfc5"
+    },
+    {
+      "path": "SKILLS/field-tray/engine.md",
+      "bytes": 1864,
+      "sha256": "724a451ec5efca794f1d1dfc0dcb7d346bafe07c9c6127c02861a6329bfa85c9"
+    },
+    {
+      "path": "SKILLS/field-tray/tree.md",
+      "bytes": 1516,
+      "sha256": "eeb8758cb241a48d4a4964150c966d306451a487f90e8fae887da1628e3e09f3"
+    },
+    {
+      "path": "SKILLS/jun-zs-ecosystem/SKILL.md",
+      "bytes": 5871,
+      "sha256": "9faf8995206c57acb7338c6bd662fd2d896fb9187d26e2145cc0cb7808f83b39"
+    },
+    {
+      "path": "SKILLS/jun-zs-ecosystem/bots.md",
+      "bytes": 1671,
+      "sha256": "b373f08618c25720b2f36dcf64fbd2c9fd743015ece31120467258cf05144e4b"
+    },
+    {
+      "path": "SKILLS/jun-zs-ecosystem/matching.md",
+      "bytes": 1782,
+      "sha256": "597c47b2ce1f352d657aa9da3569f26685059f1a87d623abd7fe1d0d26f6e1f8"
+    },
+    {
+      "path": "SKILLS/jun-zs-ecosystem/repo-map.md",
+      "bytes": 3200,
+      "sha256": "e91d3bd24f6ff2392b81c92ca41d64dfbc66e9c3f5d1bae324c194ae8d788ff1"
+    },
+    {
+      "path": "SKILLS/pipi-src-pass-review/SKILL.md",
+      "bytes": 2889,
+      "sha256": "4872a82a25711df1a5b5d1dbb719a6b503b9d8351f169ff9e79b4f9d1849ebbd"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01271.json",
+      "bytes": 207,
+      "sha256": "039072654f491358c4c19e1eca8175309942c9fec074327a1b488afbbc8e4b07"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01291.json",
+      "bytes": 532,
+      "sha256": "e19ba4c6904141ca4eefce11451f06efbe833ffbb8ad57f6ba7902d9044ba5d6"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01329.json",
+      "bytes": 686,
+      "sha256": "0774bcfc4edcbce499426256b167a976ca322d019553154c87e523c6e4811470"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01335.json",
+      "bytes": 632,
+      "sha256": "d0ab2a5e67ac30155eb170f7c179e1f559a371a70015491d0f1cbc0b0b3d1bcd"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01337.json",
+      "bytes": 365,
+      "sha256": "56ea91f614c71a7db96a5bf6e7e3ec6c66c7d56f905659afdd652327ba301e9f"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01338.json",
+      "bytes": 278,
+      "sha256": "01006c6ae67704daa3ca8607592851a01ee6de0c5c2802a6bbc664246fa2ff5c"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01339.json",
+      "bytes": 312,
+      "sha256": "794c6343916b1ec269f781426bfda6c8ce1560f9f5d4d84ad6a5528d6f96ed2f"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01341.json",
+      "bytes": 567,
+      "sha256": "9ccf356b9ebfaaae8c66838fe659be7a6cec0d7db54ecf6f6d0daba0ea953741"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01342.json",
+      "bytes": 207,
+      "sha256": "b6fd343f6f37cc21566cca0f7f3fa27f23b1b3c934de97c0be57e488ae0f0e5f"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01343.json",
+      "bytes": 224,
+      "sha256": "ba2fe5742c012b57ac8429860dd7361177222e66460d8445a5dab32af4586826"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01344.json",
+      "bytes": 439,
+      "sha256": "c9f6bc167c755ea5f24042ceaf523ce3002e789880de6b1cfbaeb2c45cad99bb"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01345.json",
+      "bytes": 244,
+      "sha256": "0efdd762babc7df6d63a0fa0be02b398ed66d8ee324906034d6615de6d778072"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01346.json",
+      "bytes": 1237,
+      "sha256": "fb282d6cf198f2b8ff9d7e054fa13e544500b4b648dd5b3ef90dd48709bea8b6"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01348.json",
+      "bytes": 715,
+      "sha256": "5932a21663b5e9831fd96a60bc497adce39fb19a36cf0088374e99c62310e69e"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01349.json",
+      "bytes": 465,
+      "sha256": "32bf08a8faf26da1f831062fe64fb89cc743f39711164b67a165d084bed434a3"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01350.json",
+      "bytes": 812,
+      "sha256": "9eca14bfcb2d6ead6ec58bdc45f4e3c2088d77afbfdec754b46c6be91d9f98cd"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01351.json",
+      "bytes": 286,
+      "sha256": "e756b6d27dbad869e2d0b5ce9fa83fb27eea02038f824ab4e8ce7f35c5b020c8"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01352.json",
+      "bytes": 401,
+      "sha256": "5143a21500fdfd70f4bb0a5053336b0ffaf70c478ea6123a224e806e66ec009e"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01353.json",
+      "bytes": 333,
+      "sha256": "e5efe502f1a0bd872fbd96bd4ee7073fc17b538667c634cc2f8c94a853bec819"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01354.json",
+      "bytes": 169,
+      "sha256": "b12d9ff525801e24040521ccc3219fd9f79fbfabfa58562f093151add4da57f2"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01356.json",
+      "bytes": 169,
+      "sha256": "40bf152e9a2ead1c41257ae3f315d7e751a0bb18dd10637400f1678eebbe73ce"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01357.json",
+      "bytes": 168,
+      "sha256": "bcc1b51d4345f76ad2fa732f415013c7ad597ec14a2cb622980f4476ad78f998"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01358.json",
+      "bytes": 167,
+      "sha256": "af662519663ce9cfdb31fdd6205088b30f630cebc6d820dc099287ed9932ca6e"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01360.json",
+      "bytes": 236,
+      "sha256": "4b84e5f8c51a747d17c7fcc842e38f702ef603de33f6993d349c96e0c6f2ed9d"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01361.json",
+      "bytes": 343,
+      "sha256": "72f7f651f6a985783de4ecd8f12c8a34df091ab695a84c6803e4653455349fab"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01362.json",
+      "bytes": 137,
+      "sha256": "71e788e950e14cb266308a99bf8ccea6e0161ed7d8ccff086d514724de552873"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01363.json",
+      "bytes": 379,
+      "sha256": "7a1e0f1b9dbfd0784177b7e202b46ecf59cc2514030a06e63ac4e99568009cfe"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01364.json",
+      "bytes": 217,
+      "sha256": "55d870e5f16ddee21118f7d0c8d5c13073570204066f77366d1519ff90ac5009"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01365.json",
+      "bytes": 194,
+      "sha256": "feed273038def2fabf8fb8d97a2a2971d6920ee50c97f5e2dd591cff256fe4c0"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01368.json",
+      "bytes": 271,
+      "sha256": "218118245b35757317f56debcfe25a13fd5c6b5b591b2584d7e549572ccc96b2"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01369.json",
+      "bytes": 367,
+      "sha256": "e22a347f7ecd699f73afce369513aafed2464bfc95f1061840af4cf9e0ffb144"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01370.json",
+      "bytes": 235,
+      "sha256": "cd52a94c3a6eaf243864f6a9fc60c41d068325352bb4e573aac64488b2d16090"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01371.json",
+      "bytes": 232,
+      "sha256": "6d43961c9dd5c3b45a6a7d2902222afeec3f35a35bd99454c0224411885441ef"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01373.json",
+      "bytes": 186,
+      "sha256": "3968213c8732d182b4b99ac190714208a4256f76ffa1da1f922985b2478726b0"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01374.json",
+      "bytes": 191,
+      "sha256": "93d797a6ab7f15e3c5054081f5c31f552fbdc7486172fd6fabae80bdbcd86b90"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01375.json",
+      "bytes": 149,
+      "sha256": "0bd437ee5c6fb5cfad33a0effb82675ad8bfadb26dba440f318058a997bb737d"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01377.json",
+      "bytes": 111,
+      "sha256": "2e55b16680d815328a8e33524d9a22305956c7e46e1cd40e92997cd34deac734"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01378.json",
+      "bytes": 135,
+      "sha256": "6971e9cf3b9acf6bf89114cc2d9bcd08de7928d272c439bc33f9f8858ea5e59f"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01379.json",
+      "bytes": 164,
+      "sha256": "824e50a8dde1e1832ccdf10a67f15b66e1fc524cb6b221de8a57eff415f3df88"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01380.json",
+      "bytes": 126,
+      "sha256": "9174bb563845b828d52a16122f0103e583c04c376325a24ec70b8b2e1f653632"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01381.json",
+      "bytes": 96,
+      "sha256": "bee93c4ffe92ddd19f446639e882570199fed76380c0096574a76df77513fd68"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01382.json",
+      "bytes": 139,
+      "sha256": "c42a0f9ffde24321feaabb22fa948e812056da95f4ea22b4971f053c3a00d5a0"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01383.json",
+      "bytes": 277,
+      "sha256": "5c1108f0680fe29d34fbb0c4dc43c6ebe8f51a770ae4774b75a4d5fbe3c07aed"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01384.json",
+      "bytes": 199,
+      "sha256": "5854cec88188e4d13c8ec8fe12133dc8aff88414c18f7d63e677fb878fcd1267"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01386.json",
+      "bytes": 474,
+      "sha256": "b7bc58926b386b941f66a2ae44fd12bd66c13e5a71ac44c7eea3c070292642af"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01387.json",
+      "bytes": 334,
+      "sha256": "23b13fa1527fd9efeb7c25bb7f137c3ea9e2754fdadc529aeb6c479242a17939"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01388.json",
+      "bytes": 210,
+      "sha256": "7da29428fe634450f38a1babf97c3787d575e9be0ee71e01b5d2530dc0cbe233"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01389.json",
+      "bytes": 360,
+      "sha256": "46acb7e4449392287444ae88594f9b48038dae8e76a9cde885045083fb265b38"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01392.json",
+      "bytes": 319,
+      "sha256": "8e15eca250d4518f21e8ab650c8f9c0e848d3f44a93d4f6d4021991dd7d5b4b1"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01393.json",
+      "bytes": 546,
+      "sha256": "9c3a6d81473c5577e74ed933558045500ea9101e337c9aa8eb795c095797d1f2"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01397.json",
+      "bytes": 439,
+      "sha256": "b47c9d34589c52a15e7175d77a27c36a515932f6ebb7e9a4feee1c1c0f19b2dc"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01407.json",
+      "bytes": 571,
+      "sha256": "e348c51c650114be5ce7b2f076b3b6db72de374e6fea3a588f18573f856e8581"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01408.json",
+      "bytes": 490,
+      "sha256": "63b1456f1b4406017804f03ad70013c9a731f02b4591489f230f605643254a63"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01409.json",
+      "bytes": 266,
+      "sha256": "5ce4e5e6a29dba5eaa3ecef44797a0abf679f15a42b06970d5da930ff4e6fd4e"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01410.json",
+      "bytes": 250,
+      "sha256": "6c542e4824a09ce0126e4de1ffbbc8511f6adf34b7f4208def1188b26b1cac19"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01411.json",
+      "bytes": 259,
+      "sha256": "f2f89dcebe9264a5a16d92afea03a6275da95b111b1b280322b8008feb58b509"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01412.json",
+      "bytes": 122,
+      "sha256": "72deda0a437afcc1944b2d1a96578853a637831a1fbb541cbc636bb7b704ffde"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01413.json",
+      "bytes": 166,
+      "sha256": "2d1e82913a45747b34e287dd85946390935c464ba39ffab367dfa68b8c7ea161"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01414.json",
+      "bytes": 162,
+      "sha256": "0ae7e8a0840b43576304d6ca5b7b4b25ecfae0600a9c01dce73e17c40cad375e"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01415.json",
+      "bytes": 236,
+      "sha256": "8f71838fa722dbe03285737c57501a24df5da3c6d90d0d7acf46a6f1bf64b3f7"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01416.json",
+      "bytes": 128,
+      "sha256": "3dba3eca314636d88d8a287ec7d2aec54df867b0207c5673da1dceb08be0db6c"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01417.json",
+      "bytes": 387,
+      "sha256": "aecc5fcc74e025dc0cb658404ad646250f31fdb5d290a679f827d3062ae61345"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01418.json",
+      "bytes": 1243,
+      "sha256": "5d2a6f951d21986d3fc6725881ae9e86db7af58d1f5479b182e9077bd1251112"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01419.json",
+      "bytes": 545,
+      "sha256": "58d6f977c453417973bbb9664628b7f0d76a238cf6af9c10dfa771abe46161c3"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01420.json",
+      "bytes": 524,
+      "sha256": "81b7148a49187ca3924c96fe24640ce59b6680289246e7a1fa25665c0c81aba8"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01421.json",
+      "bytes": 410,
+      "sha256": "994dd8f6909a27b2c44f6c8d16ef9df244fa37a038895748e6b6c0e2e01c560b"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01422.json",
+      "bytes": 273,
+      "sha256": "30374a26886818b95e529752552b5334b901ecb36f826037fe2c2f6c3d46f1a3"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01423.json",
+      "bytes": 127,
+      "sha256": "61a08992ac52cfc7365bbf7a52928a801c3b0fb01dade217850e67bcff2891ae"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01424.json",
+      "bytes": 99,
+      "sha256": "ee4453828867647bd4b7531ef13aea1d6ca20c66547f4ec45c7b8434cef6ea5d"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01425.json",
+      "bytes": 91,
+      "sha256": "2347967ea6c895d3ca759dd88d69d372ed9188449189ed00f0553e97d17f6bfa"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01426.json",
+      "bytes": 117,
+      "sha256": "ea916afca554724438c0101a4785ef8f508c4a07d2c8f78e9fb6758e4d624ce2"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01427.json",
+      "bytes": 96,
+      "sha256": "8e2bd94cc1f6342499dcd6862da66d290e918dcb5ffcbfc0681638ded84c84db"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01428.json",
+      "bytes": 71,
+      "sha256": "a6534c1328c0500d346874279127c3d92c53754876e7099d01e35f8eace279b7"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01429.json",
+      "bytes": 321,
+      "sha256": "d4dc9f9cf1b1c8bd1830ca8d3e2d0744cf33a0d3f5f19080a33428e890f8abff"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01430.json",
+      "bytes": 78,
+      "sha256": "77d87ea511496af91e427a6763bc0ce38aecf940fa983cc4ce2f77989a06ff43"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01431.json",
+      "bytes": 101,
+      "sha256": "582ab3b1e84907bffaa43a879809e6e7739dfea6f4cf377ac514b9043b768f9e"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01432.json",
+      "bytes": 653,
+      "sha256": "e2db62623bd0a6fa51c424bbfec711db9112e8a57f933f9568b6ff172d91b4fe"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01433.json",
+      "bytes": 325,
+      "sha256": "faffa95b5c3771a0365df99d125d91693b1751b779244b908b10c442d4697937"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01436.json",
+      "bytes": 256,
+      "sha256": "538adb73c6b5df1d04a34853b43caea854bbb18c9a80d2e09863189803ad3b2b"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01439.json",
+      "bytes": 2370,
+      "sha256": "312b7f40476e8ca7ffbffa3e56a5dd5f2e072e624faf77f43c668bb229e20693"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01441.json",
+      "bytes": 2648,
+      "sha256": "24c7190bf16dc6d2c2a59e2891c5446506c9d5d32e9cefdcb95b6bf967c43fd7"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01443.json",
+      "bytes": 2223,
+      "sha256": "498c4456a93662bf450c7dd6230fe361ebb6e21b784abde2b4e0eeab000a5b70"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01445.json",
+      "bytes": 2715,
+      "sha256": "53973eda504ebce48ed099e4ae088765123f5fb96ef4c1a56390e963d65d50a0"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01446.json",
+      "bytes": 576,
+      "sha256": "c103c03eaf500f63434bc65f77ed9a00808bb77b59d879fd39d4717136965953"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01448.json",
+      "bytes": 490,
+      "sha256": "9f1a67702242d32a7cb3e4da54ff899f82bfeee654afaf3c9b1c4792072a6bf2"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01454.json",
+      "bytes": 299,
+      "sha256": "22fb97efd343ce21632a97852961d6d7916d717c2801ea9b1b462f02db2298be"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01455.json",
+      "bytes": 131,
+      "sha256": "42a00f7718485cfe9f4128cb4e0e10bf5ce23a3794665152ee7cb0ccce930cf5"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01456.json",
+      "bytes": 170,
+      "sha256": "e2c166133965c1bf6007757ecf119a21aa468e5e6d00a59227ce80647267781e"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01457.json",
+      "bytes": 122,
+      "sha256": "78397c029e9e086abc0e93f6330e7599ef4fa906b554327822dccde933856b7f"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01458.json",
+      "bytes": 120,
+      "sha256": "86ea1b48a927bf8f171b031dee505d26e36d0c011ac4871965e3e9693ec261d0"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01459.json",
+      "bytes": 219,
+      "sha256": "dd0f3c450a60b579345b77d4320c11843d31ab68fc4f83d9bc4ac05bfd0e26ee"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01462.json",
+      "bytes": 940,
+      "sha256": "95e665de66e8455fa21b60e690be7244437709b7657db2f4505a892108b57aa0"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01464.json",
+      "bytes": 688,
+      "sha256": "0dc7255840c33a50d9d893e32c00f1c9596d9a550e7fab0df48c63b11e719580"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01466.json",
+      "bytes": 748,
+      "sha256": "841be3a4589c9eb05e041c3317f336e7c57f5f2e95697a3792dc1549e84fc848"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01469.json",
+      "bytes": 474,
+      "sha256": "3073c99fdc998ed10dd63544fe485c92fb32d3d730d5d44b3d58d137fffad3b5"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01580.json",
+      "bytes": 503,
+      "sha256": "fb1ad4fc7c60c8deac32570f5cabb2fa99f3c3762dbd04dea64384ad94980404"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/CONSTITUTION_LOCK_01827_MASTER_1_2.json",
+      "bytes": 744,
+      "sha256": "0bf7315e3e7e175fae8245822190004f88aef602e78efa5d7ee581f815126da5"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/DDXX_GOLDEN_FIXTURE.json",
+      "bytes": 3648,
+      "sha256": "8a9bc8aff77c590818da52e35f15d0a8bb7fd82e956d54ef9a68ec163ff208cf"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/DNA_SS_LIAN_DONG.json",
+      "bytes": 4774,
+      "sha256": "cfe90c02b81bf8e454eccb0d5942b493196c0e6ce23989092c6918d0ce12354c"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/DNA_SS_QING_LOCK_PART.json",
+      "bytes": 1678,
+      "sha256": "69d6bef14d5d32b49e9ccbcf99cb33b052b1121885071229436822e865d6a365"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/DNA_SS_QING_LOCK_PART_DRIVER.json",
+      "bytes": 3160,
+      "sha256": "096f82d9e7fd788ebfb34afaa75134983d6afc686317e14361991fb32f448f31"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/DNA_SS_YAN_QING_PLUS_A_TO_SCENE.json",
+      "bytes": 2206,
+      "sha256": "042eedfe3ebcfa5baa438ea0d1c4a2a8a7fc5e0b8802da1b856367696b585588"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/DNA_XU_HUI.json",
+      "bytes": 2038,
+      "sha256": "6ad6f8d5c043d98df647bd6f1a47247333c911733cb2b0ecd8b3825b8f0cf024"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/DO_NOT_REPEAT.md",
+      "bytes": 5905,
+      "sha256": "af7bb509d3476c5817ff95aca9d66560f8c1b1137d846579e182174e8ef11b74"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/GOLD_FIXTURE_VM4X_01415.json",
+      "bytes": 1551,
+      "sha256": "eb84db574cbac32a578a399e9e1da0d8c48849901778d90312930c36b2cfd1a8"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/GOLD_MID_LEVEL_REPORT.json",
+      "bytes": 1089,
+      "sha256": "b62e751c18e333752d35f117194bb3696aa800e6f87da3cd58aa37042e5c07cc"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/GROK_IMAGINE_FUNCTION_CODES.md",
+      "bytes": 78190,
+      "sha256": "fa59e65a5d6f8e22fe9e5af046fa0e5cbc5789aa166284ac5c54c78fa98a6dab"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/GROK_IMAGINE_FUNCTION_CODES_WAI_LI_GROK_§22.md",
+      "bytes": 1766,
+      "sha256": "b054e4c95b456075a540d46f972152ff5d5475a458fdeb3b391576022e657884"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/HEAD_PATCH_METHOD.md",
+      "bytes": 1006,
+      "sha256": "12a185e7f9eab56a992865d9117ad1470e5dcd5944c530e737b19de3014a7882"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/HOOK_CENG_CENG_HUI_SUO.md",
+      "bytes": 75,
+      "sha256": "236edfafed71526d189625adfdafc44def696932e4553ac47bf3a7da8c5b2300"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/HUAN_YA_REN_GOLD_SHA.json",
+      "bytes": 1481,
+      "sha256": "47f500a295e456ab892efd3326350795c65279894c9b828729738495c05655dd"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/HUI_CHE_DA_PAO_GOLD_SHA.json",
+      "bytes": 1596,
+      "sha256": "9aa7040c60d1e68fc1991d11be4486e509638d33cc85c2fc203b8088ec5c2c03"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/INTEL_PART_RECOGNIZER.md",
+      "bytes": 1139,
+      "sha256": "03a3af22d68b9f8dcc60bcf2bfdd81719a08dbf0e30c25c930872b6c2672f4fc"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/JI_ZHA_HUI_GOLD_SHA.json",
+      "bytes": 1323,
+      "sha256": "017ff1577b7282a5e4721f5e904b4f16fc282632cdda9faa0aaa2acffcc71c09"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/NAME.md",
+      "bytes": 440,
+      "sha256": "cf12edfb28af9f5f8fa281baad14aee64987d4a049b1a88aeb5d97d0c58e46ec"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/REGISTRY.json",
+      "bytes": 3016,
+      "sha256": "38ba84bb2c8751fb8188e778544bd5f14a35cd00f5429953c14deb86175d42ff"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/RUN_STATE.template.json",
+      "bytes": 515,
+      "sha256": "2018b8434f271b4e045d25668da6466f8b1eff1ae7b0068e2563d2d121431e0c"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_3D_TEACH_REINTERPRET_CLOSED_LOOP.md",
+      "bytes": 4643,
+      "sha256": "bfdfbecbcf918cd372f98dad35a45f7ccfe036a616a2bb5f131b79f985d2caaa"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_4SKILL_CLAIM_DOCTRINE.json",
+      "bytes": 5720,
+      "sha256": "3c20382ca258d8a6788dbd0f0073192145e43b23b794976fa7475560e5a0ac95"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_4SKILL_CLAIM_DOCTRINE.md",
+      "bytes": 3191,
+      "sha256": "464e0b80a5c915e48648b392a887763f0b15277b431aeef7a071426ebec6d95b"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_AGENT_DRIVER_GUIDE.md",
+      "bytes": 2554,
+      "sha256": "5dbc0f2598decd4eec203fd71940cc3c97dec1bb4c98d0f8043486508d61298b"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_AI_FORMULA_COMPACT.json",
+      "bytes": 5274,
+      "sha256": "8f33b6d0d249a82344f61237dd164388ffd817c0da92401da1492c89bf4e25c0"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_AI_FORMULA_GRAPH.json",
+      "bytes": 20166,
+      "sha256": "c61390dc4755ea758c759ef1dbf3e1230ec713079fc91374b0f3693850509743"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_BAN_DIFF_CC_SCAN_01643.md",
+      "bytes": 899,
+      "sha256": "8a154ecc7d847c823763b98b0792f2168491bb657694eb8293b94d0c2eda9ad1"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_BAO_01660.md",
+      "bytes": 126,
+      "sha256": "1d614b1a2b7d51dcfa88a61757834f24d6574a78daee7f100884a4e5110568ad"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_BUBU_WUDI_KOU_01626.md",
+      "bytes": 487,
+      "sha256": "3368d34e012edef0834bf576aa2a792c5512e6cd358f717c368297bcfe0720ed"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_BU_BU_WEI_YI_01625.md",
+      "bytes": 460,
+      "sha256": "06ef8531d8d8d3d3c15a7e6f4b6f73b94357a4567fd184717c37c97818144cba"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_CALL_SUITE.md",
+      "bytes": 924,
+      "sha256": "09b05b0d7999a366c53b7a15299960b9b4b665354d3c1d2d86d4f258bf058182"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_CANONICAL.md",
+      "bytes": 3921,
+      "sha256": "23831dd871c3a21ec783c6c5f420456167889c959e61daa35ff2a38f36d1877f"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_CLAIM_LEVELS.json",
+      "bytes": 2029,
+      "sha256": "04a85d054faf85bace6e944ceeb3810c73afe066bb754ec266a6d074f4360059"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_CLAIM_TAXONOMY.json",
+      "bytes": 752,
+      "sha256": "39adef7be2bf5187554733251186b88ff4c6768e4b184fed3d6f24879cb0dee8"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_CLAIM_TAXONOMY_V1.md",
+      "bytes": 3423,
+      "sha256": "aa28cc9fdc19ba602426db808b2c024e4542862f67c9d94e55fd5bfff60957b4"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_CLIP_RETURN_SCENE.md",
+      "bytes": 614,
+      "sha256": "728d511f2511ac5f5ce37992d610e0c096a6d15f8100e25ac9a732cee8c19074"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_DAO_FAN_STACK_BUBU_01637.md",
+      "bytes": 167,
+      "sha256": "b34e837af9cd205dd36625d18c4a52f1e990cee2a0c4da0834a38d982c733ade"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_DDXX.md",
+      "bytes": 1011,
+      "sha256": "d869cc30ab8ed20fbc9ca6e574a18453bd6f3a0e87fa2c157d0e84f2ba1122bc"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_DIE_XIE_ZHE_01654.md",
+      "bytes": 89,
+      "sha256": "40086c7d9fc51e2d408be7e2c04c66aafea3532b9d7c0273a87f0d028a1bb0d2"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_DIE_XIE_ZHE_FOV_DU_01655.md",
+      "bytes": 834,
+      "sha256": "176db03ba1825fe61dd95fd62ee3972a70b2e7be6e21e25de864f7893697cc58"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_DNA_BEI_TO_WUBEI_SIZE_01635.md",
+      "bytes": 1006,
+      "sha256": "7746630fab55a8597487648adcfaee73126fe11cc799dfd71dd83289d2cc6a73"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_DNA_DAO_FAN_ZHENG_UPDATE_01636.md",
+      "bytes": 1843,
+      "sha256": "f79f461e6bfc9900be6dda6ecbdc8cfe63f59b0e78f4269d72e45c99d2b8b7ff"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_DNA_SUBJECT_IN_PEEP_FRAME_01634.md",
+      "bytes": 1349,
+      "sha256": "7065ada4dc111f82afad34e0f2c0dc1f3ab27deb4f4a1cba40d644302bc05f1d"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_DO_NOT_REPEAT.md",
+      "bytes": 10168,
+      "sha256": "505c45c96a8ea9faed906d2d6250230c6ce738097d7086340c8bd1d8eeb31cfc"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_DU_ENV_MECHA_SKIN_01651.md",
+      "bytes": 170,
+      "sha256": "493b3b3b734a13c19018eab028ee7156707e213de3e58ca248ddf84e4adabc81"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_DU_ENV_REFLECT_01649.md",
+      "bytes": 3140,
+      "sha256": "2ca189ee0d2c5a946aa86e74da763e305032142f807896967384de050d83d4e9"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_E1_CLI.md",
+      "bytes": 356,
+      "sha256": "de60700607a94494c6fca58dff77de5e983fa125f20554aa9bbd2cc34c354951"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_EDGE_WHOLE_PART_ELEV.md",
+      "bytes": 5125,
+      "sha256": "e7721ddf10f7c9f0da5f4a246c83aff127d92c68a56adc46cc10fc81b2e8e78e"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_EDIT_HOLE_FOUR_ANTI_DEBUG.md",
+      "bytes": 7943,
+      "sha256": "65461bc7e85e5f87f8e41c7cd72965883bcb3888eb247e8418710b2177d5dd9d"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_EDIT_HOLE_INPAINT_DEBUG_QA_01383.md",
+      "bytes": 8034,
+      "sha256": "2c26b03579e6b1e2c9beaef920aafed30acb3b00d3ec8e762810887fd21f4a31"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_EVAL.md",
+      "bytes": 1576,
+      "sha256": "01c20d0c2cc28fd87d03e6e794cf2cfb477c98ce5ef4014d5cc7e8fb227d0ce1"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_EVOLUTION.md",
+      "bytes": 5303,
+      "sha256": "2df1df55031c0c5d21dbb7a97ba50abd6f7ec4cf9b46d55b1e20bac5b36419e7"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_EVOLUTION_NATIVE_POSE_TRANSFER.md",
+      "bytes": 2053,
+      "sha256": "b024926fcb3e22d292fd8c3c0972f21c2ba5b2b47b63408dd17afcf6a60af61c"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_EVOLVED_READ_FROM_UP_ENGINE.md",
+      "bytes": 2411,
+      "sha256": "33e3b31995a4ae4f235c99768bee41f2b63fc68e3f11718e6180cc8832afe2a0"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_EXT_CALL_SUITE.md",
+      "bytes": 1302,
+      "sha256": "e9b619f30873f02660d5f6e48dca56dc19cde4a43d9637f0bb7d1f4c15c16005"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_FOGFOG_SHENG_01831.md",
+      "bytes": 1641,
+      "sha256": "d6a9be9cf0936179376e96b75cdc80357fba7ec549ade23ea3cac6130f140f3a"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_FOUR_ANTI_ALGEBRA_ARCH.md",
+      "bytes": 11311,
+      "sha256": "826d4a89104d43c64ef9bcb5b4055a7db7d62a600a563872822fcbbd280f27a4"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_FRAMEWORK.json",
+      "bytes": 5765,
+      "sha256": "4def484a50cef3e6ddf20f5f4bd436017bdbf6531c3d5ca02005662d3b67548b"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_FRAMEWORK.md",
+      "bytes": 1706,
+      "sha256": "66ab29c6caaa7ad8ea46064d1fa96b4ff8529fcb8e0e8075e1e571f85e6e2864"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_F_BUJI_KUANG_HUI_01638.md",
+      "bytes": 783,
+      "sha256": "c6059aa28b9c64704f3641d8486dff56bae08f094dc123cbceaf9a84e8040a6b"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_G7_NO_FLIP_DUAL_THRESHOLD.md",
+      "bytes": 3599,
+      "sha256": "e000a6f74d5898adf43c714299adc56eb77861553a87d1d5a86f3c6351a1c8fc"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_GENFIT.md",
+      "bytes": 1417,
+      "sha256": "b92845ce823c70dfdca2b8685ce951caf98e6b4dd48c74be56560a02cdf22ff2"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_HEZHONG_CALL.md",
+      "bytes": 1661,
+      "sha256": "81f785605a0020ce72f87277da933488fdde079836915f80026ae1cdb3d6122a"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_HEZHONG_INDEX.json",
+      "bytes": 994,
+      "sha256": "1f09b0df36b2a940697fed7d4a7240d0e02fc334fdbf66bef25fcd774e945864"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_HEZHONG_RUNBOOK.md",
+      "bytes": 9960,
+      "sha256": "848eaeb86fd1da680267a827c5249dd4b68e69949d853a1011110a2d6c09cabc"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_HIERARCHICAL_HEZHONG.md",
+      "bytes": 4684,
+      "sha256": "2cfd960f63fec02ba33aab92bf6519fc682179194d8706814f0586a1e327787a"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_HUAN_YA_REN.md",
+      "bytes": 5025,
+      "sha256": "69e1e681261170d9c93e3252a088c6ca332106d8a1c8f45c4b88c74203325cbd"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_HUAN_YA_REN_CALL.md",
+      "bytes": 561,
+      "sha256": "a0ada093430f64d9c89207d15e072eb74a7722ad4bb6c266fe3bc3c671a79d20"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_HUI_CHE_DA_PAO.md",
+      "bytes": 5661,
+      "sha256": "7d3d2c788a56785a8ff00329b32699bbd268373858debc5ea0e5876cfca7e470"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_HUI_CHE_DA_PAO_CALL.md",
+      "bytes": 671,
+      "sha256": "f51a36735a422ce91c3cda83e38da30e5477a78283df00fad4e661e0f733a3b2"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_JI_ZHA_HUI.md",
+      "bytes": 5975,
+      "sha256": "0473ccb1e30317c11c1b00f03bfd41124fab4ce9bbadb5e05a5e93b5b897fec9"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_JI_ZHA_HUI_CALL.md",
+      "bytes": 590,
+      "sha256": "7470523046f72f4f59ea30e45080d61a1c7b4eaad6d1786b3d370fe33194644e"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_LOCAL_OBJECT_SR_RETURN.md",
+      "bytes": 1108,
+      "sha256": "4a470b1fc5058dbf6c0eb1fdf90e51807cb0b4db3024831f5debac9331363f61"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_MASTER_1_2_DIAN30_01827.md",
+      "bytes": 3114,
+      "sha256": "042dd4f070518a2f59746e4aab582f6d83e81cc0f8242c4d2cd027a22145d75d"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_METHOD_REGISTRY.json",
+      "bytes": 6698,
+      "sha256": "d51361bd9454b2bebaf9a445c12c79938ed33bc6122667969e8be990efbc577b"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_METHOD_REGISTRY.md",
+      "bytes": 3609,
+      "sha256": "cf725a987fd2e95c984c5b58da2536696cf36f0fd18c36cd5fd7fa466f92f699"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_METHOD_REGISTRY_V1.json",
+      "bytes": 24643,
+      "sha256": "9a06f520da6bb39050521794e8bda421b7a3865bc7ffa97d6e33d8fe1518649c"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_MULTI_RETURN.md",
+      "bytes": 512,
+      "sha256": "10713606d17dfe028a57895434fa0874f17fd43b7919c2dba2b7d248d89fb889"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_NAME.md",
+      "bytes": 345,
+      "sha256": "98f242b505641620e405dd7b18c9fa2ea1e46773e0aafacd0cadf8c13fc6dc4a"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_NESTED_HEZHONG.md",
+      "bytes": 3249,
+      "sha256": "ae19618c57f4b5c47973b1339e1bb96b48b9a2f317dd154a06d55d95c991c522"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_NI_01661.md",
+      "bytes": 116,
+      "sha256": "1250f07eca9f3c9e373f5f767f806f1d8709c8b202647dc1d28ef2dcbebd8eac"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_OBJECT_GEOMETRY_LOCK_PROGRAM_GUIDANCE.md",
+      "bytes": 11277,
+      "sha256": "9f21b6e69ba23619e46f99df764a1ca9cbce3c6ac6661a6bf92eeaf3e60e69ac"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_PARTMAP_4CORNER_MAT.md",
+      "bytes": 4137,
+      "sha256": "530f4cfff02a823ac54754efd72e14ae8f7ec1607261f56c4c9b0c7edbbba016"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_PART_LAYER_AMNESIA_LOG.md",
+      "bytes": 3861,
+      "sha256": "2fb69cf8880d9ebaf09c53e9d77592481f41ea385bc46f7f7646c91a37e65750"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_PIXEL_HIERARCHY.md",
+      "bytes": 966,
+      "sha256": "a8fc8084e3fb3ca499d9c5edd98b876703386689e4961500c1c8af314c1d5ee9"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_POSELOCK.md",
+      "bytes": 624,
+      "sha256": "3421805eb2c4cea19545bff4287d5551aeea558c0c2be2efa096a35e970600e1"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_PREFLIGHT.template.json",
+      "bytes": 906,
+      "sha256": "f3f52de2269a165e7e0043995883577732dc7afbd8a711462f50f9a8ec3404fb"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_PROCESS.md",
+      "bytes": 527,
+      "sha256": "46281c5a872af4b974a800d218e0cfa03911db678c8b4b3538e233ac34ef18e8"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_RAY_DU_SUPPLY_01657.md",
+      "bytes": 50,
+      "sha256": "b9e919c683bacbedd4c2dcc5ecb1f618aa5678f12aec2d718852ac1b40f9cdcf"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_RECOG_CHUBEI_MARK_AXIS_01629.md",
+      "bytes": 890,
+      "sha256": "60ddc915e24371694b0042cd886b6b656c8bf13208ac008016f202fc87eeee1c"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_REPLAY.md",
+      "bytes": 2395,
+      "sha256": "a71c296296384ca50872833711d66c0bdcd79688f8c59b6cd9218c4cb0bc2468"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_RESTART_DUAL_4CORNER.md",
+      "bytes": 419,
+      "sha256": "b875e7408de1f797b3f2bcf2172ae28ef57d5a8f34be41a44e31e6f4fadacc20"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_SANSAN_3D_DU_ENV_01652.md",
+      "bytes": 125,
+      "sha256": "e3d3f9c1f73939a60fbf95bdf72689cea8566df5a24e11ea215ece5fdf98cb05"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_SCAN_V3.md",
+      "bytes": 470,
+      "sha256": "95a60f5e22aa57af0c2f8056b6ac7b8586e8c6e6430fa1afd946e6884d6bf424"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_SEAT_AFTER_CHU_BEI_01627.md",
+      "bytes": 6464,
+      "sha256": "c6c46cef6b8514cfbbfe38d7b0f857c25422c659a48ad058012ac9a3c8bed338"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_SEMANTIC_ANCHOR_PILOT.md",
+      "bytes": 1244,
+      "sha256": "1bbd16f2e71ed3ff1e443458074b01186ae721802f59e7a1f1d975f3c58f1375"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_SS_LIAN_DONG.md",
+      "bytes": 822,
+      "sha256": "20a91a8c778d901bcb6e0e53280fefcc67490a3a8763a804fe66f69a78171c6d"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_SS_QING_LOCK_PART_DRIVER.md",
+      "bytes": 2547,
+      "sha256": "e7f821cbd38049dfcb1cf9766580da9da4cad2393ed9efbc441cc83407ea6607"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_SS_YAN_QING_PLUS_A_TO_SCENE.md",
+      "bytes": 1006,
+      "sha256": "c30f80f6f3e1a64913a5e1c4c99cf05ed63e74876701a63b0e1fcc1587c157f4"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_STICK.json",
+      "bytes": 10506,
+      "sha256": "54e6d1d01831b862506d5865a0f16db5576523b94d832f33edd7427e90ecfc54"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_SUBSKILLS.md",
+      "bytes": 3287,
+      "sha256": "cb0d0653420af331f665b5028310f9c0be6f382bbcbfb5ad0daf5ac3d035a4f9"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_SUCCESS_GOLD_B_DUEL.json",
+      "bytes": 4863,
+      "sha256": "fa0da6c418d353d682ef3628ef62c8a26ccdb97786da408798777403435d9df1"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_SUCCESS_GOLD_B_DUEL.md",
+      "bytes": 2159,
+      "sha256": "c58b3dba658c6f3cf77cf8f63f8f2ee21a5239bf46d91057054d22dcf5172087"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_TECHNIQUE_LINEAGE_01387.md",
+      "bytes": 2893,
+      "sha256": "0691102fbacec8283849e68a7d5ce8a61319a4dc5c4a0ec1ac2602549ab0ef44"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_TECHNIQUE_LINEAGE_FULL_01388.md",
+      "bytes": 4139,
+      "sha256": "133f4fedd05fcb0184213e7fe06c13caae1d5aacd01e2860304bb8b727533f54"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_TILT_FOV_3D_SHARP_01653.md",
+      "bytes": 1202,
+      "sha256": "6ea3eeb5e46771bfff4f7fa5b6a926fb71caf4717f4060667332b18d011d1a67"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_TRUE_FOUR_ANTI_CLIP.md",
+      "bytes": 1344,
+      "sha256": "1de029dedfcbf30c39d4ee436382e768e4804988f370270f7264db51d3d14a41"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_VDIR_MIAO_WAI_LI_01640.md",
+      "bytes": 811,
+      "sha256": "ca8bae5261aca755b4e7c5cb131f83663aacc36cb796b132dfa773c64bb96fc5"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_VIRTUAL_DIR_QUANXIANG_01639.md",
+      "bytes": 638,
+      "sha256": "c8c18599724a5c962900efbed9a6e903fa44bb4f97ebbc6f5d36927487b43abd"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_WAI_LI_FAN.md",
+      "bytes": 4276,
+      "sha256": "a2a3769b261f37db0fa551295d16e47b1c7d6fa64b24d0aa2394f5e6cdadfd84"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_WAI_LI_FAN_CALL.md",
+      "bytes": 307,
+      "sha256": "75aabe9b3f8e77b56de1408724e292fa4885d4d6ac8a80044fbb400abafb801f"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_WAI_LI_FAN_MULTILAYER.md",
+      "bytes": 877,
+      "sha256": "f53d268f374624b54510f4c759bad83a7eb3d5d6bb246a69652633f64bf49e6d"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_WAI_LI_FAN_V2.md",
+      "bytes": 3474,
+      "sha256": "22f408010081bd9f8a966bcdc18a5e5e9f6ba6d02a6deefebecba1f7a75239a5"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_WAI_LI_FAN_V2_1.md",
+      "bytes": 7644,
+      "sha256": "caac02d0cae406b47627c37428bb652b7cab94679d3391e9052c22436de0560e"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_WAI_LI_FAN_V2_1_ANY_OBJECT.md",
+      "bytes": 7545,
+      "sha256": "4beb59abbac6700220ad1a097538cffef1a657ed4fc65eacd20613136f6a36a6"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_WAI_LI_FAN_V2_1_CALL.md",
+      "bytes": 639,
+      "sha256": "0c3599b547f4b4434a87652a1897bda68aa756537fbf8c940a669a28e88f8b14"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_WAI_LI_FAN_V2_CALL.md",
+      "bytes": 251,
+      "sha256": "96dc4b866bdc9b06cc6e112eb7efd43230381316b567bbbf8925e44acbde7637"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_WAI_LI_FAN_V3.md",
+      "bytes": 2261,
+      "sha256": "c85f06b15937f4a4a00726f81648eabc3a6247f72bd875bfd3201a4aa87717a3"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_WAI_LI_FAN_V3_CALL.md",
+      "bytes": 155,
+      "sha256": "1bc7df4309476bb932adc591d019991696028962cf661a58e627efd621c59aca"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_WAI_LI_GROK.md",
+      "bytes": 4877,
+      "sha256": "3fafbd0709d20202b0489f57924102b5b3566a14942d5ab3261068513d6b8000"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_WAI_LI_GROK_CALL.md",
+      "bytes": 546,
+      "sha256": "9829529612a0bd2830b9daea2bab72b2db13921a19483fe47d8d0da21481e8a2"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_XIN_HUA_NV.md",
+      "bytes": 6215,
+      "sha256": "c3948de5e58cc69c81b16316a350e94dae968cfad595dcc3e653945968737eec"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_XIN_HUA_NV_CALL.md",
+      "bytes": 536,
+      "sha256": "fda74ea45c8b9e07808005e4fc433c776d4e150f511ccdf80d731d2d160437df"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_XIN_HUA_NV_V2_CALL.md",
+      "bytes": 748,
+      "sha256": "db626a3a650edd115c2a8b51689600fab1b1b67eed178f4fee16f195a7b8728a"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_XIN_HUA_NV_V2_WLF3_NX.md",
+      "bytes": 5975,
+      "sha256": "ee02bb927e77fdddfe158672c050650bbeb641c0bcd645e6d8de8f50feb737ad"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_XIN_NV_V2.md",
+      "bytes": 5856,
+      "sha256": "e6c823902a187648f4d0313db2310c8c8c56dc5a6e2d243a76f9d418a14a129e"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_XIN_NV_V2_CALL.md",
+      "bytes": 748,
+      "sha256": "db626a3a650edd115c2a8b51689600fab1b1b67eed178f4fee16f195a7b8728a"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_XU_HUI.md",
+      "bytes": 914,
+      "sha256": "1a7488277c213e39397f600a69d5b884868ab4f659c437a81e2576818caa33ab"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_YING_KOU_HUI_01631.md",
+      "bytes": 731,
+      "sha256": "eb382d21f8e58f23f26d8c9f303d3bd746211c0d86aaec8c530532cf7dfa3f12"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_YING_RATIO_ANTITOXIN_01632.md",
+      "bytes": 955,
+      "sha256": "6f7fabbf298e3eacc7a847f4470372aba38cc40a32d9282f93e7a78ec9ce8170"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_YING_RESTORE_01633.md",
+      "bytes": 480,
+      "sha256": "87d6680538fdcbd970c18a9583571926fe5e25854ab6d54aee09f41b843659d4"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_ZHOU_FAN_SHE_POSE_IOU_01648.md",
+      "bytes": 97,
+      "sha256": "00150c3362ea154f8d2f85b46c21571775c4a6496f2a4762a50ce6073fafe5c7"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_ZHOU_FAN_SHE_SHENG_01647.md",
+      "bytes": 3264,
+      "sha256": "d363caa967368fca725d8cfdbfc0c28ba39932b28ad4100804fc7b87422fc1f0"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SHQ_ZHUI_01658.md",
+      "bytes": 96,
+      "sha256": "69ee9f81d78e0882a7d177a63a57c8e918028a7d72b00bd95722f5ec9b157635"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SKILL.md",
+      "bytes": 3949,
+      "sha256": "7f3a8fb747132c099f23d00fc685b5be22c5175f41794bbaa9a9e00dcf429e13"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/STARTUP_FOLDER.md",
+      "bytes": 113,
+      "sha256": "472d9d1d270ff749c897f7006533249f612815465c394ad7fe0a31160344ac26"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/SUBSKILLS.md",
+      "bytes": 2465,
+      "sha256": "b0c5a42237b05d81cf6123452fe520318cf2a49b6e7427d6716ad1a3b114e35c"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/TECHNIQUE_LINEAGE_01387_MANIFEST.json",
+      "bytes": 9686,
+      "sha256": "a84cd881a72e8394b2bed6c250f98db0266fe7d3b4d4026b732bca066f2444ca"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/TRIAL_TIMELINE.md",
+      "bytes": 1241,
+      "sha256": "b3d96d970ddd60b5cf582450144c3fdca39cb4e272f575b75d2bdcae565694ff"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/XIN_HUA_NV_GOLD_SHA.json",
+      "bytes": 1020,
+      "sha256": "71801e6583b6fdf76aefe6b8ed8a72ce0e559c6b205c00cebf83a7b91eba7279"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/XIN_NV_V2_GOLD_SHA.json",
+      "bytes": 608,
+      "sha256": "b239c6891105c972e54599754adda55638d3f35e14ebc472fb5712b52a4c30a6"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/ddxx_pose_formula.py",
+      "bytes": 6251,
+      "sha256": "9d6c536136700fdf488b1521cc675b82e42ac5aca67af47dfbdc4cb818f30004"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/docs_C4_HUMAN_ACK_01421.md",
+      "bytes": 3157,
+      "sha256": "80a200665de24e0745884fc8242961fc42406f6111974587b453f19aebc14875"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/docs_GROK_IMAGINE_FUNCTION_CODES_EDGE_WHOLE.md",
+      "bytes": 4824,
+      "sha256": "5cdae245758675efd01dcba68128e56dee4cf8c4aa6aa89fc6edd5849fa921cd"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/docs_SHQ_L1_GENERIC_3SUBJ.md",
+      "bytes": 2630,
+      "sha256": "1a871dd75e4ddef557348b3226b76c1127f30dca000f8394f6d447a53131acdd"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/docs_SHQ_S2_GENERIC_RELATIVE.md",
+      "bytes": 2402,
+      "sha256": "8c54d5894ec8988407543218987fa4513c35a44d49bb83d43db0b273188bcb03"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/g7_dual_threshold_01418.py",
+      "bytes": 7321,
+      "sha256": "39149b3130781f09a20aebc16b68fd0ff95442a34dc20fc103bf1b70cf6af917"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/geometry_tiles.py",
+      "bytes": 33818,
+      "sha256": "6f65cdb450935b5a8f4cc56c92c1bdeaea168b5ca4a8ca6f80f7269153752a5c"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/method_registry.json",
+      "bytes": 20198,
+      "sha256": "8d9d0a2f438c5a47db98dab5ad7747af68bf707eb42199b845074f06b6913cbc"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/s7_gold_ci_replay_vm4x_01415.py",
+      "bytes": 22436,
+      "sha256": "729a9fc1bf96894782e200e19e146353bb88ee9226ddd0675f1ba990a86b3b6e"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_ab_leaf_compare.py",
+      "bytes": 178,
+      "sha256": "2a959a77dccee3f0841f4ea5543eae7db8c25bd0a7269a0a0197fd96942cb96b"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_agent_driver.py",
+      "bytes": 33024,
+      "sha256": "01ea0daaedf3ca30cc8fd0cd16d0931e97a4d509e8ac0f34d1865c6b1a1d5f48"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_call_suite.py",
+      "bytes": 17934,
+      "sha256": "fadaf05010427d1acf5f1062d03b6854d412296b31b0357c6dab8a1cb6719025"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_cli.py",
+      "bytes": 10698,
+      "sha256": "55fbf56b80a46889c61cb3860beec00f4729f69587fa03fdd4f8f3017959f1bb"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_cli_e1_hook.py",
+      "bytes": 110,
+      "sha256": "c9ff628577498a32031967af10c3cb0c506f7ed3ec0224c4c6e1947a12882fba"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_clip_mask_elev_return.py",
+      "bytes": 23256,
+      "sha256": "9fc18eec135f6d0f66bcde4d5df9b5e53616b8bec195107b562652c546d082e6"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_clip_mask_pair_reverse.py",
+      "bytes": 17092,
+      "sha256": "07b986936360fd231ca65809d6edeb5daa98e62a7229b0d0eb71e08b4528ae95"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_dna_motion_turntable_lock.py",
+      "bytes": 1367,
+      "sha256": "5e44e8cd581912e5482e7c1f61c97dadcbdd77c3e77eda743deb178bc663f33e"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_dna_pixel_hand_lock.py",
+      "bytes": 19330,
+      "sha256": "41a331dd17dc26d44bc614a8c9c4ca6f88aa0dcc2e57f6fa167fb46e4fab6e29"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_dna_pixel_part_lock.py",
+      "bytes": 20588,
+      "sha256": "7ea5eee28c771685e40415ef7b9ff6471af3cf6c6004d5f0c80809c038ba9870"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_e1_teach_reinterpret.py",
+      "bytes": 23926,
+      "sha256": "9f75daf3a6a29ebd6d152552c2dd4d001b1377fd0a1e281d6203688a2641fed3"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_edit_hole_four_anti_debug.py",
+      "bytes": 20080,
+      "sha256": "684d5069f53a2c7737cf3bcf2d1e4747d0661e5089cedbba2ecae1e9b0e39433"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_edit_pair_differential_clip.py",
+      "bytes": 22652,
+      "sha256": "759723004f99876efd655430c2dd8fe482edd6d88e3cc27b934186ff7b2619c3"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_eval_pipeline.py",
+      "bytes": 37497,
+      "sha256": "e12ea1a279cb3fb40ec14361b8d8c7f6e955c295a74e084389a20d2fa1cae88f"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_evolved_read_v1.py",
+      "bytes": 12030,
+      "sha256": "740496b0f1ab14d4d2f89246cc257e5945c8a8f2fe680baa7a753f939565c749"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_ext_contour_scan.py",
+      "bytes": 5571,
+      "sha256": "758c1177667f5e1d6ba1c6a9fcc69513d2c93858dcd07355b9e012da00a18b57"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_ext_outline_scan.py",
+      "bytes": 17433,
+      "sha256": "86922c36ab7ea0e44cef9fec082153834914adb795451747df429903e642c19f"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_ext_outline_scan_v3.py",
+      "bytes": 18894,
+      "sha256": "7b0ce8a2e2acc00ef57ea0ad19e20827d97e7b694cbb8eb179258ed998ae030b"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_ext_region_scan.py",
+      "bytes": 4639,
+      "sha256": "386e2aa57d7a38bbc7bac762f3afc012074c37bfc6622115342c0c2c8f5b7263"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_frame_nest.py",
+      "bytes": 5558,
+      "sha256": "8087995549414d7b682edaf9cb9267b26a25d380547e930831515ea68c71a4e7"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_grok_isolate_part_locate.py",
+      "bytes": 18652,
+      "sha256": "1af0363653ceb8e0623b2e1fdb5f4752fb2ce5344478365a0d944fa739b4a505"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_hardmask_elev_replay.ROLE.txt",
+      "bytes": 80,
+      "sha256": "51c0e50ec462a8df88cdeebe9e17553671342792f68713a08f5b08367421ac32"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_hardmask_elev_replay.py",
+      "bytes": 20045,
+      "sha256": "c84dc60cbb104cbb30944519c2e92b90a633bb33fc6eab678ecc81738ce3ba5c"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_hierarchy.py",
+      "bytes": 13557,
+      "sha256": "b430ae7853e036b5f06b97dd432b115f4487ae4a0a3e86d7ff8a18ce64519b21"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_hui_che_da_pao_disassemble.py",
+      "bytes": 32338,
+      "sha256": "caa181b635afb0681090d7d4adaf09a646e40458a357c0ad425b9a3c0ac2c377"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_local_object_sr_return.py",
+      "bytes": 18431,
+      "sha256": "8d30e3e490cb6f0199b7dc08c3e9bc95cdfc5dc63d7710749d3839e44e3effd6"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_losr_gap_residual_pack.py",
+      "bytes": 14507,
+      "sha256": "75689d713eaf89219b72ac404e27523077446e253945824d3eeac4c7a3b0a597"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_losr_head_patch.py",
+      "bytes": 5900,
+      "sha256": "cc52432e63c736a745a372ae47625cb9175880b4a16f398bd03c2e847724dcf8"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_mask_refine.py",
+      "bytes": 1949,
+      "sha256": "753d63a04b3270917d2bbbabf0f516541d1442ac89c7a32669398f8df4c48907"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_material_fill.py",
+      "bytes": 15654,
+      "sha256": "2d0e3c727e2a8ff97f9573083384bd3ce9b93085b9735795bd823727ca7dc106"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_native_16_runner.py",
+      "bytes": 25740,
+      "sha256": "86d8d74bc5eb0251259145ea4e9ff93bacd993ae24ba55c7059a7d6776a960cc"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_native_alpha_audit.py",
+      "bytes": 316,
+      "sha256": "2f85626b4271ab413fd6f16e4c24cfbdb60683bf676753034ef64dc5af3386ac"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_native_pose_transfer.py",
+      "bytes": 23479,
+      "sha256": "331a1af25a7f9d6e48dd01f06c7a2aa2f08c6a477b6fc177e03b869477ee6f34"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_nest_elev_replay.py",
+      "bytes": 18826,
+      "sha256": "dec05abdbf9c0457849578812e5dbabfb3c2c4736a3e2a16479c6403ee116c86"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_part_audit.py",
+      "bytes": 1572,
+      "sha256": "38ec57994a416d4bdacf12bb7842fef5a2bb4b0e12aaeab0a4c792b8ad786bbb"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_part_graph.py",
+      "bytes": 3048,
+      "sha256": "bfa89f773c3eb90da5d126da443adc280d010e271f5c2fd9590833f37879beab"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_part_layer_pipeline.py",
+      "bytes": 22941,
+      "sha256": "9af83cba233411d2c70bdf619b000f899b30be8ce0e8ccd416457a1810d5a9e4"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_part_structure.py",
+      "bytes": 14658,
+      "sha256": "4c0f46131b833d7daa16f170b80791228495ff35ce1da9c7c134a576133d6d5a"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_pixel_structure.py",
+      "bytes": 23672,
+      "sha256": "c882d25ad31eecc0362d8151fc460d044619a236a33145a3a954fffa93178448"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_pose_lock_hd.py",
+      "bytes": 21832,
+      "sha256": "1f688803d98375c443ba0c404c151e728fe52d0349ec8c12b1245118f2b672d5"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_sam3_adapter.py",
+      "bytes": 3398,
+      "sha256": "7d35b8683e0b2b8c0d64fc5fa9f0a0c6548f5695f25c06401c0255866d15cb98"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_semantic_structure_engine.py",
+      "bytes": 7223,
+      "sha256": "effd93c4da75bd49054e08a728924bf626aa451a021a24f8574ff01e47e9a2a3"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_ss_qing_lock_part_driver.py",
+      "bytes": 27294,
+      "sha256": "eb852473609e1e830c2bde3d2909b60ce56d1143f2ce9ea847470b1fef362279"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_teach_src_correspond_lock.py",
+      "bytes": 32547,
+      "sha256": "9c178ca2055aceb14a865a2f324feb8f507050b14033aab4aa3ec48fd829c5e8"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_wai_li_fan_multilayer.py",
+      "bytes": 28347,
+      "sha256": "3b485f692f01865e09ddfd82d32754640817205863e9a5a451bdc28c5b835d43"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/shq_wai_li_fan_v2_any_object.py",
+      "bytes": 23846,
+      "sha256": "709c2497b8578940e7c149457bdac0ee934ef65d48fc461619d14e2589da403a"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/skill_a_neural_realesrgan_01413.py",
+      "bytes": 5112,
+      "sha256": "e878f33ed3daae7f8ae4b14f9038d487f1952127558e673dca448bd88f230b13"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/validate_registry.py",
+      "bytes": 4257,
+      "sha256": "b6dee60592142339646921fa31dabb2d67a766d58dcc8fd5f25190c4d3177865"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/升清回位_DO_NOT_REPEAT.md",
+      "bytes": 9987,
+      "sha256": "1fd547e66e68802afc75a408f8dcd8c8fa9197277ad5014dd9506c4c2bca659c"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/升清回位_NAME.md",
+      "bytes": 756,
+      "sha256": "9ae0352eda0b42b8a52fbff40127e3ad89226a7f76221cc33e99873f05803e09"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/升清回位_PROCESS.md",
+      "bytes": 507,
+      "sha256": "6dc7238b4e0b75d08ad286cc65d638dd6e6d869e6e42384254bf7fabbc381bf8"
+    },
+    {
+      "path": "SKILLS/shengqing-huiwei/升清回位_SUBSKILLS.md",
+      "bytes": 3149,
+      "sha256": "e78cde831e7699220dd264ca9cf657fc416e1228441ec6dfd7f6d068ba083d4d"
+    },
+    {
+      "path": "SKILLS/shuang-ren-shan-suo/REGISTRY.json",
+      "bytes": 1838,
+      "sha256": "ba3991a66972191e3a9f523e6d376cdb3db7baff9b0d0efd6c8cd140673d778c"
+    },
+    {
+      "path": "SKILLS/shuang-ren-shan-suo/REMEMORY.md",
+      "bytes": 940,
+      "sha256": "0dd414b3c5f1277da52414f4039568139c9b4521ca7a83a1617032c6cb315f8c"
+    },
+    {
+      "path": "SKILLS/shuang-ren-shan-suo/SKILL.md",
+      "bytes": 2983,
+      "sha256": "c9caaee5c3b84c994cbcda5ad447f1facce919122c2c217e5045f9a402cdf32d"
+    },
+    {
+      "path": "SKILLS/shuang-ren-shan-suo/SRS_CALL.md",
+      "bytes": 797,
+      "sha256": "e4ad417d9a10f33b077c0960d2df051ef6529c4af9af425a9ca7cb3cb3a63388"
+    },
+    {
+      "path": "SKILLS/shuang-ren-shan-suo/SRS_CANONICAL.md",
+      "bytes": 1539,
+      "sha256": "b2f19b3bf95d139847e2466c8050196965812dd394a2e77bd04897405e6bc413"
+    },
+    {
+      "path": "SKILLS/skill-taxonomy/DNA_SKILL_TAXONOMY.json",
+      "bytes": 11833,
+      "sha256": "0f73698d2811323328f76e72e45c5ceebaceb8cc0963094001b162b365754c41"
+    },
+    {
+      "path": "SKILLS/skill-taxonomy/SETS.json",
+      "bytes": 1549,
+      "sha256": "6ea97fe69d48212ce15a2e23b29c9840d3cab6618df4f76bba08ba1de9a34d0d"
+    },
+    {
+      "path": "SKILLS/skill-taxonomy/SKILL.md",
+      "bytes": 3293,
+      "sha256": "66d33b47be6bc33009ffc1c964178cfa3c6232b59436e8a0d6a82553adcd9ec6"
+    },
+    {
+      "path": "SKILLS/skill-taxonomy/SKILLS.json",
+      "bytes": 3428,
+      "sha256": "4b274f134c1eb272596896ecee68a4c0200ad7044498c3357527bcd55c07859e"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/CONSTITUTION_LOCK_01765.json",
+      "bytes": 635,
+      "sha256": "52545fde27d2548591a4ef064e9b4518dccc0c239f4cf0e154db17e2da11fe4d"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/CONSTITUTION_LOCK_01774.json",
+      "bytes": 1120,
+      "sha256": "ff90aa6208bd9c1c015dfa2320bcd03a2054702adbd454aead6e1b5ed81d711f"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/CONSTITUTION_LOCK_01779.json",
+      "bytes": 551,
+      "sha256": "eee9046f6e45a392589d88839413561607c6fdfea7569ec049ce51a45866f752"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/CONSTITUTION_LOCK_01781.json",
+      "bytes": 555,
+      "sha256": "250785e6e91a8f30cba6f400861b9e40dfa3d56be4116b4c51678d953d2346fe"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/CONSTITUTION_LOCK_01782.json",
+      "bytes": 276,
+      "sha256": "223479eccf171f081a5079857f982b6cc483d4be2a680eef155e6eb110297169"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/CONSTITUTION_LOCK_01787.json",
+      "bytes": 1234,
+      "sha256": "17eb980a08f1fd180b389d7dd645c8ec763dc303e398ced07df1e0404c306283"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/CONSTITUTION_LOCK_01796.json",
+      "bytes": 303,
+      "sha256": "e436c9db95f5eea09c3b9a812659e503d3816d08f3d623a72df8cf74d7d7d56a"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/CONSTITUTION_LOCK_01853.json",
+      "bytes": 767,
+      "sha256": "d1bfe00e89b545d306f2303522a18e2fd75bcc3a75deea9ab06ec2c1c9b1f902"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/CONSTITUTION_LOCK_01859.json",
+      "bytes": 659,
+      "sha256": "9d8f8aa795562752c8d3a315d206838beef557f1d08ce6b0ae2641fe780375a1"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/HUB_CALL_MAP.json",
+      "bytes": 806,
+      "sha256": "2fbc8d09ebc1056f404a0aee2de64e8915e4300361c75e2dd33df5dfcac4cc9f"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/HUB_MEMORY_01859.json",
+      "bytes": 1582,
+      "sha256": "9b48db2e2ee935279e5a77b69effe5c2b7caf9bf0c2232df0ed6a856d2465357"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/MEMORY_DIAN30.json",
+      "bytes": 1326,
+      "sha256": "2ca6e813855a03874e42a8367bf0ec8bfba6fc8789a237beb45f83e22b1904a6"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/NOTE_DIAN30.md",
+      "bytes": 1179,
+      "sha256": "a7ff221c33f82e276543668617293cf812cb31d58dbae0ede1536106bd48e2ea"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/RECEIPT_DIAN30_FB_LT_01797.json",
+      "bytes": 881,
+      "sha256": "c171911ac04691db14a4ff322765c3a011bb4e629f468ca48684face177fbbbc"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/RECEIPT_FRAMEBACK_KI_01795.json",
+      "bytes": 890,
+      "sha256": "c3eec00fb67c23fd684d929a5738762e0f42076f03992e940dce7eb92ae3b28d"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/RECEIPT_LT_VAR_01793.json",
+      "bytes": 624,
+      "sha256": "87b0b7b96f7a73236a6f5002204f2dfd9258b6473f5cbdebb8c962fd5aaeaf6b"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/RECEIPT_REBUILD_AMP_01794.json",
+      "bytes": 678,
+      "sha256": "afe9f1d31d71f0d1039c7e3ed0ee0479d8d7c4604d600efd84cace1922f8296a"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/RECEIPT_RESET_DIAN30_01796.json",
+      "bytes": 477,
+      "sha256": "53ce9eb1108306e9c18edeb767db93ba050ff9b818759fdcb7f84839801b5c63"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/RECEIPT_THK50_1to5_01790.json",
+      "bytes": 389,
+      "sha256": "f3c1b4863ea29000a54d0161d5bfbf8c050e5ce0bdd4cb2db411ba097c8beb1d"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/RECEIPT_THK_A7S_DEOVERLAP_01774.json",
+      "bytes": 853,
+      "sha256": "60e2aaa6686d438592dc8f7c4f0ab8df2ae1cd3544c0b90b460283e6c32d27ce"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/RECEIPT_THK_PIN_OP_01779.json",
+      "bytes": 774,
+      "sha256": "fd6d01f59c637539f586be0b9ec3e63b2705fe06a8b5a7657d137d1f728e846a"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/RECEIPT_THK_TRUE5E5_A7S_01792.json",
+      "bytes": 768,
+      "sha256": "f71b9f50f10dcea9445922b0ac59d4fd22dbeeb74c2080aeb2791e243e3dd056"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/RECEIPT_TRUE5E5_A7S_01792.json",
+      "bytes": 1040,
+      "sha256": "8c30aec386879dab1ae34543494a5ad1ee6ed8d79f6fc40868047073d54a8969"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/REGISTRY.json",
+      "bytes": 9474,
+      "sha256": "da03188e9ebb03811014c2f88a1e6c80a1e9815c8711a7184ca74de0942700ec"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/SKILL.md",
+      "bytes": 2807,
+      "sha256": "c0adb800f1f75cb66739e33c5f500012cc58a844366b84811ef296160abc6c5d"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/THK_PIN_OP_V1.json",
+      "bytes": 9150,
+      "sha256": "5100fa4834e2f647771ecde10ca703f444fc88112a804ebdef8ff7650cd1272b"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/THK_PIN_OP_V1_FORMULA.json",
+      "bytes": 959,
+      "sha256": "6271cba2c510e6d9f60c3f712205a7356285fb1c962f0977281b12b7da1bb8ee"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/THK_STITCH_LIAN_V1.md",
+      "bytes": 4042,
+      "sha256": "fcdc45b9716974c46a604e66250f297aa79f9d6eca29ced02c899068089961c0"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/TIAO_HUAN_KOU_CALL.md",
+      "bytes": 3373,
+      "sha256": "1b5895369513d0194456be0367305c2eeff44408f08418c3604a06afba97dd48"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/TIAO_HUAN_KOU_CANONICAL.md",
+      "bytes": 27689,
+      "sha256": "ccea18c5363f1647aa960643d8886158788acb052abb00000a115a27da83346d"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/TIAO_HUAN_KOU_NAME.md",
+      "bytes": 1533,
+      "sha256": "3e051cb590f143ba761a19ad0e28f95542220ef1f7b0b43d5dc2945db954b3cc"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/TIMELINE_MAP_DIAN30_FB_01799A.json",
+      "bytes": 22247,
+      "sha256": "77f5275ad0c86891e123ff11894953fa25a510f0658cf5057763f558ca4e3526"
+    },
+    {
+      "path": "SKILLS/tiao-huan-kou/thk_pin_op.py",
+      "bytes": 16202,
+      "sha256": "39646f3c08c7d40f74322443d0115151b0059a9f89fc7cda2928bfeed01a19fe"
+    },
+    {
+      "path": "THUMBS/BRIDGE_ISO.jpg",
+      "bytes": 7132,
+      "sha256": "a86a32a10f0b3e4c3fc88dfdc772d9cdc05e5f6a4238c4e9ba23b2898f27a089"
+    },
+    {
+      "path": "THUMBS/C656_board.jpg",
+      "bytes": 12932,
+      "sha256": "028c1143ae3d2df90e717e7c8873d65ca87a81c184f7c622471d131c96e78092"
+    },
+    {
+      "path": "THUMBS/CANVAS_SRS_F00.jpg",
+      "bytes": 12502,
+      "sha256": "1dfbfcf89ddf0cf9a6b5b7960864cdeb87fb21bb9b62f51f28c2821208f27022"
+    },
+    {
+      "path": "THUMBS/DENS_F00_F02.jpg",
+      "bytes": 37547,
+      "sha256": "9da86c4407d5953c3faf7fd59229e3c6acba69df7686bb0e43d2d947d9c2bd98"
+    },
+    {
+      "path": "THUMBS/F00_R_SPIKY.jpg",
+      "bytes": 12854,
+      "sha256": "4c8af374d54eac8d62120d4a8c443f36b1c267ae84e7b0f878efdcdb4b7b3cfb"
+    },
+    {
+      "path": "THUMBS/F00_SPIKY_dens.jpg",
+      "bytes": 8159,
+      "sha256": "4780738022faa60220d3254cb625f9f3271e6a8a6f3e1e2300d7e725c8862dda"
+    },
+    {
+      "path": "THUMBS/F00_dens_SPIKY.jpg",
+      "bytes": 13613,
+      "sha256": "c7685fad963a083957ddd3b44d0613c19ea3973a8fd74c839a395bac69ef6681"
+    },
+    {
+      "path": "THUMBS/F00_mid_SPIKY.jpg",
+      "bytes": 13233,
+      "sha256": "470e849e0e1e177a23f74d7130ab0ee18d8cbc12db7a69fc60bb90a1dff6674d"
+    },
+    {
+      "path": "THUMBS/F01_GEGE3.jpg",
+      "bytes": 12769,
+      "sha256": "e9f43489e7978bd5102600bd24941d57662d34f2fce0c7e7aad8fa668522204d"
+    },
+    {
+      "path": "THUMBS/F01_GEGE_board.jpg",
+      "bytes": 5932,
+      "sha256": "0f05c708ba40adf4783f2010d126c9c8664caef3133badd16e791c3b96ccf6ee"
+    },
+    {
+      "path": "THUMBS/F01_peep_gege.jpg",
+      "bytes": 7045,
+      "sha256": "a201e36414c8d0325ce08ddea5c51570e50d780d53b04e885cb02562830822f9"
+    },
+    {
+      "path": "THUMBS/GOLD_R_spin.jpg",
+      "bytes": 12717,
+      "sha256": "72c1cfad3093c2e6166bb00f8a84c007169a4af47c86abf798b7ebdc22244a66"
+    },
+    {
+      "path": "THUMBS/HAIR_lock_compare.jpg",
+      "bytes": 7896,
+      "sha256": "1008f304134c456f123ed0918d85aac1f128bed47d2d03095398dd98e786a5ec"
+    },
+    {
+      "path": "THUMBS/INDEX.json",
+      "bytes": 3013,
+      "sha256": "8abe7110b7ad615115bcd641bcc839405d51e8f1b4058126549ef92b7d04e698"
+    },
+    {
+      "path": "THUMBS/R_F00_F02_board.jpg",
+      "bytes": 37206,
+      "sha256": "17782cc08dc97550a37fe7f73d650535831200cd4fa28c707c644494067b45fd"
+    },
+    {
+      "path": "THUMBS/TEACH_mini.jpg",
+      "bytes": 7092,
+      "sha256": "3cf905184ae60024991e44dce8afc10c2c65823a6344c9efefe04970cb29821e"
+    },
+    {
+      "path": "THUMBS/TEACH_multi.jpg",
+      "bytes": 10409,
+      "sha256": "d7524a53475f180ddc4fdf573cda939b5d8eb5d452678fd133927ec1bfd035b1"
+    },
+    {
+      "path": "THUMBS/UNDERSTAND.jpg",
+      "bytes": 4566,
+      "sha256": "555cab4b27250d0c3963432309e360a4b39fe3bf7b5e416fe9af607af0a58ad5"
+    },
+    {
+      "path": "THUMBS/face_SRC_75AE.jpg",
+      "bytes": 21026,
+      "sha256": "6a10a976647e3abee0f2998afdb3d4e0b9ecc5b48212560ad9a88ed46ea5ef6d"
+    }
+  ],
+  "asof": "2026-12-08T03:17:36.455161+00:00"
+}

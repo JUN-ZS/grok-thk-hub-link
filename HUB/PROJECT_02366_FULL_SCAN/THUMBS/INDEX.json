@@ -1,0 +1,2683 @@
+{
+  "write": "02366",
+  "n": 191,
+  "n_sheets": 6,
+  "thumbs": [
+    {
+      "i": 0,
+      "thumb": "THUMBS/000_AR_F01_R_02352.jpg",
+      "src_name": "AR_F01_R_02352.jpg",
+      "src_rel": "AR_F01_R_02352.jpg",
+      "src_bytes": 1157953,
+      "thumb_bytes": 8270,
+      "sha256": "a76695e3d9a7bd18997fe6a4ec1df0eeb151b8ec4897b66156530461748d6255",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 1,
+      "thumb": "THUMBS/001_AR_F02_R_02352.jpg",
+      "src_name": "AR_F02_R_02352.jpg",
+      "src_rel": "AR_F02_R_02352.jpg",
+      "src_bytes": 1218761,
+      "thumb_bytes": 9086,
+      "sha256": "82cb2d87d4e67372acdd1d05173905e38215f2a8837279f7ba9473fa54203d9a",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "AR_GOLD"
+    },
+    {
+      "i": 2,
+      "thumb": "THUMBS/002_AR_F03_R_02352.jpg",
+      "src_name": "AR_F03_R_02352.jpg",
+      "src_rel": "AR_F03_R_02352.jpg",
+      "src_bytes": 1235499,
+      "thumb_bytes": 8977,
+      "sha256": "3bbe52b30f015627421842e09cd880e375d7bc50a169d5f797a95da36826968e",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "AR_GOLD"
+    },
+    {
+      "i": 3,
+      "thumb": "THUMBS/003_AR_F04_R_02352.jpg",
+      "src_name": "AR_F04_R_02352.jpg",
+      "src_rel": "AR_F04_R_02352.jpg",
+      "src_bytes": 1192621,
+      "thumb_bytes": 9076,
+      "sha256": "03f11a0b18d97d4bc51f62047eeca4188fc637d174b59edff7ec01e549f31961",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "AR_GOLD"
+    },
+    {
+      "i": 4,
+      "thumb": "THUMBS/004_A_NO_DEL_02333.jpg",
+      "src_name": "A_NO_DEL_02333.jpg",
+      "src_rel": "A_NO_DEL_02333.jpg",
+      "src_bytes": 1101527,
+      "thumb_bytes": 9196,
+      "sha256": "a735ca088c9a680588d47f9718679868f1687413f3d45ee4496565527879600a",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 5,
+      "thumb": "THUMBS/005_BASE_EXT_02344.jpg",
+      "src_name": "BASE_EXT_02344.jpg",
+      "src_rel": "BASE_EXT_02344.jpg",
+      "src_bytes": 852732,
+      "thumb_bytes": 9230,
+      "sha256": "bbef377b4961f4f63e9229e9cbd4dbcb8c424176eaa35e320a3e5ac44bbc8951",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 6,
+      "thumb": "THUMBS/006_BOARD_02341.jpg",
+      "src_name": "BOARD_02341.jpg",
+      "src_rel": "BOARD_02341.jpg",
+      "src_bytes": 67055,
+      "thumb_bytes": 3076,
+      "sha256": "bc29ae9323e9062dbcedfc9b3c652e97ce118dea44453a74e4d0005d826f948f",
+      "wh_src": [
+        1200,
+        84
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 7,
+      "thumb": "THUMBS/007_BOARD_02342.jpg",
+      "src_name": "BOARD_02342.jpg",
+      "src_rel": "BOARD_02342.jpg",
+      "src_bytes": 55952,
+      "thumb_bytes": 3242,
+      "sha256": "6a1c258b9541a1e624d61b3d663e781484f14037063d3657e3c501322b7811eb",
+      "wh_src": [
+        1015,
+        81
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 8,
+      "thumb": "THUMBS/008_BOARD_02343.jpg",
+      "src_name": "BOARD_02343.jpg",
+      "src_rel": "BOARD_02343.jpg",
+      "src_bytes": 66247,
+      "thumb_bytes": 3146,
+      "sha256": "ac3b412e4bf6c6ee1639f364bebfd54975647efa86d2804c6773d808d403cd88",
+      "wh_src": [
+        1200,
+        84
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 9,
+      "thumb": "THUMBS/009_BOARD_02344.jpg",
+      "src_name": "BOARD_02344.jpg",
+      "src_rel": "BOARD_02344.jpg",
+      "src_bytes": 52261,
+      "thumb_bytes": 3445,
+      "sha256": "744de2df4be1082f2e5e6cfbcfcafbad3b13259aa382e988f15fa6baf313588f",
+      "wh_src": [
+        950,
+        84
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 10,
+      "thumb": "THUMBS/010_BOARD_02344c.jpg",
+      "src_name": "BOARD_02344c.jpg",
+      "src_rel": "BOARD_02344c.jpg",
+      "src_bytes": 47302,
+      "thumb_bytes": 3481,
+      "sha256": "2be5b13da6c612873ccc0ea5179325f3c6fe16ee1ca9c934a4e730a37fe05e80",
+      "wh_src": [
+        870,
+        81
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 11,
+      "thumb": "THUMBS/011_BOARD_02344d.jpg",
+      "src_name": "BOARD_02344d.jpg",
+      "src_rel": "BOARD_02344d.jpg",
+      "src_bytes": 50347,
+      "thumb_bytes": 3292,
+      "sha256": "c93d22179e01bdedec5e72367c5df375df0b0eb44c9174badf13faf8268f0ab9",
+      "wh_src": [
+        980,
+        78
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 12,
+      "thumb": "THUMBS/012_BOARD_02345.jpg",
+      "src_name": "BOARD_02345.jpg",
+      "src_rel": "BOARD_02345.jpg",
+      "src_bytes": 61108,
+      "thumb_bytes": 3261,
+      "sha256": "28657784f54792ca7a739f4e754376d4a705cd32b79fe81c8ddf93c12ac9b611",
+      "wh_src": [
+        1050,
+        84
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 13,
+      "thumb": "THUMBS/013_BOARD_02346.jpg",
+      "src_name": "BOARD_02346.jpg",
+      "src_rel": "BOARD_02346.jpg",
+      "src_bytes": 56264,
+      "thumb_bytes": 3609,
+      "sha256": "3901870335bb4f4ed72feb5cfb282f1ded7ba300ee49d7370e934676212b4b56",
+      "wh_src": [
+        900,
+        84
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 14,
+      "thumb": "THUMBS/014_BOARD_02348.jpg",
+      "src_name": "BOARD_02348.jpg",
+      "src_rel": "BOARD_02348.jpg",
+      "src_bytes": 48672,
+      "thumb_bytes": 3505,
+      "sha256": "da69657528fa461813883dff72d6eafc5ea271e1b4f64fdf4be93661583e917f",
+      "wh_src": [
+        870,
+        81
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 15,
+      "thumb": "THUMBS/015_BOARD_AB2_02333.jpg",
+      "src_name": "BOARD_AB2_02333.jpg",
+      "src_rel": "BOARD_AB2_02333.jpg",
+      "src_bytes": 69846,
+      "thumb_bytes": 3792,
+      "sha256": "826906337c211505116783ae4d2d8b1c55132a3f46c8d123916aecf32467c629",
+      "wh_src": [
+        1000,
+        112
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 16,
+      "thumb": "THUMBS/016_BOARD_AB_02333.jpg",
+      "src_name": "BOARD_AB_02333.jpg",
+      "src_rel": "BOARD_AB_02333.jpg",
+      "src_bytes": 68472,
+      "thumb_bytes": 3369,
+      "sha256": "cbfe6d85955f72af9d57118fc74962732430df8b014df00912b3b14ad3f2d979",
+      "wh_src": [
+        1140,
+        107
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 17,
+      "thumb": "THUMBS/017_BOARD_AB_COMPARE_02336.jpg",
+      "src_name": "BOARD_AB_COMPARE_02336.jpg",
+      "src_rel": "BOARD_AB_COMPARE_02336.jpg",
+      "src_bytes": 68739,
+      "thumb_bytes": 4530,
+      "sha256": "8908d045825b98429c27d2089bff3b4f2cdad41f108fffc5b5510ee87704c9d4",
+      "wh_src": [
+        880,
+        124
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 18,
+      "thumb": "THUMBS/018_BOARD_AB_DASH_02336.jpg",
+      "src_name": "BOARD_AB_DASH_02336.jpg",
+      "src_rel": "BOARD_AB_DASH_02336.jpg",
+      "src_bytes": 59388,
+      "thumb_bytes": 3998,
+      "sha256": "6679a6af60d1244a01df3a4705f0ad4ff6164e9bd380a1f1f5c5bc526d9b28bb",
+      "wh_src": [
+        900,
+        101
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 19,
+      "thumb": "THUMBS/019_BOARD_AB_PUNCH_02336.jpg",
+      "src_name": "BOARD_AB_PUNCH_02336.jpg",
+      "src_rel": "BOARD_AB_PUNCH_02336.jpg",
+      "src_bytes": 67987,
+      "thumb_bytes": 4163,
+      "sha256": "26c9cf44b6eeb01f8a9f8a903e82df9c697b85d546a3b7d35275d2e9111f9e30",
+      "wh_src": [
+        950,
+        107
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 20,
+      "thumb": "THUMBS/020_BOARD_A_PUNCH_02335.jpg",
+      "src_name": "BOARD_A_PUNCH_02335.jpg",
+      "src_rel": "BOARD_A_PUNCH_02335.jpg",
+      "src_bytes": 111739,
+      "thumb_bytes": 4781,
+      "sha256": "1d9e321f2a332e4279750162c0eaa3024ed027ca067b91ea0a7e1b752c4eb7ef",
+      "wh_src": [
+        1120,
+        158
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 21,
+      "thumb": "THUMBS/021_BOARD_BUWAN6.jpg",
+      "src_name": "BOARD_BUWAN6.jpg",
+      "src_rel": "BOARD_BUWAN6.jpg",
+      "src_bytes": 75452,
+      "thumb_bytes": 3789,
+      "sha256": "db8af4109b92c57c73382a856a0240caa8009e6724b2dc4a34e2de0eed9bbf5d",
+      "wh_src": [
+        1140,
+        107
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 22,
+      "thumb": "THUMBS/022_BOARD_DENS_F00_F02_02361.jpg",
+      "src_name": "BOARD_DENS_F00_F02_02361.jpg",
+      "src_rel": "BOARD_DENS_F00_F02_02361.jpg",
+      "src_bytes": 314424,
+      "thumb_bytes": 26514,
+      "sha256": "1e750c568daf3d5a36999c98ab6a74170b085d17d62f624ddbe8dbfc71afba9a",
+      "wh_src": [
+        640,
+        1164
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 23,
+      "thumb": "THUMBS/023_BOARD_EXTEND_STACK.jpg",
+      "src_name": "BOARD_EXTEND_STACK.jpg",
+      "src_rel": "BOARD_EXTEND_STACK.jpg",
+      "src_bytes": 87630,
+      "thumb_bytes": 4051,
+      "sha256": "7029abf4e8313e46a043f5446b0255a5717c7f62e1b5415f016dd9e0ce7efe86",
+      "wh_src": [
+        1200,
+        112
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 24,
+      "thumb": "THUMBS/024_BOARD_F00_F02_02361.jpg",
+      "src_name": "BOARD_F00_F02_02361.jpg",
+      "src_rel": "BOARD_F00_F02_02361.jpg",
+      "src_bytes": 642990,
+      "thumb_bytes": 16145,
+      "sha256": "c9f511480709c19193829dd3de57341f8914bccee9d1ab804c48fff05ee83af4",
+      "wh_src": [
+        1280,
+        1220
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 25,
+      "thumb": "THUMBS/025_BOARD_F00_SPIKY_02362.jpg",
+      "src_name": "BOARD_F00_SPIKY_02362.jpg",
+      "src_rel": "BOARD_F00_SPIKY_02362.jpg",
+      "src_bytes": 208991,
+      "thumb_bytes": 6556,
+      "sha256": "8de64b53c08e3d106d63ee5cbae1a48e93fbff819b8005e8b3ed5576aedf9516",
+      "wh_src": [
+        1280,
+        396
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 26,
+      "thumb": "THUMBS/026_BOARD_F01_GEGE_02363.jpg",
+      "src_name": "BOARD_F01_GEGE_02363.jpg",
+      "src_rel": "BOARD_F01_GEGE_02363.jpg",
+      "src_bytes": 183226,
+      "thumb_bytes": 4966,
+      "sha256": "9accfb35c53752d92931d02d7ed70e1031eb154809486c0a4d6acc9beec1b2d4",
+      "wh_src": [
+        1440,
+        302
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 27,
+      "thumb": "THUMBS/027_BOARD_LOGIC_CYCLE.jpg",
+      "src_name": "BOARD_LOGIC_CYCLE.jpg",
+      "src_rel": "BOARD_LOGIC_CYCLE.jpg",
+      "src_bytes": 102619,
+      "thumb_bytes": 4108,
+      "sha256": "8f192302a63fa0693c9973b85d2bdc5b19067d9e065db7bb3b7b972d8a219edb",
+      "wh_src": [
+        1200,
+        135
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 28,
+      "thumb": "THUMBS/028_BOARD_R_F00_F02_02361.jpg",
+      "src_name": "BOARD_R_F00_F02_02361.jpg",
+      "src_rel": "BOARD_R_F00_F02_02361.jpg",
+      "src_bytes": 312744,
+      "thumb_bytes": 25837,
+      "sha256": "e8684f1f1436ea2ce8491f9739f96d874f17490c127c4648843ebd3030807606",
+      "wh_src": [
+        640,
+        1204
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 29,
+      "thumb": "THUMBS/029_BOARD_TRUE_CLEAN_02338.jpg",
+      "src_name": "BOARD_TRUE_CLEAN_02338.jpg",
+      "src_rel": "BOARD_TRUE_CLEAN_02338.jpg",
+      "src_bytes": 58702,
+      "thumb_bytes": 4050,
+      "sha256": "6ef10df4dae05af8c76db907ec00ca071ff021081cd5c9ae2088d6ef59f787bb",
+      "wh_src": [
+        900,
+        101
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 30,
+      "thumb": "THUMBS/030_BOARD_TRUE_DASH_02338.jpg",
+      "src_name": "BOARD_TRUE_DASH_02338.jpg",
+      "src_rel": "BOARD_TRUE_DASH_02338.jpg",
+      "src_bytes": 81225,
+      "thumb_bytes": 3830,
+      "sha256": "01f64a19523a17eb195f260b19f8acd05de40c8d3b3e47e0ce1113fc9e3be425",
+      "wh_src": [
+        1140,
+        107
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 31,
+      "thumb": "THUMBS/031_BOARD_TRUE_FINAL_02338.jpg",
+      "src_name": "BOARD_TRUE_FINAL_02338.jpg",
+      "src_rel": "BOARD_TRUE_FINAL_02338.jpg",
+      "src_bytes": 53152,
+      "thumb_bytes": 4561,
+      "sha256": "f0ac332da93b3091ccd424cb1c1c034856987a5a48e44b340e8561004cf7e3dc",
+      "wh_src": [
+        760,
+        107
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 32,
+      "thumb": "THUMBS/032_BOARD_TRY_02327.jpg",
+      "src_name": "BOARD_TRY_02327.jpg",
+      "src_rel": "BOARD_TRY_02327.jpg",
+      "src_bytes": 69502,
+      "thumb_bytes": 4058,
+      "sha256": "0e1a75622a66ab00e411e4f98bb95993efac2e67d99c428cd1e1dbf2a7f6e3ba",
+      "wh_src": [
+        1000,
+        112
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 33,
+      "thumb": "THUMBS/033_BOARD_TRY_KICK_02332.jpg",
+      "src_name": "BOARD_TRY_KICK_02332.jpg",
+      "src_rel": "BOARD_TRY_KICK_02332.jpg",
+      "src_bytes": 93644,
+      "thumb_bytes": 3591,
+      "sha256": "948292ab4c143aaf20a851c69fc6a3433ff74b9a3d4bd20d6badce05b10a40c2",
+      "wh_src": [
+        1330,
+        107
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 34,
+      "thumb": "THUMBS/034_BOARD_VERIFY2_02340.jpg",
+      "src_name": "BOARD_VERIFY2_02340.jpg",
+      "src_rel": "BOARD_VERIFY2_02340.jpg",
+      "src_bytes": 52188,
+      "thumb_bytes": 3842,
+      "sha256": "a190e65d59297711962a4a01a35df92c86c813d47c97f4e6251d75cd212aff32",
+      "wh_src": [
+        930,
+        87
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 35,
+      "thumb": "THUMBS/035_BOARD_VERIFY_02340.jpg",
+      "src_name": "BOARD_VERIFY_02340.jpg",
+      "src_rel": "BOARD_VERIFY_02340.jpg",
+      "src_bytes": 76850,
+      "thumb_bytes": 3316,
+      "sha256": "422dffbde69e23d3a2d2bf9b9ea570825803832d56836a185823de6064a8abb4",
+      "wh_src": [
+        1280,
+        90
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 36,
+      "thumb": "THUMBS/036_BRIDGE_ONLY_F00_02356.jpg",
+      "src_name": "BRIDGE_ONLY_F00_02356.jpg",
+      "src_rel": "BRIDGE_ONLY_F00_02356.jpg",
+      "src_bytes": 435684,
+      "thumb_bytes": 6443,
+      "sha256": "ebdbd6726af472b346dd71e528c3f9d8d3839c5f588a306555f5f27b2717c644",
+      "wh_src": [
+        1956,
+        404
+      ],
+      "phase": "BRIDGE_CANVAS"
+    },
+    {
+      "i": 37,
+      "thumb": "THUMBS/037_BRIDGE_ONLY_ISO_DENS_02355.jpg",
+      "src_name": "BRIDGE_ONLY_ISO_DENS_02355.jpg",
+      "src_rel": "BRIDGE_ONLY_ISO_DENS_02355.jpg",
+      "src_bytes": 411993,
+      "thumb_bytes": 6394,
+      "sha256": "7aea48de86c7440bd8c24e4b9575ac8a1ec099d32ddff113674416959512a536",
+      "wh_src": [
+        1956,
+        404
+      ],
+      "phase": "BRIDGE_CANVAS"
+    },
+    {
+      "i": 38,
+      "thumb": "THUMBS/038_BRIDGE_ONLY_YUAN_ZHONG_JIN_02354.jpg",
+      "src_name": "BRIDGE_ONLY_YUAN_ZHONG_JIN_02354.jpg",
+      "src_rel": "BRIDGE_ONLY_YUAN_ZHONG_JIN_02354.jpg",
+      "src_bytes": 398452,
+      "thumb_bytes": 6513,
+      "sha256": "3c965ca5c8baa973c357016a7ca6ead1bce163312564ed63f50c962951fc851f",
+      "wh_src": [
+        1956,
+        404
+      ],
+      "phase": "BRIDGE_CANVAS"
+    },
+    {
+      "i": 39,
+      "thumb": "THUMBS/039_BRIDGE_中_FULL_02354.jpg",
+      "src_name": "BRIDGE_中_FULL_02354.jpg",
+      "src_rel": "BRIDGE_中_FULL_02354.jpg",
+      "src_bytes": 1104313,
+      "thumb_bytes": 10097,
+      "sha256": "3c45d379754626caf710fb6e48138c466b03082377237d65b643f7fffc44c36c",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "BRIDGE_CANVAS"
+    },
+    {
+      "i": 40,
+      "thumb": "THUMBS/040_BRIDGE_中_ISO_DENS_02355.jpg",
+      "src_name": "BRIDGE_中_ISO_DENS_02355.jpg",
+      "src_rel": "BRIDGE_中_ISO_DENS_02355.jpg",
+      "src_bytes": 1119987,
+      "thumb_bytes": 10482,
+      "sha256": "a1a94596414792311e8d8cd376cc8fc5915f8dc3eb379794e2146b1d9cb67393",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "BRIDGE_CANVAS"
+    },
+    {
+      "i": 41,
+      "thumb": "THUMBS/041_BRIDGE_近_FULL_02354.jpg",
+      "src_name": "BRIDGE_近_FULL_02354.jpg",
+      "src_rel": "BRIDGE_近_FULL_02354.jpg",
+      "src_bytes": 928273,
+      "thumb_bytes": 16012,
+      "sha256": "aaa3e7eb4dd022c669fa2d8b2142d575ef134696c25d52eaa153f75738be05ef",
+      "wh_src": [
+        1408,
+        1408
+      ],
+      "phase": "BRIDGE_CANVAS"
+    },
+    {
+      "i": 42,
+      "thumb": "THUMBS/042_BRIDGE_近_ISO_DENS_02355.jpg",
+      "src_name": "BRIDGE_近_ISO_DENS_02355.jpg",
+      "src_rel": "BRIDGE_近_ISO_DENS_02355.jpg",
+      "src_bytes": 997210,
+      "thumb_bytes": 17165,
+      "sha256": "0b3e23759a532c72979979e3e9a2d0ca6c8b02a13e00138af3fbb439a0af4e4c",
+      "wh_src": [
+        1408,
+        1408
+      ],
+      "phase": "BRIDGE_CANVAS"
+    },
+    {
+      "i": 43,
+      "thumb": "THUMBS/043_BRIDGE_远_ISO_DENS_02355.jpg",
+      "src_name": "BRIDGE_远_ISO_DENS_02355.jpg",
+      "src_rel": "BRIDGE_远_ISO_DENS_02355.jpg",
+      "src_bytes": 1289323,
+      "thumb_bytes": 9729,
+      "sha256": "7e157039409dffb536b6d5ba70b019712dc4c114acb3b99fcbae648e54766225",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "BRIDGE_CANVAS"
+    },
+    {
+      "i": 44,
+      "thumb": "THUMBS/044_B_DASH_FULL_02336.jpg",
+      "src_name": "B_DASH_FULL_02336.jpg",
+      "src_rel": "B_DASH_FULL_02336.jpg",
+      "src_bytes": 1200350,
+      "thumb_bytes": 9499,
+      "sha256": "731ae67ddbe5fa557705c39406f1e2357fbf4eb9b3d8cd5f269d7eaa216cd5f8",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 45,
+      "thumb": "THUMBS/045_B_DEL_SHADOW_PEEP_02333.jpg",
+      "src_name": "B_DEL_SHADOW_PEEP_02333.jpg",
+      "src_rel": "B_DEL_SHADOW_PEEP_02333.jpg",
+      "src_bytes": 1101792,
+      "thumb_bytes": 9663,
+      "sha256": "75365976ccc750c9ff5efd5902e62d91ae8d2fb57bd33f6f0669df2c0dca1fbb",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 46,
+      "thumb": "THUMBS/046_B_FULL_AFTER_02333.jpg",
+      "src_name": "B_FULL_AFTER_02333.jpg",
+      "src_rel": "B_FULL_AFTER_02333.jpg",
+      "src_bytes": 1150372,
+      "thumb_bytes": 9266,
+      "sha256": "9773c92f1570fba51bb81827d1cd5fc7c103727289a18eeb49011551bab444e8",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 47,
+      "thumb": "THUMBS/047_B_PUNCH_FULL_02336.jpg",
+      "src_name": "B_PUNCH_FULL_02336.jpg",
+      "src_rel": "B_PUNCH_FULL_02336.jpg",
+      "src_bytes": 1185091,
+      "thumb_bytes": 9531,
+      "sha256": "7f4b20734405a95bad9b0d36a60633b719b1771acfb45830b0aa25e16299244d",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 48,
+      "thumb": "THUMBS/048_B_SEAT_KEEP_SHADOW_02333.jpg",
+      "src_name": "B_SEAT_KEEP_SHADOW_02333.jpg",
+      "src_rel": "B_SEAT_KEEP_SHADOW_02333.jpg",
+      "src_bytes": 1007489,
+      "thumb_bytes": 9340,
+      "sha256": "dfeceabf8a9aa118b436eef1d64b1a3df1a59a9798d1ad92e690941889f257f5",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 49,
+      "thumb": "THUMBS/049_C656_BOARD_02346.jpg",
+      "src_name": "C656_BOARD_02346.jpg",
+      "src_rel": "C656_BOARD_02346.jpg",
+      "src_bytes": 349522,
+      "thumb_bytes": 10320,
+      "sha256": "52f198b698d62b809de3b90c29858056d06dfbf7bc37b4a652163eaf9d372198",
+      "wh_src": [
+        960,
+        540
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 50,
+      "thumb": "THUMBS/050_C656_BOARD_02348.jpg",
+      "src_name": "C656_BOARD_02348.jpg",
+      "src_rel": "C656_BOARD_02348.jpg",
+      "src_bytes": 347575,
+      "thumb_bytes": 9441,
+      "sha256": "d3955def1bd412f1dba4e862ac93ccd3e55fa51ab4050be0884074bd1a5be8c1",
+      "wh_src": [
+        960,
+        540
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 51,
+      "thumb": "THUMBS/051_CANVAS_AR_BRIDGE_THUMB_02354.jpg",
+      "src_name": "CANVAS_AR_BRIDGE_THUMB_02354.jpg",
+      "src_rel": "CANVAS_AR_BRIDGE_THUMB_02354.jpg",
+      "src_bytes": 947465,
+      "thumb_bytes": 15829,
+      "sha256": "6b2ca395a0963602a9fca5a8414e322ff0390a47fd1696f9d393432145078a36",
+      "wh_src": [
+        1956,
+        1502
+      ],
+      "phase": "BRIDGE_CANVAS"
+    },
+    {
+      "i": 52,
+      "thumb": "THUMBS/052_CANVAS_AR_ISO_DENS_02355.jpg",
+      "src_name": "CANVAS_AR_ISO_DENS_02355.jpg",
+      "src_rel": "CANVAS_AR_ISO_DENS_02355.jpg",
+      "src_bytes": 905780,
+      "thumb_bytes": 15663,
+      "sha256": "7cd726d927d59795a3a097b6f019a9b227cb9f45a60fded4da78e8d8a7f8189d",
+      "wh_src": [
+        1956,
+        1502
+      ],
+      "phase": "BRIDGE_CANVAS"
+    },
+    {
+      "i": 53,
+      "thumb": "THUMBS/053_CANVAS_AR_ISO_DENS_LITE_02355.jpg",
+      "src_name": "CANVAS_AR_ISO_DENS_LITE_02355.jpg",
+      "src_rel": "CANVAS_AR_ISO_DENS_LITE_02355.jpg",
+      "src_bytes": 408634,
+      "thumb_bytes": 6962,
+      "sha256": "6606627580a65ea0ad9e6bbad29f02d5e16c5a94e907e9395b385a15ae5dca2f",
+      "wh_src": [
+        2181,
+        830
+      ],
+      "phase": "BRIDGE_CANVAS"
+    },
+    {
+      "i": 54,
+      "thumb": "THUMBS/054_CANVAS_SRS_F00_02356.jpg",
+      "src_name": "CANVAS_SRS_F00_02356.jpg",
+      "src_rel": "CANVAS_SRS_F00_02356.jpg",
+      "src_bytes": 624722,
+      "thumb_bytes": 9534,
+      "sha256": "6d5cd5aef9c4e3d468d68e70772c85177fc082a6cb1750847f9a1ce8f7c856ab",
+      "wh_src": [
+        1956,
+        1044
+      ],
+      "phase": "BRIDGE_CANVAS"
+    },
+    {
+      "i": 55,
+      "thumb": "THUMBS/055_CLEARED_02344d.jpg",
+      "src_name": "CLEARED_02344d.jpg",
+      "src_rel": "CLEARED_02344d.jpg",
+      "src_bytes": 640606,
+      "thumb_bytes": 8596,
+      "sha256": "cdd536b2bb54e8f0dbc0efa01053f251f36d20f10b26ee21f1502f775aaef86f",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "DONG_EDGE"
+    },
+    {
+      "i": 56,
+      "thumb": "THUMBS/056_CONTACT_BG_DONG_F01_F40.jpg",
+      "src_name": "CONTACT_BG_DONG_F01_F40.jpg",
+      "src_rel": "HUB_PUSH_02288_AR_BGDONG_DIRBUS/BOARDS/CONTACT_BG_DONG_F01_F40.jpg",
+      "src_bytes": 2560165,
+      "thumb_bytes": 6984,
+      "sha256": "3d52390a7d68c03ca9add12ed2c96483deb3d2b193f4150d5a57a2668c485b05",
+      "wh_src": [
+        4800,
+        1080
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 57,
+      "thumb": "THUMBS/057_DONG_02341.jpg",
+      "src_name": "DONG_02341.jpg",
+      "src_rel": "DONG_02341.jpg",
+      "src_bytes": 931351,
+      "thumb_bytes": 8794,
+      "sha256": "4e8f5a6898a8a513b4decd10d4d65f4bced3bd5031dbdaf2fd0251c4cab38a5e",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "DONG_EDGE"
+    },
+    {
+      "i": 58,
+      "thumb": "THUMBS/058_DONG_02342.jpg",
+      "src_name": "DONG_02342.jpg",
+      "src_rel": "DONG_02342.jpg",
+      "src_bytes": 862700,
+      "thumb_bytes": 9009,
+      "sha256": "2810c1e529cd692d099f2c7bca3156c60913f5d4ea7b1ebce3bb24cc27529e55",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "DONG_EDGE"
+    },
+    {
+      "i": 59,
+      "thumb": "THUMBS/059_DONG_02343.jpg",
+      "src_name": "DONG_02343.jpg",
+      "src_rel": "DONG_02343.jpg",
+      "src_bytes": 858263,
+      "thumb_bytes": 8978,
+      "sha256": "52eab59bda2ff77837e3b23124475110c23df6d3d02dc6dbba9635b76ec39f82",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "DONG_EDGE"
+    },
+    {
+      "i": 60,
+      "thumb": "THUMBS/060_EDGE_02343.jpg",
+      "src_name": "EDGE_02343.jpg",
+      "src_rel": "EDGE_02343.jpg",
+      "src_bytes": 752838,
+      "thumb_bytes": 7450,
+      "sha256": "abb00c33ac5ecc2f74ff51405712c25dca4e8318021fb41666a30b11c767e204",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "DONG_EDGE"
+    },
+    {
+      "i": 61,
+      "thumb": "THUMBS/061_EDGE_02344.jpg",
+      "src_name": "EDGE_02344.jpg",
+      "src_rel": "EDGE_02344.jpg",
+      "src_bytes": 745949,
+      "thumb_bytes": 7781,
+      "sha256": "a067d83f41f6d32d7ad72da7f31d6cbc460cfbf5656c4d6efb4a6b4a37b0c5c2",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "DONG_EDGE"
+    },
+    {
+      "i": 62,
+      "thumb": "THUMBS/062_F00_dens_FACEHARD_02358c.jpg",
+      "src_name": "F00_dens_FACEHARD_02358c.jpg",
+      "src_rel": "F00_dens_FACEHARD_02358c.jpg",
+      "src_bytes": 1132778,
+      "thumb_bytes": 11901,
+      "sha256": "90bc54ca540fd76a7ac1778adeca0a9008daba7f0a4372bf294906f933adee71",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 63,
+      "thumb": "THUMBS/063_F00_dens_FACEHARD_02358d.jpg",
+      "src_name": "F00_dens_FACEHARD_02358d.jpg",
+      "src_rel": "F00_dens_FACEHARD_02358d.jpg",
+      "src_bytes": 1132296,
+      "thumb_bytes": 11933,
+      "sha256": "47004d31d2e6ea511af40274efe1954f240633a98cad1828f7f1339dd3c3762c",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 64,
+      "thumb": "THUMBS/064_F00_dens_FACEHARD_02358e.jpg",
+      "src_name": "F00_dens_FACEHARD_02358e.jpg",
+      "src_rel": "F00_dens_FACEHARD_02358e.jpg",
+      "src_bytes": 1131832,
+      "thumb_bytes": 11883,
+      "sha256": "7a0087aada698f463abd55db2793cf5f3c7b750cd8127dfa62b6c35ba8533bf2",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 65,
+      "thumb": "THUMBS/065_F01_GEGE3_02363.jpg",
+      "src_name": "F01_GEGE3_02363.jpg",
+      "src_rel": "F01_GEGE3_02363.jpg",
+      "src_bytes": 1143764,
+      "thumb_bytes": 9603,
+      "sha256": "73b3948b06c87b2579d34cf128a29f6025927600eec201dc3d5e03e0da616b69",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 66,
+      "thumb": "THUMBS/066_F01_GEGE_NO23_02363.jpg",
+      "src_name": "F01_GEGE_NO23_02363.jpg",
+      "src_rel": "F01_GEGE_NO23_02363.jpg",
+      "src_bytes": 1158800,
+      "thumb_bytes": 9891,
+      "sha256": "dc0051551dd0197062b56d305c9afac72f62cd4c7bb395b5ed2d00117b3372ba",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 67,
+      "thumb": "THUMBS/067_FLOW_A_PUNCH_02335.jpg",
+      "src_name": "FLOW_A_PUNCH_02335.jpg",
+      "src_rel": "FLOW_A_PUNCH_02335.jpg",
+      "src_bytes": 100212,
+      "thumb_bytes": 4296,
+      "sha256": "63316ba26f2f2b803ae8e68d3a79093a9fecc0ce44561bb3b7f4d9829ce64575",
+      "wh_src": [
+        1200,
+        280
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 68,
+      "thumb": "THUMBS/068_GOLD_75AE_FACE_LOCK_02351.jpg",
+      "src_name": "GOLD_75AE_FACE_LOCK_02351.jpg",
+      "src_rel": "GOLD_75AE_FACE_LOCK_02351.jpg",
+      "src_bytes": 721645,
+      "thumb_bytes": 16327,
+      "sha256": "3549bc1b0d4cee3e550b51d7a9101714f0f7ad38ee6293688dfbaea8b366a204",
+      "wh_src": [
+        1408,
+        1408
+      ],
+      "phase": "AR_GOLD"
+    },
+    {
+      "i": 69,
+      "thumb": "THUMBS/069_GOLD_75AE_FACE_SRC_02351.jpg",
+      "src_name": "GOLD_75AE_FACE_SRC_02351.jpg",
+      "src_rel": "GOLD_75AE_FACE_SRC_02351.jpg",
+      "src_bytes": 708805,
+      "thumb_bytes": 15874,
+      "sha256": "2f64db551694547426a0e772773a59e01ff4d6fb0f6537f8911a5de4110a8290",
+      "wh_src": [
+        1408,
+        1408
+      ],
+      "phase": "AR_GOLD"
+    },
+    {
+      "i": 70,
+      "thumb": "THUMBS/070_GOLD_R_FEI_KNEE.jpg",
+      "src_name": "GOLD_R_FEI_KNEE.jpg",
+      "src_rel": "HUB_PUSH_02349_SHUANG_REN_SHAN_SUO/BOARDS/GOLD_R_FEI_KNEE.jpg",
+      "src_bytes": 1114928,
+      "thumb_bytes": 9158,
+      "sha256": "cfa137d7c068ca2eb50ee0f414f5b89a8d55d8e1ca325fa5befdb8c28431f869",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 71,
+      "thumb": "THUMBS/071_GOLD_R_SPIN.jpg",
+      "src_name": "GOLD_R_SPIN.jpg",
+      "src_rel": "HUB_PUSH_02349_SHUANG_REN_SHAN_SUO/BOARDS/GOLD_R_SPIN.jpg",
+      "src_bytes": 1186357,
+      "thumb_bytes": 9244,
+      "sha256": "7779cb8b71fd73e85f98cdcf6284f6558c981b84a1c48edb33baca49179bd246",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 72,
+      "thumb": "THUMBS/072_GRAB_02343.jpg",
+      "src_name": "GRAB_02343.jpg",
+      "src_rel": "GRAB_02343.jpg",
+      "src_bytes": 376413,
+      "thumb_bytes": 11533,
+      "sha256": "4fc87ea06a747285d44f42b57745055effabf9ba48db1b8f5b1ceac921557013",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 73,
+      "thumb": "THUMBS/073_GRAB_02344.jpg",
+      "src_name": "GRAB_02344.jpg",
+      "src_rel": "GRAB_02344.jpg",
+      "src_bytes": 370606,
+      "thumb_bytes": 11539,
+      "sha256": "68c4b52f2c636b4554968950ccc7624827086cefe64a68a1337fd76ec61a9fe8",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 74,
+      "thumb": "THUMBS/074_GRAB_02344c.jpg",
+      "src_name": "GRAB_02344c.jpg",
+      "src_rel": "GRAB_02344c.jpg",
+      "src_bytes": 371241,
+      "thumb_bytes": 11590,
+      "sha256": "5be8f458b0999dc391477b099454853bff60909f5a005e7a7566b01c6ae8b4a2",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 75,
+      "thumb": "THUMBS/075_GRAB_02344d.jpg",
+      "src_name": "GRAB_02344d.jpg",
+      "src_rel": "GRAB_02344d.jpg",
+      "src_bytes": 388988,
+      "thumb_bytes": 11749,
+      "sha256": "83c2a4d6b040860ae17613d96042941e3a452629d600edd5c5f5503b3a529ad7",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 76,
+      "thumb": "THUMBS/076_GRAB_02345.jpg",
+      "src_name": "GRAB_02345.jpg",
+      "src_rel": "GRAB_02345.jpg",
+      "src_bytes": 505010,
+      "thumb_bytes": 12389,
+      "sha256": "ff3575b9c87adf6ea6253e4d5f96a1daa3dc9acfd4c2cc23e5dd118f481fa220",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 77,
+      "thumb": "THUMBS/077_GRAB_02348.jpg",
+      "src_name": "GRAB_02348.jpg",
+      "src_rel": "GRAB_02348.jpg",
+      "src_bytes": 536679,
+      "thumb_bytes": 12583,
+      "sha256": "2c39af66dd7a490adfcba040a0b2c444c24da0dc68d6e2a93176cdd0c4411690",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 78,
+      "thumb": "THUMBS/078_GRID_R_02350.jpg",
+      "src_name": "GRID_R_02350.jpg",
+      "src_rel": "GRID_R_02350.jpg",
+      "src_bytes": 500377,
+      "thumb_bytes": 9387,
+      "sha256": "915858442c34dcf91ed1ad82bce0df6aca675b715adc265b75b657de78013609",
+      "wh_src": [
+        1280,
+        720
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 79,
+      "thumb": "THUMBS/079_HAIR_LOCK_02362_COMPARE.jpg",
+      "src_name": "HAIR_LOCK_02362_COMPARE.jpg",
+      "src_rel": "HAIR_LOCK_02362_COMPARE.jpg",
+      "src_bytes": 132048,
+      "thumb_bytes": 6729,
+      "sha256": "ddc35e757aaaf227283963ffc8dff897ebb6293d8f853572c70366dec8205236",
+      "wh_src": [
+        1120,
+        324
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 80,
+      "thumb": "THUMBS/080_HUB_GOLD_75AE_face_75aee949.jpg",
+      "src_name": "HUB_GOLD_75AE_face_75aee949.jpg",
+      "src_rel": "HUB_GOLD_75AE_face_75aee949.jpg",
+      "src_bytes": 690590,
+      "thumb_bytes": 15976,
+      "sha256": "19b55857a67eaa8017fd080c5fea173afb8261e2115bbc77a50e6343ccdad93a",
+      "wh_src": [
+        1408,
+        1408
+      ],
+      "phase": "AR_GOLD"
+    },
+    {
+      "i": 81,
+      "thumb": "THUMBS/081_HUB_GOLD_R_or_board_877e20dd.jpg",
+      "src_name": "HUB_GOLD_R_or_board_877e20dd.jpg",
+      "src_rel": "HUB_GOLD_R_or_board_877e20dd.jpg",
+      "src_bytes": 503153,
+      "thumb_bytes": 13141,
+      "sha256": "d276a0335e37f5cc27c618beffe341bc58d927b05baf8d2a7229c3696ac1ad24",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 82,
+      "thumb": "THUMBS/082_HUB_GOLD_c656_4grid_c656f4ee.jpg",
+      "src_name": "HUB_GOLD_c656_4grid_c656f4ee.jpg",
+      "src_rel": "HUB_GOLD_c656_4grid_c656f4ee.jpg",
+      "src_bytes": 496227,
+      "thumb_bytes": 7756,
+      "sha256": "719b651803b8cf266c2d0c94ee15fbd3773cf79e5afd9517576670c004e47f6a",
+      "wh_src": [
+        1672,
+        1183
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 83,
+      "thumb": "THUMBS/083_HUB_GOLD_dens_teach_787246b2.jpg",
+      "src_name": "HUB_GOLD_dens_teach_787246b2.jpg",
+      "src_rel": "HUB_GOLD_dens_teach_787246b2.jpg",
+      "src_bytes": 867321,
+      "thumb_bytes": 9738,
+      "sha256": "433ca533307fa0c7710b23b9b072c60280e76708c28b84540d497f2ea71398d1",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 84,
+      "thumb": "THUMBS/084_HUB_GOLD_teach_b92_b92cca06.jpg",
+      "src_name": "HUB_GOLD_teach_b92_b92cca06.jpg",
+      "src_rel": "HUB_GOLD_teach_b92_b92cca06.jpg",
+      "src_bytes": 368581,
+      "thumb_bytes": 10738,
+      "sha256": "6da9a7ed27eb7ad35cc9ab19da2b303e31a5f22eb44a58ec13a6cc61df517659",
+      "wh_src": [
+        960,
+        540
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 85,
+      "thumb": "THUMBS/085_HUB_GOLD_teach_fail_grid_70eeb4c3.jpg",
+      "src_name": "HUB_GOLD_teach_fail_grid_70eeb4c3.jpg",
+      "src_rel": "HUB_GOLD_teach_fail_grid_70eeb4c3.jpg",
+      "src_bytes": 375512,
+      "thumb_bytes": 12179,
+      "sha256": "a8d97c56794844c7181417d6a482aa227a4266c2e2db252a429abd36f6c151b0",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 86,
+      "thumb": "THUMBS/086_HUB_GOLD_teach_mini_a3462917.jpg",
+      "src_name": "HUB_GOLD_teach_mini_a3462917.jpg",
+      "src_rel": "HUB_GOLD_teach_mini_a3462917.jpg",
+      "src_bytes": 110335,
+      "thumb_bytes": 6293,
+      "sha256": "4511c5bb27452952e1463bcfa56ad6a6f5ebd33bdc24f85f1520cc8b80242b2c",
+      "wh_src": [
+        1100,
+        620
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 87,
+      "thumb": "THUMBS/087_HUB_GOLD_teach_multi_9967310b.jpg",
+      "src_name": "HUB_GOLD_teach_multi_9967310b.jpg",
+      "src_rel": "HUB_GOLD_teach_multi_9967310b.jpg",
+      "src_bytes": 365826,
+      "thumb_bytes": 8523,
+      "sha256": "456a2274ed5691a82d4c49ba00f6d6db4d225e9f6935eb0aaee4cbc9e8aff7d8",
+      "wh_src": [
+        1680,
+        1200
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 88,
+      "thumb": "THUMBS/088_HUB_SRS_GOLD_SHEET_02359.jpg",
+      "src_name": "HUB_SRS_GOLD_SHEET_02359.jpg",
+      "src_rel": "HUB_SRS_GOLD_SHEET_02359.jpg",
+      "src_bytes": 282310,
+      "thumb_bytes": 13133,
+      "sha256": "7f71135f8c9ac87d4943b47296b75eba9394edf1d7b31587ea07d9d5da7a0725",
+      "wh_src": [
+        960,
+        672
+      ],
+      "phase": "AR_GOLD"
+    },
+    {
+      "i": 89,
+      "thumb": "THUMBS/089_LOGIC_CYCLE_V1.jpg",
+      "src_name": "LOGIC_CYCLE_V1.jpg",
+      "src_rel": "LOGIC_CYCLE_V1.jpg",
+      "src_bytes": 1130451,
+      "thumb_bytes": 9759,
+      "sha256": "cff9ae4a95c720958895f06a6b6427e7f17a155e337c3931d8034e0cff43b5a8",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 90,
+      "thumb": "THUMBS/090_LOGIC_CYCLE_V2.jpg",
+      "src_name": "LOGIC_CYCLE_V2.jpg",
+      "src_rel": "LOGIC_CYCLE_V2.jpg",
+      "src_bytes": 1131268,
+      "thumb_bytes": 9787,
+      "sha256": "7f087f46a697785c674a6abcd0f878bbc32d688400cc18c4fca4521cb5a202d1",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 91,
+      "thumb": "THUMBS/091_LOGIC_KICK_02332.jpg",
+      "src_name": "LOGIC_KICK_02332.jpg",
+      "src_rel": "LOGIC_KICK_02332.jpg",
+      "src_bytes": 1107362,
+      "thumb_bytes": 9398,
+      "sha256": "a4893f8c7f3e187cfd5d0802c2b2c384be934fe3096d51c755267b285df0c292",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 92,
+      "thumb": "THUMBS/092_LOGIC_KICK_V2_02332.jpg",
+      "src_name": "LOGIC_KICK_V2_02332.jpg",
+      "src_rel": "LOGIC_KICK_V2_02332.jpg",
+      "src_bytes": 1144802,
+      "thumb_bytes": 9394,
+      "sha256": "344e62891033ac258112579e8416480ea45f7f70e25356cc13fa76bef2dde9ab",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 93,
+      "thumb": "THUMBS/093_MARK_02341.jpg",
+      "src_name": "MARK_02341.jpg",
+      "src_rel": "MARK_02341.jpg",
+      "src_bytes": 914214,
+      "thumb_bytes": 8996,
+      "sha256": "0b1ed1c9a1f34da28ee5a8745568867b3e775f505797e6fabc2272c6695f7e03",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 94,
+      "thumb": "THUMBS/094_MARK_02342.jpg",
+      "src_name": "MARK_02342.jpg",
+      "src_rel": "MARK_02342.jpg",
+      "src_bytes": 864480,
+      "thumb_bytes": 9283,
+      "sha256": "9ceab6f683f1ebad413f7ce0713cab54948244ab9b012a9aeda87ccda65ec66f",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 95,
+      "thumb": "THUMBS/095_MARK_02343.jpg",
+      "src_name": "MARK_02343.jpg",
+      "src_rel": "MARK_02343.jpg",
+      "src_bytes": 862232,
+      "thumb_bytes": 9286,
+      "sha256": "fc29c0bf5a56a73bcf7d7ba01f8122b5cf274fb8bd4e9bf4377d1b263429d8c3",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 96,
+      "thumb": "THUMBS/096_MARK_02344.jpg",
+      "src_name": "MARK_02344.jpg",
+      "src_rel": "MARK_02344.jpg",
+      "src_bytes": 860482,
+      "thumb_bytes": 9269,
+      "sha256": "c34f73b669bcdb813362d43bee6156db3ad90d1b1dbf2365370d38e7fa80a47a",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 97,
+      "thumb": "THUMBS/097_MARK_02344c.jpg",
+      "src_name": "MARK_02344c.jpg",
+      "src_rel": "MARK_02344c.jpg",
+      "src_bytes": 861089,
+      "thumb_bytes": 9313,
+      "sha256": "57466293bb6a49ee60000ec573d702b5070adabdfb9642b8ac7e7e38b0fa064b",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 98,
+      "thumb": "THUMBS/098_PEEP_F01_GEGE_02363.jpg",
+      "src_name": "PEEP_F01_GEGE_02363.jpg",
+      "src_rel": "PEEP_F01_GEGE_02363.jpg",
+      "src_bytes": 93405,
+      "thumb_bytes": 6091,
+      "sha256": "4659ff45f602aa5c1a80762fff515c1a23f4c6c82904c21ba5db0914fcb7d197",
+      "wh_src": [
+        960,
+        280
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 99,
+      "thumb": "THUMBS/099_PEEP_S_02341.jpg",
+      "src_name": "PEEP_S_02341.jpg",
+      "src_rel": "PEEP_S_02341.jpg",
+      "src_bytes": 558268,
+      "thumb_bytes": 12388,
+      "sha256": "c3e170bea3630cf51db5263b6b159ca0f807c9a359b440386240ea7886d144cb",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 100,
+      "thumb": "THUMBS/100_PEEP_S_02342.jpg",
+      "src_name": "PEEP_S_02342.jpg",
+      "src_rel": "PEEP_S_02342.jpg",
+      "src_bytes": 570187,
+      "thumb_bytes": 12498,
+      "sha256": "b7d7c11c47b05f6fd180bdfccdf5973dba4ad605fd221686097e8b5080ee506f",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 101,
+      "thumb": "THUMBS/101_QA_PIPI_02357_BOARD.jpg",
+      "src_name": "QA_PIPI_02357_BOARD.jpg",
+      "src_rel": "QA_PIPI_02357_BOARD.jpg",
+      "src_bytes": 505846,
+      "thumb_bytes": 14668,
+      "sha256": "f67ec0a25913053b2e7597e73ac4e2528c6ccf1d9cda650c0737216f890706a6",
+      "wh_src": [
+        1296,
+        1060
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 102,
+      "thumb": "THUMBS/102_QA_PIPI_02357_dens_F00.jpg",
+      "src_name": "QA_PIPI_02357_dens_F00.jpg",
+      "src_rel": "QA_PIPI_02357_dens_F00.jpg",
+      "src_bytes": 704833,
+      "thumb_bytes": 11774,
+      "sha256": "524058c7b4cec39e3163af60b1dd5a1a4c89b46ea2d0649506af77e74546807d",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 103,
+      "thumb": "THUMBS/103_QA_PIPI_02357_dens_F00_faces.jpg",
+      "src_name": "QA_PIPI_02357_dens_F00_faces.jpg",
+      "src_rel": "QA_PIPI_02357_dens_F00_faces.jpg",
+      "src_bytes": 31167,
+      "thumb_bytes": 8983,
+      "sha256": "db89f53c4b4426462414aa99c5e77f04ae4b7adf40577aadf70fc9676db0b752",
+      "wh_src": [
+        400,
+        200
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 104,
+      "thumb": "THUMBS/104_QA_PIPI_02357_dens_iso_F00.jpg",
+      "src_name": "QA_PIPI_02357_dens_iso_F00.jpg",
+      "src_rel": "QA_PIPI_02357_dens_iso_F00.jpg",
+      "src_bytes": 707574,
+      "thumb_bytes": 12138,
+      "sha256": "d25c9b3211d418201f1d7129dc660fa2a0c151d6771038c9ef04d5d80a453a7c",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 105,
+      "thumb": "THUMBS/105_QA_PIPI_02357_dens_iso_F00_faces.jpg",
+      "src_name": "QA_PIPI_02357_dens_iso_F00_faces.jpg",
+      "src_rel": "QA_PIPI_02357_dens_iso_F00_faces.jpg",
+      "src_bytes": 31307,
+      "thumb_bytes": 9029,
+      "sha256": "b091996e6c55628a2bf206f3f36d65528f0ff682c3cd627294a97d0ae03fdc95",
+      "wh_src": [
+        400,
+        200
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 106,
+      "thumb": "THUMBS/106_QA_PIPI_02357b_BOARD.jpg",
+      "src_name": "QA_PIPI_02357b_BOARD.jpg",
+      "src_rel": "QA_PIPI_02357b_BOARD.jpg",
+      "src_bytes": 984179,
+      "thumb_bytes": 25902,
+      "sha256": "09c4e9129067460b1382c8a194096081ab7f84f2cfcc45a04ef00986896c5567",
+      "wh_src": [
+        1320,
+        2080
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 107,
+      "thumb": "THUMBS/107_QA_PIPI_02357b_SRC_ALIGN.jpg",
+      "src_name": "QA_PIPI_02357b_SRC_ALIGN.jpg",
+      "src_rel": "QA_PIPI_02357b_SRC_ALIGN.jpg",
+      "src_bytes": 15385,
+      "thumb_bytes": 12653,
+      "sha256": "de71ffe4be0c5b294e098c8665b2e42fbfddbf4528f3c5bffbbca9cd39c0addc",
+      "wh_src": [
+        160,
+        160
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 108,
+      "thumb": "THUMBS/108_QA_PIPI_02357c_OVERLAY.jpg",
+      "src_name": "QA_PIPI_02357c_OVERLAY.jpg",
+      "src_rel": "QA_PIPI_02357c_OVERLAY.jpg",
+      "src_bytes": 863284,
+      "thumb_bytes": 11774,
+      "sha256": "7310551b7215228faec0307b680e8e6f3261963139002b21b7f247b4b79674a9",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 109,
+      "thumb": "THUMBS/109_QA_PIPI_02358b_BOARD.jpg",
+      "src_name": "QA_PIPI_02358b_BOARD.jpg",
+      "src_rel": "QA_PIPI_02358b_BOARD.jpg",
+      "src_bytes": 295406,
+      "thumb_bytes": 7979,
+      "sha256": "0837c70b08aa92c320e97af9da680aa2bf1ccf80e80e99e6e9f22531f864a2c1",
+      "wh_src": [
+        1480,
+        588
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 110,
+      "thumb": "THUMBS/110_QA_PIPI_02358b_FACES.jpg",
+      "src_name": "QA_PIPI_02358b_FACES.jpg",
+      "src_rel": "QA_PIPI_02358b_FACES.jpg",
+      "src_bytes": 91958,
+      "thumb_bytes": 6978,
+      "sha256": "c8eaab1d21a77fdf61670eaf7c9e717c9694d70d6c0afb4b17b9407b29bceaee",
+      "wh_src": [
+        1024,
+        300
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 111,
+      "thumb": "THUMBS/111_QA_PIPI_02358b_OVERLAY.jpg",
+      "src_name": "QA_PIPI_02358b_OVERLAY.jpg",
+      "src_rel": "QA_PIPI_02358b_OVERLAY.jpg",
+      "src_bytes": 718825,
+      "thumb_bytes": 11804,
+      "sha256": "2bbc717290b4a65600f3038f8c5da5efe5ecbd7aea856c835f7d3632be1390de",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 112,
+      "thumb": "THUMBS/112_QA_PIPI_02358d_BOARD.jpg",
+      "src_name": "QA_PIPI_02358d_BOARD.jpg",
+      "src_rel": "QA_PIPI_02358d_BOARD.jpg",
+      "src_bytes": 314741,
+      "thumb_bytes": 8233,
+      "sha256": "f53ad4da907e8c67970e132141715c4fd9fed8ff45dc9c87edc83eaa409774c7",
+      "wh_src": [
+        1520,
+        610
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 113,
+      "thumb": "THUMBS/113_QA_PIPI_02358d_FACES.jpg",
+      "src_name": "QA_PIPI_02358d_FACES.jpg",
+      "src_rel": "QA_PIPI_02358d_FACES.jpg",
+      "src_bytes": 64913,
+      "thumb_bytes": 7827,
+      "sha256": "1d6fb2e1edf3ecc238e871a6df5d154c49582fc7fe646081c5912759f357c820",
+      "wh_src": [
+        720,
+        280
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 114,
+      "thumb": "THUMBS/114_QA_PIPI_02358e_BOARD.jpg",
+      "src_name": "QA_PIPI_02358e_BOARD.jpg",
+      "src_rel": "QA_PIPI_02358e_BOARD.jpg",
+      "src_bytes": 310589,
+      "thumb_bytes": 8162,
+      "sha256": "2f12300b2cde74c2e43160dde12bf9af77f2c10e3ec2a21e132abf2cd1a9e148",
+      "wh_src": [
+        1520,
+        610
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 115,
+      "thumb": "THUMBS/115_QA_PIPI_02358e_FACES.jpg",
+      "src_name": "QA_PIPI_02358e_FACES.jpg",
+      "src_rel": "QA_PIPI_02358e_FACES.jpg",
+      "src_bytes": 68869,
+      "thumb_bytes": 6496,
+      "sha256": "4592c62941f29321b3c94ac9f2c7121617236a162496b28fc4eb0a8db4bbdbe8",
+      "wh_src": [
+        880,
+        260
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 116,
+      "thumb": "THUMBS/116_QA_PIPI_02361_FACES.jpg",
+      "src_name": "QA_PIPI_02361_FACES.jpg",
+      "src_rel": "QA_PIPI_02361_FACES.jpg",
+      "src_bytes": 49450,
+      "thumb_bytes": 7510,
+      "sha256": "3b932da77bbbcd6dd73adbb7a60c572a7631046ec3f590a3e82710f6cd7da3c7",
+      "wh_src": [
+        600,
+        236
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 117,
+      "thumb": "THUMBS/117_QA_PIPI_DEN_facebox.jpg",
+      "src_name": "QA_PIPI_DEN_facebox.jpg",
+      "src_rel": "QA_PIPI_DEN_facebox.jpg",
+      "src_bytes": 145786,
+      "thumb_bytes": 15725,
+      "sha256": "0e6fcc0739131e0a817c1a9388d1d140bcf88fa194ac54b7b1fa61fa58613c05",
+      "wh_src": [
+        530,
+        475
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 118,
+      "thumb": "THUMBS/118_QA_PIPI_FACE_COMPARE_BOX.jpg",
+      "src_name": "QA_PIPI_FACE_COMPARE_BOX.jpg",
+      "src_rel": "QA_PIPI_FACE_COMPARE_BOX.jpg",
+      "src_bytes": 73491,
+      "thumb_bytes": 8954,
+      "sha256": "060b829a52a8042405ce93ec93859077a2a2c938e359af3746f0f6498fa1aae4",
+      "wh_src": [
+        512,
+        256
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 119,
+      "thumb": "THUMBS/119_QA_PIPI_FACE_TRUE_COMPARE.jpg",
+      "src_name": "QA_PIPI_FACE_TRUE_COMPARE.jpg",
+      "src_rel": "QA_PIPI_FACE_TRUE_COMPARE.jpg",
+      "src_bytes": 84765,
+      "thumb_bytes": 7667,
+      "sha256": "0387f1d5e1823e10eb5cdd0fd6c9027b77977735fbc646f9a5a02c4f77a5ddbd",
+      "wh_src": [
+        768,
+        296
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 120,
+      "thumb": "THUMBS/120_QA_PIPI_SRC_facebox.jpg",
+      "src_name": "QA_PIPI_SRC_facebox.jpg",
+      "src_rel": "QA_PIPI_SRC_facebox.jpg",
+      "src_bytes": 98191,
+      "thumb_bytes": 11449,
+      "sha256": "7c59ed96832fa11ef15bb9fc0827f9af4b6c901354276ac734277530190b8f38",
+      "wh_src": [
+        473,
+        516
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 121,
+      "thumb": "THUMBS/121_R_02341.jpg",
+      "src_name": "R_02341.jpg",
+      "src_rel": "R_02341.jpg",
+      "src_bytes": 1237766,
+      "thumb_bytes": 8676,
+      "sha256": "00f35b75064630133e500d2b6aec704a5afc19e786179a43323f1226fb656673",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 122,
+      "thumb": "THUMBS/122_R_02342.jpg",
+      "src_name": "R_02342.jpg",
+      "src_rel": "R_02342.jpg",
+      "src_bytes": 1163457,
+      "thumb_bytes": 8959,
+      "sha256": "4e6a456cb7697bd41bb439ce9fddb0b762fb9d1bf389e793bc7370d994fafc20",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 123,
+      "thumb": "THUMBS/123_R_02343.jpg",
+      "src_name": "R_02343.jpg",
+      "src_rel": "R_02343.jpg",
+      "src_bytes": 1161189,
+      "thumb_bytes": 9010,
+      "sha256": "64661d1c43381faeaffc72e27bf0d3ab330313bb8a4e336974c7ccdfbc338efe",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 124,
+      "thumb": "THUMBS/124_R_02344.jpg",
+      "src_name": "R_02344.jpg",
+      "src_rel": "R_02344.jpg",
+      "src_bytes": 1003388,
+      "thumb_bytes": 8669,
+      "sha256": "cbf32e7fb667395b4230e254db9dedcb9e8d13717dfd6b853fa8e5a09d665147",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 125,
+      "thumb": "THUMBS/125_R_02344c.jpg",
+      "src_name": "R_02344c.jpg",
+      "src_rel": "R_02344c.jpg",
+      "src_bytes": 1126862,
+      "thumb_bytes": 9170,
+      "sha256": "d8f2221e15ea559c961b6efe3af4a18d66186d826e2d8dd631f60c53394133c2",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 126,
+      "thumb": "THUMBS/126_R_02344d.jpg",
+      "src_name": "R_02344d.jpg",
+      "src_rel": "R_02344d.jpg",
+      "src_bytes": 967593,
+      "thumb_bytes": 8994,
+      "sha256": "bf1746ec30d55e15a798218638ea741af6da8e107c866ffdbdf11dd1041614cf",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 127,
+      "thumb": "THUMBS/127_R_02345.jpg",
+      "src_name": "R_02345.jpg",
+      "src_rel": "R_02345.jpg",
+      "src_bytes": 1166323,
+      "thumb_bytes": 9260,
+      "sha256": "50aeda4c829b4b276732159854e8aa5644d258038f1dba6d5e791b1a17873624",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 128,
+      "thumb": "THUMBS/128_R_BANNER_02341.jpg",
+      "src_name": "R_BANNER_02341.jpg",
+      "src_rel": "R_BANNER_02341.jpg",
+      "src_bytes": 1323844,
+      "thumb_bytes": 9264,
+      "sha256": "c45d49c61cc2146d2b9681fbeb895b7d264c53d6ee841d414226943fb83a1a3d",
+      "wh_src": [
+        1792,
+        1062
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 129,
+      "thumb": "THUMBS/129_R_BANNER_02342.jpg",
+      "src_name": "R_BANNER_02342.jpg",
+      "src_rel": "R_BANNER_02342.jpg",
+      "src_bytes": 1248592,
+      "thumb_bytes": 9540,
+      "sha256": "f47941e319e3629e7726e021ff29ec349c9b8eef8090b6a32d55d5e10d24cd89",
+      "wh_src": [
+        1792,
+        1062
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 130,
+      "thumb": "THUMBS/130_R_BANNER_02343.jpg",
+      "src_name": "R_BANNER_02343.jpg",
+      "src_rel": "R_BANNER_02343.jpg",
+      "src_bytes": 1197900,
+      "thumb_bytes": 9594,
+      "sha256": "d3f31bd8b5a25b56cef7f750893a83492d171f41578136f00b52e2da7d219012",
+      "wh_src": [
+        1792,
+        1064
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 131,
+      "thumb": "THUMBS/131_R_BANNER_02344.jpg",
+      "src_name": "R_BANNER_02344.jpg",
+      "src_rel": "R_BANNER_02344.jpg",
+      "src_bytes": 1038893,
+      "thumb_bytes": 9246,
+      "sha256": "7a4255b93aa668b453ff1ac5f7e4dbb6c120774cdac5d6f8778e26c7075cddac",
+      "wh_src": [
+        1792,
+        1064
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 132,
+      "thumb": "THUMBS/132_R_BANNER_02344c.jpg",
+      "src_name": "R_BANNER_02344c.jpg",
+      "src_rel": "R_BANNER_02344c.jpg",
+      "src_bytes": 1162541,
+      "thumb_bytes": 9598,
+      "sha256": "ad4ffd795114d5f91903fbae5a38f4f488590763295cafff9e4dc0e919de0739",
+      "wh_src": [
+        1792,
+        1064
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 133,
+      "thumb": "THUMBS/133_R_BANNER_02344d.jpg",
+      "src_name": "R_BANNER_02344d.jpg",
+      "src_rel": "R_BANNER_02344d.jpg",
+      "src_bytes": 1041489,
+      "thumb_bytes": 9594,
+      "sha256": "c574ca0b48af8682a16c3a57d2c05561d7648c285f77bf71fb7607894b304f9c",
+      "wh_src": [
+        1792,
+        1062
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 134,
+      "thumb": "THUMBS/134_R_BANNER_02345.jpg",
+      "src_name": "R_BANNER_02345.jpg",
+      "src_rel": "R_BANNER_02345.jpg",
+      "src_bytes": 1253439,
+      "thumb_bytes": 9871,
+      "sha256": "e878a1f5d022bce6901a8577606471a25466863f15ba2b8fde466f1182c74fdb",
+      "wh_src": [
+        1792,
+        1062
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 135,
+      "thumb": "THUMBS/135_R_BANNER_02346.jpg",
+      "src_name": "R_BANNER_02346.jpg",
+      "src_rel": "R_BANNER_02346.jpg",
+      "src_bytes": 1283742,
+      "thumb_bytes": 9703,
+      "sha256": "d2d5dab4e9098e46b2cc5ccf841211fc57c2d46b9bffb033a412114eff605124",
+      "wh_src": [
+        1792,
+        1060
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 136,
+      "thumb": "THUMBS/136_R_BANNER_02348.jpg",
+      "src_name": "R_BANNER_02348.jpg",
+      "src_rel": "R_BANNER_02348.jpg",
+      "src_bytes": 1209305,
+      "thumb_bytes": 9530,
+      "sha256": "1fe8ee00c2973cb54608c81f9541aea37ee38702cdb28818d7de139ec95e0a43",
+      "wh_src": [
+        1792,
+        1062
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 137,
+      "thumb": "THUMBS/137_R_L1_02350.jpg",
+      "src_name": "R_L1_02350.jpg",
+      "src_rel": "R_L1_02350.jpg",
+      "src_bytes": 1118848,
+      "thumb_bytes": 8533,
+      "sha256": "fbf5fdfe6cfc9be20967cc4a249654de913538013f22bf5e0ca2524cc6c98bf9",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 138,
+      "thumb": "THUMBS/138_R_L2_02350.jpg",
+      "src_name": "R_L2_02350.jpg",
+      "src_rel": "R_L2_02350.jpg",
+      "src_bytes": 1160904,
+      "thumb_bytes": 9343,
+      "sha256": "5caa01bab562e27681f5a13b8f71e6a91129e48eb010aaa6843fe3e69ee8aa9d",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 139,
+      "thumb": "THUMBS/139_R_L3_02350.jpg",
+      "src_name": "R_L3_02350.jpg",
+      "src_rel": "R_L3_02350.jpg",
+      "src_bytes": 1070333,
+      "thumb_bytes": 8833,
+      "sha256": "3e331bb72a69d102efd14e036fd89113c8d33bb568ee8463644da1061663441a",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 140,
+      "thumb": "THUMBS/140_R_L4_02350.jpg",
+      "src_name": "R_L4_02350.jpg",
+      "src_rel": "R_L4_02350.jpg",
+      "src_bytes": 1159917,
+      "thumb_bytes": 8769,
+      "sha256": "3e969783fe16d57519b2a79df4b48d074e0a8a15149ccd85e45879863853d744",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 141,
+      "thumb": "THUMBS/141_SEAT_02341.jpg",
+      "src_name": "SEAT_02341.jpg",
+      "src_rel": "SEAT_02341.jpg",
+      "src_bytes": 1013772,
+      "thumb_bytes": 8509,
+      "sha256": "e7ff29271dd074c9577d7fdac508d9ea7e857a644950dd75307c87132f9e934f",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 142,
+      "thumb": "THUMBS/142_SEAT_02342.jpg",
+      "src_name": "SEAT_02342.jpg",
+      "src_rel": "SEAT_02342.jpg",
+      "src_bytes": 944489,
+      "thumb_bytes": 8677,
+      "sha256": "2221c948d867233f2a2178253c1a02fd81dfbb18472e18a8a9f8d81c06d684ed",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 143,
+      "thumb": "THUMBS/143_SHADOW_CMP_02344.jpg",
+      "src_name": "SHADOW_CMP_02344.jpg",
+      "src_rel": "SHADOW_CMP_02344.jpg",
+      "src_bytes": 57036,
+      "thumb_bytes": 4240,
+      "sha256": "b2b0663fcf44f1c72680713bacb4f3802e845c541aa782809a54435461bfad59",
+      "wh_src": [
+        840,
+        100
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 144,
+      "thumb": "THUMBS/144_SHADOW_CMP_02344c.jpg",
+      "src_name": "SHADOW_CMP_02344c.jpg",
+      "src_rel": "SHADOW_CMP_02344c.jpg",
+      "src_bytes": 47486,
+      "thumb_bytes": 4042,
+      "sha256": "97fbeb9d3a26cc01b3c9c37b28763d84d8b122a054726226c7ec64e2239f766f",
+      "wh_src": [
+        780,
+        90
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 145,
+      "thumb": "THUMBS/145_SHADOW_CMP_02344d.jpg",
+      "src_name": "SHADOW_CMP_02344d.jpg",
+      "src_rel": "SHADOW_CMP_02344d.jpg",
+      "src_bytes": 36628,
+      "thumb_bytes": 3991,
+      "sha256": "aa22e3bd5cc7164128b65613c9406eb6b8f1725361353f10f3e5763df4c12568",
+      "wh_src": [
+        720,
+        80
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 146,
+      "thumb": "THUMBS/146_STACK_EXTEND_RATIO_YOUYING.jpg",
+      "src_name": "STACK_EXTEND_RATIO_YOUYING.jpg",
+      "src_rel": "STACK_EXTEND_RATIO_YOUYING.jpg",
+      "src_bytes": 1158002,
+      "thumb_bytes": 10240,
+      "sha256": "0ca259b6afa4d4a11e685e0674e69cdf3c8a125b2a92fb8f7c724a783f150f3a",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 147,
+      "thumb": "THUMBS/147_STRIP_AR_F01_F04_DENS_02352.jpg",
+      "src_name": "STRIP_AR_F01_F04_DENS_02352.jpg",
+      "src_rel": "STRIP_AR_F01_F04_DENS_02352.jpg",
+      "src_bytes": 252563,
+      "thumb_bytes": 5128,
+      "sha256": "972201afa3f8d0d33426a30f116a18088e1d15e87d709e9436d0c2bf3779a173",
+      "wh_src": [
+        1792,
+        252
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 148,
+      "thumb": "THUMBS/148_STRIP_AR_F01_F04_R_02352.jpg",
+      "src_name": "STRIP_AR_F01_F04_R_02352.jpg",
+      "src_rel": "STRIP_AR_F01_F04_R_02352.jpg",
+      "src_bytes": 269942,
+      "thumb_bytes": 4638,
+      "sha256": "6f876504c61e695da3d17f62e33bb3be83c32889ed6c8f678c9826064ed56611",
+      "wh_src": [
+        1792,
+        296
+      ],
+      "phase": "F00_F01_SPIKY_GEGE"
+    },
+    {
+      "i": 149,
+      "thumb": "THUMBS/149_STRIP_DENS_02350.jpg",
+      "src_name": "STRIP_DENS_02350.jpg",
+      "src_rel": "STRIP_DENS_02350.jpg",
+      "src_bytes": 239807,
+      "thumb_bytes": 4725,
+      "sha256": "36abfbe3a17e8d66ade83d8f1dd6c7b47e8e470ee99686174a9cc38f503e2f65",
+      "wh_src": [
+        1792,
+        252
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 150,
+      "thumb": "THUMBS/150_STRIP_R_02350.jpg",
+      "src_name": "STRIP_R_02350.jpg",
+      "src_rel": "STRIP_R_02350.jpg",
+      "src_bytes": 274999,
+      "thumb_bytes": 4324,
+      "sha256": "3a3bb581b0800d1ced6d961ce2d836eb446874ffbd81984440efbe092c7c50d7",
+      "wh_src": [
+        1792,
+        300
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 151,
+      "thumb": "THUMBS/151_TEACH_2D_MINI_02347.jpg",
+      "src_name": "TEACH_2D_MINI_02347.jpg",
+      "src_rel": "TEACH_2D_MINI_02347.jpg",
+      "src_bytes": 113613,
+      "thumb_bytes": 5941,
+      "sha256": "2a98703e271678ade694742930977ae96a431891eda21dec2cbcc7e0a2691ab3",
+      "wh_src": [
+        1100,
+        620
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 152,
+      "thumb": "THUMBS/152_TEACH_2D_MULTI_02347.jpg",
+      "src_name": "TEACH_2D_MULTI_02347.jpg",
+      "src_rel": "TEACH_2D_MULTI_02347.jpg",
+      "src_bytes": 375381,
+      "thumb_bytes": 8245,
+      "sha256": "ee4efd113b7935aead41f1928726eb394b564edd73f94fa242d847c54ab6b1f5",
+      "wh_src": [
+        1680,
+        1200
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 153,
+      "thumb": "THUMBS/153_TEACH_FULL_GRID_02331.jpg",
+      "src_name": "TEACH_FULL_GRID_02331.jpg",
+      "src_rel": "TEACH_FULL_GRID_02331.jpg",
+      "src_bytes": 594072,
+      "thumb_bytes": 13935,
+      "sha256": "13e0769961f7d1a712cc6907355eeb82e86a8155fcf49c68c1f11c8e77e7a71c",
+      "wh_src": [
+        1600,
+        2100
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 154,
+      "thumb": "THUMBS/154_TEACH_FULL_RANK_02339.jpg",
+      "src_name": "TEACH_FULL_RANK_02339.jpg",
+      "src_rel": "TEACH_FULL_RANK_02339.jpg",
+      "src_bytes": 756113,
+      "thumb_bytes": 16200,
+      "sha256": "eb6d14103fbb2acf4b1d525cdd6b8332263e228238f7c7072748a059aeb72e25",
+      "wh_src": [
+        1800,
+        2800
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 155,
+      "thumb": "THUMBS/155_TEACH_FULL_v2_02334.jpg",
+      "src_name": "TEACH_FULL_v2_02334.jpg",
+      "src_rel": "TEACH_FULL_v2_02334.jpg",
+      "src_bytes": 648678,
+      "thumb_bytes": 15245,
+      "sha256": "d6df7e16a27fe5600fb2777695a0a6c8826b864d03a730cda644589cde5cddad",
+      "wh_src": [
+        1680,
+        2200
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 156,
+      "thumb": "THUMBS/156_TEACH_FULL_v3_02337.jpg",
+      "src_name": "TEACH_FULL_v3_02337.jpg",
+      "src_rel": "TEACH_FULL_v3_02337.jpg",
+      "src_bytes": 651838,
+      "thumb_bytes": 14969,
+      "sha256": "d6914778ce417a988e7c939479d4b97d9d02a78fe35971eea983655a18c8361b",
+      "wh_src": [
+        1700,
+        2400
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 157,
+      "thumb": "THUMBS/157_TEACH_MAP_02325.jpg",
+      "src_name": "TEACH_MAP_02325.jpg",
+      "src_rel": "TEACH_MAP_02325.jpg",
+      "src_bytes": 300752,
+      "thumb_bytes": 9683,
+      "sha256": "d532d557c478312566be71558f5abf5493a7436376d09cfabca0935b2cd7868f",
+      "wh_src": [
+        1200,
+        754
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 158,
+      "thumb": "THUMBS/158_TEACH_MINIMAL_2D_02331.jpg",
+      "src_name": "TEACH_MINIMAL_2D_02331.jpg",
+      "src_rel": "TEACH_MINIMAL_2D_02331.jpg",
+      "src_bytes": 106365,
+      "thumb_bytes": 5384,
+      "sha256": "e5cb751c3278cc0b8668dd8c87c3a46962317f1934bbad98f9941362ce80b15b",
+      "wh_src": [
+        1400,
+        900
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 159,
+      "thumb": "THUMBS/159_TEACH_MINIMAL_RANK_02339.jpg",
+      "src_name": "TEACH_MINIMAL_RANK_02339.jpg",
+      "src_rel": "TEACH_MINIMAL_RANK_02339.jpg",
+      "src_bytes": 217517,
+      "thumb_bytes": 8671,
+      "sha256": "9929df42c70c993c188f0de79da0f272cebcd6fb0edc91433b3574d5bdd4a154",
+      "wh_src": [
+        1400,
+        900
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 160,
+      "thumb": "THUMBS/160_TEACH_MINIMAL_v2_02334.jpg",
+      "src_name": "TEACH_MINIMAL_v2_02334.jpg",
+      "src_rel": "TEACH_MINIMAL_v2_02334.jpg",
+      "src_bytes": 210880,
+      "thumb_bytes": 7461,
+      "sha256": "d54cfca242d5f8531725e19319303a88801702cbaf0a6eab4c1323c2c0d39791",
+      "wh_src": [
+        1500,
+        900
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 161,
+      "thumb": "THUMBS/161_TEACH_MINIMAL_v3_02337.jpg",
+      "src_name": "TEACH_MINIMAL_v3_02337.jpg",
+      "src_rel": "TEACH_MINIMAL_v3_02337.jpg",
+      "src_bytes": 232850,
+      "thumb_bytes": 8088,
+      "sha256": "10b3285dba1af418991e411fff48e78da81cdda14954f69a543cac80b2fcd4a0",
+      "wh_src": [
+        1500,
+        980
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 162,
+      "thumb": "THUMBS/162_TEACH_RATIO_LOOP_02326.jpg",
+      "src_name": "TEACH_RATIO_LOOP_02326.jpg",
+      "src_rel": "TEACH_RATIO_LOOP_02326.jpg",
+      "src_bytes": 205674,
+      "thumb_bytes": 7679,
+      "sha256": "e67517555aec5a59c092515f1c6ecef74c4a1d43a17662e06e4af24d50c13f9c",
+      "wh_src": [
+        1400,
+        900
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 163,
+      "thumb": "THUMBS/163_THUMB_SHEET_A.jpg",
+      "src_name": "THUMB_SHEET_A.jpg",
+      "src_rel": "HUB_PUSH_02365_PROJECT_ALL/BOARDS/THUMB_SHEET_A.jpg",
+      "src_bytes": 165681,
+      "thumb_bytes": 15392,
+      "sha256": "bc9bf5b40a224b9c464645c0171a58632c9530774d459c9a3cff94497f7b2261",
+      "wh_src": [
+        840,
+        1680
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 164,
+      "thumb": "THUMBS/164_THUMB_SHEET_B.jpg",
+      "src_name": "THUMB_SHEET_B.jpg",
+      "src_rel": "HUB_PUSH_02365_PROJECT_ALL/BOARDS/THUMB_SHEET_B.jpg",
+      "src_bytes": 123670,
+      "thumb_bytes": 12404,
+      "sha256": "d4dbadb418d02fda2dab6492e4e361a7ac05a6b81bf13c196c979ac31cad8787",
+      "wh_src": [
+        840,
+        942
+      ],
+      "phase": "BOARD"
+    },
+    {
+      "i": 165,
+      "thumb": "THUMBS/165_TRUE_DASH_CLEAN_02338.jpg",
+      "src_name": "TRUE_DASH_CLEAN_02338.jpg",
+      "src_rel": "TRUE_DASH_CLEAN_02338.jpg",
+      "src_bytes": 1179450,
+      "thumb_bytes": 9263,
+      "sha256": "b2d92c6cc7e8ad89716862e19fcb5fc6ec471024d584d1850458b7c7d135c793",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 166,
+      "thumb": "THUMBS/166_TRUE_DASH_FINAL_02338.jpg",
+      "src_name": "TRUE_DASH_FINAL_02338.jpg",
+      "src_rel": "TRUE_DASH_FINAL_02338.jpg",
+      "src_bytes": 1186310,
+      "thumb_bytes": 9264,
+      "sha256": "4bc9a6d6e8c69f33680148f53904ea22ab5d3339c51b73121c5c04db45742574",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 167,
+      "thumb": "THUMBS/167_TRUE_DASH_MARK_02338.jpg",
+      "src_name": "TRUE_DASH_MARK_02338.jpg",
+      "src_rel": "TRUE_DASH_MARK_02338.jpg",
+      "src_bytes": 918073,
+      "thumb_bytes": 9385,
+      "sha256": "af36ec2eaff45372f34c5f41314e55f9629c9168d4a38c782737e3905a7b3fd9",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 168,
+      "thumb": "THUMBS/168_TRUE_DASH_PEEP_02338.jpg",
+      "src_name": "TRUE_DASH_PEEP_02338.jpg",
+      "src_rel": "TRUE_DASH_PEEP_02338.jpg",
+      "src_bytes": 1188111,
+      "thumb_bytes": 9349,
+      "sha256": "376a06f4d46bd09098d40743def0da3c937c342a8397fd58f65b84d023efe81a",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 169,
+      "thumb": "THUMBS/169_TRUE_DASH_PEEP_V2_02338.jpg",
+      "src_name": "TRUE_DASH_PEEP_V2_02338.jpg",
+      "src_rel": "TRUE_DASH_PEEP_V2_02338.jpg",
+      "src_bytes": 1188041,
+      "thumb_bytes": 9430,
+      "sha256": "95ff1bef01decaf6debe79b6bc89aefc4f085703ebb128e4dd1287bff4502243",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "PEEP_QA"
+    },
+    {
+      "i": 170,
+      "thumb": "THUMBS/170_TRUE_SEAT_KEEP_02338.jpg",
+      "src_name": "TRUE_SEAT_KEEP_02338.jpg",
+      "src_rel": "TRUE_SEAT_KEEP_02338.jpg",
+      "src_bytes": 964448,
+      "thumb_bytes": 8887,
+      "sha256": "84e284d9f2eb045005f0a4ea2da39d572ca6a8956d845ce76e65000d1098325f",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 171,
+      "thumb": "THUMBS/171_UNDERSTAND_02341.jpg",
+      "src_name": "UNDERSTAND_02341.jpg",
+      "src_rel": "UNDERSTAND_02341.jpg",
+      "src_bytes": 100399,
+      "thumb_bytes": 4543,
+      "sha256": "204c5c0ea58b3e2efa77e92a3f7ebf398dc5f7a9600ee113131f4ac65f6a109f",
+      "wh_src": [
+        1200,
+        520
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 172,
+      "thumb": "THUMBS/172_UNDERSTAND_02342.jpg",
+      "src_name": "UNDERSTAND_02342.jpg",
+      "src_rel": "UNDERSTAND_02342.jpg",
+      "src_bytes": 102427,
+      "thumb_bytes": 4440,
+      "sha256": "265d7ec9f18da1f0599ef3a78e351cb21a892c903c30a0060d6a25e78c74ecf8",
+      "wh_src": [
+        1280,
+        560
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 173,
+      "thumb": "THUMBS/173_UNDERSTAND_02343.jpg",
+      "src_name": "UNDERSTAND_02343.jpg",
+      "src_rel": "UNDERSTAND_02343.jpg",
+      "src_bytes": 92784,
+      "thumb_bytes": 4725,
+      "sha256": "defe7b6ab631e1e69701d7067e7bc1178d0909bc296fc2e233f45fb37079131e",
+      "wh_src": [
+        1100,
+        480
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 174,
+      "thumb": "THUMBS/174_UNDERSTAND_02344.jpg",
+      "src_name": "UNDERSTAND_02344.jpg",
+      "src_rel": "UNDERSTAND_02344.jpg",
+      "src_bytes": 93670,
+      "thumb_bytes": 4479,
+      "sha256": "ac331f9709791f7c66215fe275a78b65da2749abee56971863e61cbd678796c8",
+      "wh_src": [
+        1200,
+        500
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 175,
+      "thumb": "THUMBS/175_UNDERSTAND_02345.jpg",
+      "src_name": "UNDERSTAND_02345.jpg",
+      "src_rel": "UNDERSTAND_02345.jpg",
+      "src_bytes": 100441,
+      "thumb_bytes": 4719,
+      "sha256": "74c2cc52f22a5a9e1a3bae267d979be21cceb33373397e8871e7d3d001458d8d",
+      "wh_src": [
+        1180,
+        520
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 176,
+      "thumb": "THUMBS/176_UNDERSTAND_02346.jpg",
+      "src_name": "UNDERSTAND_02346.jpg",
+      "src_rel": "UNDERSTAND_02346.jpg",
+      "src_bytes": 72884,
+      "thumb_bytes": 4173,
+      "sha256": "66693f6f37638d8f287f136ab188a7f9291ed3a72740ba12f414b545d97700df",
+      "wh_src": [
+        1100,
+        420
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 177,
+      "thumb": "THUMBS/177_UNDERSTAND_02348.jpg",
+      "src_name": "UNDERSTAND_02348.jpg",
+      "src_rel": "HUB_PUSH_02349_SHUANG_REN_SHAN_SUO/BOARDS/UNDERSTAND_02348.jpg",
+      "src_bytes": 81559,
+      "thumb_bytes": 4255,
+      "sha256": "7073aa050dfd0e8a8608d856d704507d26e48d7f83201829e32abac533732c65",
+      "wh_src": [
+        1200,
+        480
+      ],
+      "phase": "TEACH_2D"
+    },
+    {
+      "i": 178,
+      "thumb": "THUMBS/178_VERDICT2_02340.jpg",
+      "src_name": "VERDICT2_02340.jpg",
+      "src_rel": "VERDICT2_02340.jpg",
+      "src_bytes": 33413,
+      "thumb_bytes": 3519,
+      "sha256": "fbbb9439b08fe00cdb89233467ccf3edcccb4f7de9ea2d31ebcb7c5aacc0def1",
+      "wh_src": [
+        940,
+        210
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 179,
+      "thumb": "THUMBS/179_VERDICT_02340.jpg",
+      "src_name": "VERDICT_02340.jpg",
+      "src_rel": "VERDICT_02340.jpg",
+      "src_bytes": 32795,
+      "thumb_bytes": 3804,
+      "sha256": "d112e6fed78f7ac8f25b7759d8ead5f534753b721579fd16cfabdd70fa945564",
+      "wh_src": [
+        900,
+        220
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 180,
+      "thumb": "THUMBS/180_VERIFY_02327.jpg",
+      "src_name": "VERIFY_02327.jpg",
+      "src_rel": "VERIFY_02327.jpg",
+      "src_bytes": 59132,
+      "thumb_bytes": 3727,
+      "sha256": "0f7828e71b00631bbd212613e0affd0c7be1e2581beba35e309bb67c09c9c615",
+      "wh_src": [
+        1000,
+        480
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 181,
+      "thumb": "THUMBS/181_VERIFY_DONG2_02340.jpg",
+      "src_name": "VERIFY_DONG2_02340.jpg",
+      "src_rel": "VERIFY_DONG2_02340.jpg",
+      "src_bytes": 824598,
+      "thumb_bytes": 8564,
+      "sha256": "a2f7d1f45e4b13ed69a494b1e8e7ac0ccc5fec36cb39e90a0c222dc2e3e3ebd0",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "DONG_EDGE"
+    },
+    {
+      "i": 182,
+      "thumb": "THUMBS/182_VERIFY_DONG_02340.jpg",
+      "src_name": "VERIFY_DONG_02340.jpg",
+      "src_rel": "VERIFY_DONG_02340.jpg",
+      "src_bytes": 876839,
+      "thumb_bytes": 9021,
+      "sha256": "65ef803bcfb48dd0a7d7bc5a2214b909b8fb2191abc3f4769d1aed0f53b7d705",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "DONG_EDGE"
+    },
+    {
+      "i": 183,
+      "thumb": "THUMBS/183_VERIFY_MARK2_02340.jpg",
+      "src_name": "VERIFY_MARK2_02340.jpg",
+      "src_rel": "VERIFY_MARK2_02340.jpg",
+      "src_bytes": 915470,
+      "thumb_bytes": 9371,
+      "sha256": "eed32753bea0f2aac28b7d748c2936a495ad4abf2661d37f6e6205583e268f16",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 184,
+      "thumb": "THUMBS/184_VERIFY_MARK_02340.jpg",
+      "src_name": "VERIFY_MARK_02340.jpg",
+      "src_rel": "VERIFY_MARK_02340.jpg",
+      "src_bytes": 916688,
+      "thumb_bytes": 9249,
+      "sha256": "b066aaec1c315592cb530070a4ed74cc1b521778f8aa371b0951f572891baf15",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 185,
+      "thumb": "THUMBS/185_VERIFY_R2_02340.jpg",
+      "src_name": "VERIFY_R2_02340.jpg",
+      "src_rel": "VERIFY_R2_02340.jpg",
+      "src_bytes": 1081555,
+      "thumb_bytes": 8676,
+      "sha256": "ac8ab1a152ed3374a4e031891e5112b45d44e6f21ffedbf79febecc6a549cf0e",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 186,
+      "thumb": "THUMBS/186_VERIFY_R2_BANNER_02340.jpg",
+      "src_name": "VERIFY_R2_BANNER_02340.jpg",
+      "src_rel": "VERIFY_R2_BANNER_02340.jpg",
+      "src_bytes": 1088064,
+      "thumb_bytes": 9228,
+      "sha256": "1ce947d4e6442c61e683c8ca5c76cd22ffe4afd6cc0ae268295c61ff30be99cc",
+      "wh_src": [
+        1792,
+        1064
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 187,
+      "thumb": "THUMBS/187_VERIFY_R_02340.jpg",
+      "src_name": "VERIFY_R_02340.jpg",
+      "src_rel": "VERIFY_R_02340.jpg",
+      "src_bytes": 1166570,
+      "thumb_bytes": 9068,
+      "sha256": "a38372da8c771b46512fdbf856cd24c81ad4f6ca6f4469d77f29b410abdf3ff8",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 188,
+      "thumb": "THUMBS/188_VERIFY_R_BANNER_02340.jpg",
+      "src_name": "VERIFY_R_BANNER_02340.jpg",
+      "src_rel": "VERIFY_R_BANNER_02340.jpg",
+      "src_bytes": 1263768,
+      "thumb_bytes": 9666,
+      "sha256": "eba0c24a1bec1d0a1e4bb927f7d210694f7bdf12dacd061b3e32e70ffb8f3213",
+      "wh_src": [
+        1792,
+        1068
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 189,
+      "thumb": "THUMBS/189_VERIFY_SEAT2_02340.jpg",
+      "src_name": "VERIFY_SEAT2_02340.jpg",
+      "src_rel": "VERIFY_SEAT2_02340.jpg",
+      "src_bytes": 846215,
+      "thumb_bytes": 8454,
+      "sha256": "0c92a4c94f391a21112957ed5455156eefe1c9b05330cde293b3cf67d7b317a6",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    },
+    {
+      "i": 190,
+      "thumb": "THUMBS/190_VERIFY_SEAT_02340.jpg",
+      "src_name": "VERIFY_SEAT_02340.jpg",
+      "src_rel": "VERIFY_SEAT_02340.jpg",
+      "src_bytes": 934140,
+      "thumb_bytes": 9018,
+      "sha256": "badcdd0e065b6a3cb38239bcd68f85b4b2ec94485cc0d841615e4ba0f732426d",
+      "wh_src": [
+        1792,
+        1008
+      ],
+      "phase": "OTHER"
+    }
+  ],
+  "asof": "2026-12-08T03:45:09.730801+00:00",
+  "note": "FULL project SCAN · each canvas/board → own thumb · paired with LOG"
+}

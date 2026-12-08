@@ -1,0 +1,42 @@
+fid	MOVE	flash_wire	status	dens_id	ext_id	R_id
+F00	ready_guard_low	step_in_jab_wire	SPIKY_RELOCK	81b5d399-8c19-4074-a874-120299bd093f	25ff8961-6ba3-4571-9a60-194df07dbe3e	d551b748-8306-40b7-bd33-1460252196ec
+F01	ready_guard_low	step_in_jab	GEGE3_SPIKY	ac90078e-d0f0-4a36-b377-e15686fe3bcc	25ff8961-6ba3-4571-9a60-194df07dbe3e	2e6f7ec7-e8d1-4d9a-b47a-78a4c851df38
+F02	step_in_jab	cross_punch	KILL_long_hair_void	0ed879f2-e599-4f32-8558-738cdc62dc78	25ff8961-6ba3-4571-9a60-194df07dbe3e	d14b3281-67ff-4e0e-b480-b0df60488c9d
+F03	cross_punch	lead_hook	PENDING			
+F04	lead_hook	uppercut_short	PENDING			
+F05	uppercut_short	elbow_horizontal	PENDING			
+F06	elbow_horizontal	knee_drive	PENDING			
+F07	knee_drive	roundhouse_chamber	PENDING			
+F08	roundhouse_chamber	roundhouse_extend	PENDING			
+F09	roundhouse_extend	spin_heel_windup	PENDING			
+F10	spin_heel_windup	spin_heel_strike	PENDING			
+F11	spin_heel_strike	side_kick_chamber	PENDING			
+F12	side_kick_chamber	side_kick_extend	PENDING			
+F13	side_kick_extend	back_fist	PENDING			
+F14	back_fist	palm_thrust_double	PENDING			
+F15	palm_thrust_double	axe_kick_up	PENDING			
+F16	axe_kick_up	axe_kick_down	PENDING			
+F17	axe_kick_down	flying_knee_prep	PENDING			
+F18	flying_knee_prep	flying_knee_air	PENDING			
+F19	flying_knee_air	land_guard	PENDING			
+F20	land_guard	switch_stance	PENDING			
+F21	switch_stance	low_sweep	PENDING			
+F22	low_sweep	jump_back	PENDING			
+F23	jump_back	counter_block	PENDING			
+F24	counter_block	riposte_straight	PENDING			
+F25	riposte_straight	tornado_kick_wind	PENDING			
+F26	tornado_kick_wind	tornado_kick_hit	PENDING			
+F27	tornado_kick_hit	ground_slide	PENDING			
+F28	ground_slide	rise_uppercut	PENDING			
+F29	rise_uppercut	combo_1_2	PENDING			
+F30	combo_1_2	combo_kick_punch	PENDING			
+F31	combo_kick_punch	whirl_dodge	PENDING			
+F32	whirl_dodge	charge_forward	PENDING			
+F33	charge_forward	power_pose_scream	PENDING			
+F34	power_pose_scream	kiai_climax	PENDING			
+F35	kiai_climax	fallout_step	PENDING			
+F36	fallout_step	victory_guard	PENDING			
+F37	victory_guard	look_horizon	PENDING			
+F38	look_horizon	breath_down	PENDING			
+F39	breath_down	hold_end_frame	PENDING			
+F40	hold_end_frame	hold_end_frame	PENDING

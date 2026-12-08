@@ -1,0 +1,17 @@
+{
+  "write": "02363",
+  "F01": {
+    "MOVE": "step_in_jab",
+    "mid_SRC": "6d3b2b4c-76ae-4c8b-99a3-c9dc716eca26",
+    "格格2": "344ce355-c315-49fa-b18d-6fcb15828fe6",
+    "格格3": "ac90078e-d0f0-4a36-b377-e15686fe3bcc",
+    "格格NO23": "f471db44-efb8-497d-86c9-96c3c52ee152",
+    "R": "KILL",
+    "R_bad": "0bd08836-b1b6-4947-a154-e2b6deb56e4f",
+    "R_fail_reason": "long hair + multi solid + kick not jab"
+  },
+  "hair_law": "SPIKY only",
+  "peep_primary": "格格3 ac90078e",
+  "sf_ncc_g3": 0.9998,
+  "asof": "2026-12-06T04:08:17.173249+00:00"
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "SET_BYTE_WAKE",
+    "zh": "BYTE回·總場WAKE 技能集",
+    "en": "BYTE_WAKE_FAMILY",
+    "one": "第一鏈出發→全打通→再回流 · 能力憑證 · 自驗跟命令",
+    "skills": [
+      "SK_BYTE_HUI",
+      "SK_BYTE_HUI_V2",
+      "SK_WAKE_IP"
+    ],
+    "theory": "00_MASTER_ARCHITECTURE_AND_ROUNDTRIP_FORMULA.md §3",
+    "hub": "HUB_PUSH_02083 · commit 4863eff"
+  },
+  {
+    "id": "SET_DIE_TILE",
+    "zh": "疊TILE全幅升清 技能集",
+    "en": "DIE_TILE_FULL_FAMILY",
+    "one": "全TILE / 疊TILE / 急降殘差 · PATH=FULL_TILE 景可清",
+    "skills": [
+      "SK_FULL_TILE",
+      "SK_DIE_TILE",
+      "SK_STEEP_RESID"
+    ],
+    "PATH": "FULL_TILE"
+  },
+  {
+    "id": "SET_TRUE_DENS",
+    "zh": "真升清倍率 技能集",
+    "en": "TRUE_DENS_SCALE_FAMILY",
+    "one": "×2壓回 legacy vs ×4不壓細 native",
+    "skills": [
+      "SK_DENS_X2_CRUSH",
+      "SK_DENS_X4_NO_CRUSH"
+    ]
+  },
+  {
+    "id": "SET_XIAN_LING",
+    "zh": "憲令解·生死數 技能集",
+    "en": "XIAN_LING_SHENG_SI_FAMILY",
+    "one": "頭鏈防錯 · 生死框 · 角色腳 · 通用改BUG · 禁虛偽補",
+    "skills": [
+      "SK_XIAN_LING",
+      "SK_SHENG_SI",
+      "SK_FOOT_LOCK_ROLE"
+    ]
+  },
+  {
+    "id": "SET_SHQ_RETURN",
+    "zh": "升清回位·洞綠 技能集",
+    "en": "SHQ_RETURN_FAMILY",
+    "one": "洞緣 · 外力綠 · peep 回位（主體洞 PATH 可選）",
+    "skills": [
+      "SK_SHQ_RETURN",
+      "SK_DONG_YUAN",
+      "SK_WAI_LI_GREEN"
+    ],
+    "PATH_alt": "PEEP_SUBJECT"
+  }
+]
